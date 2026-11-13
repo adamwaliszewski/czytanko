@@ -1,0 +1,212 @@
+---
+title: Otwarte pytania i niespójności specyfikacji
+status: living document
+updated: 2026-11-13
+---
+
+# Otwarte pytania i niespójności
+
+Rejestr wyników przeglądu [PRD](product/prd.md) i specyfikacji
+[Mechanizm sylabizacji](specs/mechanizm-sylabizacji.md). Każde pytanie ma
+identyfikator, żeby można było się do niego odwołać w decyzjach (ADR),
+commitach i kodzie.
+
+**Zasada:** pytanie oznaczone jako **blokujące** musi zostać rozstrzygnięte,
+zanim zacznie się praca nad częścią, której dotyczy. Rozstrzygnięcie trafia
+do odpowiedniego dokumentu (PRD, specyfikacji albo ADR), a tutaj zostaje
+tylko odnośnik i status.
+
+Statusy: `otwarte` · `propozycja` · `rozstrzygnięte (→ link)`
+
+---
+
+## A. Architektura i zakres (blokujące dla planu technicznego)
+
+### Q-01 · Android (PRD) a „Wersja HTML” i „Wersja Python” (spec §6) — blokujące
+
+PRD opisuje aplikację na Androida dystrybuowaną jako APK. Specyfikacja
+mechanizmu opisuje wersję HTML (IndexedDB) i wersję Python (pliki JSON),
+ale nie wspomina o Androidzie.
+
+Proponowana interpretacja: §5–§7 specyfikacji opisują **narzędzie
+deweloperskie do kuracji bazy wyjątków**, a nie aplikację dla dziecka.
+Do rozstrzygnięcia:
+
+- technologia aplikacji (np. natywny Kotlin, aplikacja webowa w WebView/TWA,
+  framework wieloplatformowy),
+- czy silnik reguł istnieje w jednej implementacji współdzielonej przez
+  aplikację i narzędzie, czy w kilku (np. Python + Kotlin). Przy kilku
+  implementacjach potrzebny jest wspólny zestaw wzorcowy uruchamiany
+  na każdej z nich, inaczej wyniki się rozjadą.
+
+Status: `otwarte` → wynik: ADR o stosie technologicznym.
+
+### Q-02 · Kim jest „użytkownik” w pierwszeństwie wyjątków (spec §3) — blokujące
+
+Spec §3 daje najwyższy priorytet „słowu poprawionemu przez użytkownika”,
+a PRD §7 wyklucza ręczną korektę podziału przez rodzica.
+
+Propozycja: „użytkownik” = autor/kurator bazy na etapie dewelopmentu.
+W aplikacji baza jest tylko do odczytu.
+
+Status: `propozycja`
+
+### Q-03 · Słownik w PRD a drzewo prefiksów w specyfikacji
+
+PRD §5 mówi o „bazie kilku tysięcy najczęstszych słów”. Specyfikacja
+opisuje inny model: wzorce prefiksowe (`po|dziel*`) plus pełne słowa.
+
+Propozycja: w sprawach mechanizmu specyfikacja jest nadrzędna; PRD §5
+należy zaktualizować, żeby się do niej odwoływał.
+
+Status: `propozycja`
+
+### Q-04 · Format bazy w APK i wersjonowanie
+
+Spec §5 wspomina „wersję reguł”, a PRD §7 mówi, że aktualizacja bazy
+wymaga nowego APK. Nie określono, jak baza trafia do aplikacji (plik
+w zasobach? wygenerowany kod?), jak jest wersjonowana i jak powiązać wersję
+bazy z wersją silnika.
+
+Status: `otwarte`
+
+---
+
+## B. Mechanizm sylabizacji
+
+### Q-05 · Konwencja podziału zbitek: która obowiązuje w aplikacji? — blokujące dla silnika
+
+Spec §2.4 przewiduje parametr konwencji („mat-ka” albo „ma-tka”), ale nie
+mówi, która jest domyślna. PRD nie przewiduje takiego ustawienia dla rodzica.
+
+Do rozstrzygnięcia:
+
+- konwencja domyślna (propozycja: szkolna, stała w v1),
+- **dokładna definicja** każdej strategii dla zbitek 2, 3 i więcej spółgłosek,
+  z przykładami (np. „siostra”: sios-tra czy sio-stra; „gwiazdka”;
+  „zmarszczka”), bo bez niej nie da się napisać testów.
+
+Status: `otwarte`
+
+### Q-06 · Połączenia „au” i „eu” — jaki podział domyślny?
+
+Spec §4 tylko obniża pewność. Nie wiadomo, co silnik ma zwrócić:
+„au-to” czy „a-u-to”, „na-u-ka” czy „nau-ka”, „Eu-ro-pa” czy „E-u-ro-pa”.
+
+Status: `otwarte`
+
+### Q-07 · Słowa bez samogłoski i jednoliterowe
+
+Przyimki „w”, „z” nie mają jądra. Spec §5.3 każe ostrzegać, gdy sylaba nie ma
+dokładnie jednego jądra. Potrzebna reguła: czy taki wyraz jest jedną
+jednostką bez sylaby, i jak go traktuje kolorowanie (zob. Q-13).
+
+Status: `otwarte`
+
+### Q-08 · Tokenizacja: przypadki brzegowe
+
+Spec §1 nie określa zachowania dla:
+
+- wyrazów z łącznikiem („biało-czerwony”) — czy łącznik jest granicą sylaby,
+  i jak wizualnie odróżnić go od podziału na sylaby,
+- skrótów i akronimów („np.”, „PKP”, „XXI”),
+- liczb z przyrostkami („5-latek”), apostrofów, wyrazów obcych.
+
+Status: `otwarte`
+
+### Q-09 · Pewność: skala i próg
+
+Spec §4 wymienia źródła niskiej pewności, ale nie podaje skali (0–1? poziomy
+dyskretne?), wartości dla poszczególnych przypadków ani progu, od którego
+słowo trafia do kolejki.
+
+Status: `otwarte`
+
+### Q-10 · Kryterium akceptacji jakości
+
+PRD §3: „Poprawność każdej reguły musi zostać dokładnie sprawdzona”.
+Potrzebne mierzalne kryterium, np.: 100% zgodności na zestawie wzorcowym,
+minimalny rozmiar zestawu wzorcowego, 100% zgodności na słowach z 10
+wbudowanych czytanek.
+
+Status: `otwarte`
+
+---
+
+## C. Interfejs (PRD §4)
+
+### Q-11 · Czas przytrzymania przycisków
+
+„Przytrzymanie przez chwilę” — potrzebna konkretna wartość (osobno dla
+nawigacji i dla ustawień?) oraz informacja, czy postęp przytrzymania jest
+pokazywany (np. wypełniający się pierścień).
+
+Status: `otwarte`
+
+### Q-12 · Zakresy i trwałość ustawień typografii
+
+Brak wartości domyślnych, minimalnych, maksymalnych i kroku dla rozmiaru
+czcionki i odstępów. Nie powiedziano też, czy ustawienia są zapamiętywane
+między uruchomieniami (zakładam, że tak — PRD §7 mówi o „globalnych
+ustawieniach”).
+
+Status: `otwarte`
+
+### Q-13 · Naprzemienne kolorowanie: od nowa w każdym słowie czy ciągle?
+
+Czy każde słowo zaczyna się od koloru czerwonego, czy naprzemienność ciągnie
+się przez cały tekst? Jak liczą się słowa jednosylabowe i bez jądra (Q-07)?
+Potrzebne też dokładne wartości kolorów (kontrast na kremowym tle, czytelność
+przy zaburzeniach widzenia barw).
+
+Status: `otwarte`
+
+### Q-14 · Stronicowanie
+
+Do ustalenia: czy słowo może zostać przeniesione do następnej linii w środku
+(propozycja: nigdy), co się dzieje z podziałem na strony po zmianie ustawień,
+czy obsługiwana jest zmiana orientacji ekranu.
+
+Status: `otwarte`
+
+### Q-15 · Czcionka
+
+PRD wymaga czcionki bezszeryfowej o jednakowej grubości. Dla dzieci uczących
+się czytać zwykle wybiera się kroje z jednopiętrowymi „a” i „g” (np. Andika,
+licencja SIL OFL). Do wyboru konkretny krój z licencją pozwalającą dołączyć go
+do APK.
+
+Status: `otwarte`
+
+### Q-16 · Zarządzanie zapisanymi tekstami
+
+PRD §3 mówi o zapisywaniu wklejonych tekstów. Nie określono: tytułu
+(wpisywany czy z pierwszych słów), usuwania, limitu, kolejności na liście,
+odróżnienia od 10 wbudowanych czytanek.
+
+Status: `otwarte`
+
+---
+
+## D. Dane i licencje (spec §7)
+
+### Q-17 · Licencje źródeł danych
+
+Do sprawdzenia przed użyciem:
+
+- źródło listy ~50 tys. najczęstszych słów i jej licencja,
+- licencja wzorców dzielenia wyrazów z LibreOffice (`hyph_pl_PL`).
+
+Wzorce służą tylko jako sygnał ostrzegawczy przy kuracji, ale trzeba
+potwierdzić, czy dane od nich pochodne (np. lista słów do przeglądu) mogą
+trafić do repozytorium i APK.
+
+Status: `otwarte`
+
+### Q-18 · Format i miejsce czytanek
+
+Gdzie i w jakim formacie przechowywane są wbudowane czytanki (tekst, tytuł,
+poziom trudności, kolejność), i czy ich słowa są obowiązkowo w zestawie
+wzorcowym (zob. Q-10).
+
+Status: `otwarte`
