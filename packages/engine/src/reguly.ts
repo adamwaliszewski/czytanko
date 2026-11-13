@@ -13,6 +13,13 @@ export interface WynikRegul {
   jadra: number;
 }
 
+const ZWARTE = new Set(['p', 'b', 't', 'd', 'k', 'g']);
+
+/** Para zwarta + r/rz, której nie wolno rozdzielić (spec §2.5 pkt 4). */
+function paraZwartaR(a: Jednostka | undefined, b: Jednostka | undefined): boolean {
+  return !!a && !!b && !a.miekka && ZWARTE.has(a.tekst) && (b.baza === 'r' || b.baza === 'rz');
+}
+
 /**
  * Konwencja szkolna (spec §2.5): w zbitce C₁…Cₙ granica wypada po Cₖ
  * dla najmniejszego k, przy którym C₍ₖ₊₁₎…Cₙ jest dozwolonym nagłosem.
@@ -21,11 +28,15 @@ export interface WynikRegul {
 function granicaZbitki(zbitka: Jednostka[], naglosy: ReadonlySet<string>): number {
   const n = zbitka.length;
   if (n <= 1) return 0;
+  // Granica po Cₖ rozdzieliłaby parę zwarta + r: niedozwolona.
+  const rozdziela = (k: number) => paraZwartaR(zbitka[k - 1], zbitka[k]);
   for (let k = 1; k < n - 1; k++) {
+    if (rozdziela(k)) continue;
     const ogon = zbitka.slice(k).map(zapisNaglosu).join('');
     if (naglosy.has(ogon)) return k;
   }
-  return n - 1; // pojedyncza spółgłoska zawsze jest dozwolonym nagłosem
+  // Pojedyncza spółgłoska zawsze jest dozwolonym nagłosem; przy parze na końcu granica przesuwa się przed nią.
+  return rozdziela(n - 1) ? n - 2 : n - 1;
 }
 
 export function podzielRegulami(fragment: string, naglosy: ReadonlySet<string>): WynikRegul {

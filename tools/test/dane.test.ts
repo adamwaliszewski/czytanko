@@ -7,7 +7,15 @@ const silnik = new Silnik({ konwencja: 'szkolna', naglosy: ['tr'], wyjatki: [], 
 describe('ADR-0003 – czytanki', () => {
   it('parsuje nagłówek i tekst', () => {
     const c = parsujCzytanke('01-a.md', '---\ntytul: Kot\nkolejnosc: 1\npoziom: 2\n---\nAla ma kota.\n');
-    expect(c).toMatchObject({ tytul: 'Kot', kolejnosc: 1, poziom: 2, przyklad: false, tekst: 'Ala ma kota.' });
+    expect(c).toMatchObject({ tytul: 'Kot', kolejnosc: 1, poziom: 2, wkrotce: false, tekst: 'Ala ma kota.' });
+  });
+  it('czytanka „wkrótce” nie ma tekstu i nie jest sprawdzana', () => {
+    const c = parsujCzytanke('07.md', '---\ntytul: Wkrótce\nkolejnosc: 7\npoziom: 1\nstatus: wkrotce\n---\n');
+    expect(c.wkrotce).toBe(true);
+    expect(waliduj(silnik, {}, [c]).bledy).toEqual([]);
+  });
+  it('gotowa czytanka musi mieć tekst', () => {
+    expect(() => parsujCzytanke('x.md', '---\ntytul: K\nkolejnosc: 1\npoziom: 1\n---\n')).toThrow(/brak tekstu/);
   });
   it('odrzuca zły poziom', () => {
     expect(() => parsujCzytanke('x.md', '---\ntytul: K\nkolejnosc: 1\npoziom: 7\n---\nA')).toThrow(/poziom/);

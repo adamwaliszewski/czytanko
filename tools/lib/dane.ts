@@ -17,7 +17,8 @@ export interface Czytanka {
   tytul: string;
   kolejnosc: number;
   poziom: number;
-  przyklad: boolean;
+  /** Miejsce na czytankę, która jeszcze nie jest gotowa (karta „Wkrótce”). */
+  wkrotce: boolean;
   tekst: string;
 }
 
@@ -58,7 +59,7 @@ export function wczytajDane(katalog: string) {
 
 /** Czytanka: nagłówek `klucz: wartość` między liniami `---`, potem tekst (ADR-0003). */
 export function parsujCzytanke(plik: string, zrodlo: string): Czytanka {
-  const m = /^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/.exec(zrodlo);
+  const m = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(zrodlo);
   if (!m) throw new Error(`${plik}: brak nagłówka --- … ---`);
   const naglowek = Object.fromEntries(
     (m[1] ?? '')
@@ -75,7 +76,11 @@ export function parsujCzytanke(plik: string, zrodlo: string): Czytanka {
   if (!tytul) throw new Error(`${plik}: brak tytułu`);
   if (!Number.isInteger(kolejnosc)) throw new Error(`${plik}: kolejnosc musi być liczbą całkowitą`);
   if (![1, 2, 3].includes(poziom)) throw new Error(`${plik}: poziom musi być 1, 2 albo 3`);
-  return { plik, tytul, kolejnosc, poziom, przyklad: naglowek.przyklad === 'true', tekst: (m[2] ?? '').trim() };
+  const status = naglowek.status ?? 'gotowa';
+  if (status !== 'gotowa' && status !== 'wkrotce') throw new Error(`${plik}: status musi być „gotowa” albo „wkrotce”`);
+  const tekst = (m[2] ?? '').trim();
+  if (status === 'gotowa' && !tekst) throw new Error(`${plik}: brak tekstu`);
+  return { plik, tytul, kolejnosc, poziom, wkrotce: status === 'wkrotce', tekst };
 }
 
 export function wczytajCzytanki(katalog: string): Czytanka[] {
@@ -100,6 +105,10 @@ export function waliduj(
   }
   const kolejnosci = new Set<number>();
   for (const c of czytanki) {
+    if (c.wkrotce) {
+      kolejnosci.add(c.kolejnosc);
+      continue;
+    }
     if (kolejnosci.has(c.kolejnosc)) bledy.push(`${c.plik}: powtórzona kolejność ${c.kolejnosc}`);
     kolejnosci.add(c.kolejnosc);
     const brakujace = new Set<string>();

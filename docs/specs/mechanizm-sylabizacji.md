@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.13
+version: 0.14
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -59,10 +59,11 @@ Każde słowo przechodzi przez te same kroki:
     1. Sprawdź kolejno k = 1, 2, …, n−1.
     2. Jeśli C₍ₖ₊₁₎…Cₙ jest dozwolonym nagłosem, granica sylaby wypada po Cₖ. Koniec.
     3. Pojedyncza spółgłoska zawsze jest dozwolonym nagłosem, więc dla k = n−1 granica zawsze się znajdzie.
+    4. **Wyjątek: zwarta + r.** Para spółgłoska zwarta (p, b, t, d, k, g) + „r” albo „rz” nigdy nie jest rozdzielana: granica nie może wypaść między nimi. Przy zbitce dwóch spółgłosek cała para przechodzi do następnej sylaby (o-gród, pa-trzy, do-bry), przy dłuższej zbitce granica przesuwa się w lewo przed parę (Q-05, decyzja autora po przeglądzie projektu).
 
     Spółgłoska ze zmiękczającym „i” (np. „ni”, „si”, „bi” przed samogłoską) liczy się jako jeden grafem. W tabeli nagłosów „si”, „ci”, „zi”, „ni”, „dzi” zapisuje się jako ś, ć, ź, ń, dź („gniazdo” → „gń”), a po innych spółgłoskach „i” się pomija („zbiór” → „zb”).
 
-    Przy zbitce dwóch spółgłosek tabela nie ma znaczenia: już dla k = 1 reszta to jedna spółgłoska, więc granica zawsze wypada w środku (mat-ka). Tabela rozstrzyga dopiero zbitki trzech i więcej spółgłosek.
+    Przy zbitce dwóch spółgłosek tabela nie ma znaczenia: już dla k = 1 reszta to jedna spółgłoska, więc granica zawsze wypada w środku (mat-ka), chyba że to para zwarta + r (pkt 4). Tabela rozstrzyga dopiero zbitki trzech i więcej spółgłosek.
 
     Przykłady (wchodzą do zestawu wzorcowego):
 
@@ -77,6 +78,11 @@ Każde słowo przechodzi przez te same kroki:
     | gwiazdka | gwiazd-ka | „dk” – niedozwolony |
     | zmarszczka | zmarszcz-ka | „szczk”, „czk” – niedozwolone |
     | końce | koń-ce | „c” – dozwolony |
+    | ogród | o-gród | para „gr” (pkt 4) |
+    | patrzy | pa-trzy | para „trz” (pkt 4) |
+    | dobry | do-bry | para „br” (pkt 4) |
+    | wiadro | wia-dro | para „dr” (pkt 4) |
+    | kompromis | kom-pro-mis | „pr” – dozwolony, para nienaruszona |
 
     Identyfikator konwencji (`szkolna`) jest zapisywany w bazie wyjątków i w paczce eksportu (§5), żeby w przyszłości dało się dodać inną konwencję bez mieszania danych.
 6. **Połączenia „au” i „eu”.** Wyjątek od pkt 2: domyślnie „au” i „eu” tworzą jedno jądro (jedną sylabę). Decyzja dostaje niską pewność (§4), więc nowe przypadki trafiają do kolejki.

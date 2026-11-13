@@ -6,7 +6,7 @@ export interface Czytanka {
   tytul: string;
   kolejnosc: number;
   poziom: number;
-  przyklad: boolean;
+  wkrotce: boolean;
   tekst: string;
 }
 

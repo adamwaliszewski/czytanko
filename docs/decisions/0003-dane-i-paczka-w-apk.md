@@ -42,6 +42,10 @@ z wersją silnika.
 
    Pusta linia oddziela akapity. Inne elementy Markdown nie są obsługiwane.
 
+   Miejsce na czytankę, która jeszcze nie jest gotowa, to plik z `status: wkrotce`
+   i bez tekstu; aplikacja pokazuje nieaktywną kartę „Wkrótce” (uzupełnienie
+   z 2026-11-13: na start 6 czytanek z 10).
+
 3. **Build składa jedną paczkę danych** dołączaną do APK, np.:
 
    ```json

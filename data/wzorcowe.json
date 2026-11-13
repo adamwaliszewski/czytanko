@@ -1,6 +1,6 @@
 {
   "wersja": 1,
-  "opis": "Zestaw wzorcowy: zweryfikowane podziały (spec §8). Źródło każdego wpisu w polu zrodlo.",
+  "opis": "Zestaw wzorcowy: zweryfikowane podziały (spec §8). Pole zrodlo: skąd wpis pochodzi; „przegląd AI” = sprawdzone przez Claude, do zatwierdzenia przez autora.",
   "slowa": {
     "oko": {
       "podzial": "o-ko",
@@ -205,6 +205,1918 @@
     "podzielony": {
       "podzial": "po-dzie-lo-ny",
       "zrodlo": "spec §3"
+    },
+    "ogród": {
+      "podzial": "o-gród",
+      "zrodlo": "spec §2.5"
+    },
+    "patrzy": {
+      "podzial": "pa-trzy",
+      "zrodlo": "spec §2.5"
+    },
+    "dobry": {
+      "podzial": "do-bry",
+      "zrodlo": "spec §2.5"
+    },
+    "wiadro": {
+      "podzial": "wia-dro",
+      "zrodlo": "spec §2.5"
+    },
+    "kompromis": {
+      "podzial": "kom-pro-mis",
+      "zrodlo": "spec §2.5"
+    },
+    "a": {
+      "podzial": "a",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "albo": {
+      "podzial": "al-bo",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "ale": {
+      "podzial": "a-le",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "armaty": {
+      "podzial": "ar-ma-ty",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "artur": {
+      "podzial": "ar-tur",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "au": {
+      "podzial": "au",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "bali": {
+      "podzial": "ba-li",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "bardzo": {
+      "podzial": "bar-dzo",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "bartek": {
+      "podzial": "bar-tek",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "bartku": {
+      "podzial": "bart-ku",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "bał": {
+      "podzial": "bał",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "beczką": {
+      "podzial": "becz-ką",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "bez": {
+      "podzial": "bez",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "biło": {
+      "podzial": "bi-ło",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "bo": {
+      "podzial": "bo",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "boją": {
+      "podzial": "bo-ją",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "brawo": {
+      "podzial": "bra-wo",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "brodę": {
+      "podzial": "bro-dę",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "buchał": {
+      "podzial": "bu-chał",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "burek": {
+      "podzial": "bu-rek",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "burka": {
+      "podzial": "bur-ka",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "burtę": {
+      "podzial": "bur-tę",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "był": {
+      "podzial": "był",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "była": {
+      "podzial": "by-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "było": {
+      "podzial": "by-ło",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "były": {
+      "podzial": "by-ły",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "błysk": {
+      "podzial": "błysk",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "błysnął": {
+      "podzial": "błys-nął",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "błysnęło": {
+      "podzial": "błys-nę-ło",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "całej": {
+      "podzial": "ca-łej",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "cały": {
+      "podzial": "ca-ły",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "całym": {
+      "podzial": "ca-łym",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "chciał": {
+      "podzial": "chciał",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "chciało": {
+      "podzial": "chcia-ło",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "chodzi": {
+      "podzial": "cho-dzi",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "chore": {
+      "podzial": "cho-re",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "chwycił": {
+      "podzial": "chwy-cił",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "ci": {
+      "podzial": "ci",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "cicho": {
+      "podzial": "ci-cho",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "ciemno": {
+      "podzial": "ciem-no",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "ciągnął": {
+      "podzial": "ciąg-nął",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "co": {
+      "podzial": "co",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "coraz": {
+      "podzial": "co-raz",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "coś": {
+      "podzial": "coś",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "czapka": {
+      "podzial": "czap-ka",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "czapki": {
+      "podzial": "czap-ki",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "czapkę": {
+      "podzial": "czap-kę",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "czarnego": {
+      "podzial": "czar-ne-go",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "czarnej": {
+      "podzial": "czar-nej",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "czarny": {
+      "podzial": "czar-ny",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "czarować": {
+      "podzial": "cza-ro-wać",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "czaszką": {
+      "podzial": "czasz-ką",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "czyścił": {
+      "podzial": "czyś-cił",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "daleko": {
+      "podzial": "da-le-ko",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "dam": {
+      "podzial": "dam",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "dawaj": {
+      "podzial": "da-waj",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "dawał": {
+      "podzial": "da-wał",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "dać": {
+      "podzial": "dać",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "dał": {
+      "podzial": "dał",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "desce": {
+      "podzial": "des-ce",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "deska": {
+      "podzial": "des-ka",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "deskę": {
+      "podzial": "des-kę",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "dla": {
+      "podzial": "dla",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "dmuchnął": {
+      "podzial": "dmuch-nął",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "dnia": {
+      "podzial": "dnia",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "do": {
+      "podzial": "do",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "dobra": {
+      "podzial": "do-bra",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "dojrzała": {
+      "podzial": "doj-rza-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "dom": {
+      "podzial": "dom",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "domek": {
+      "podzial": "do-mek",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "domu": {
+      "podzial": "do-mu",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "dostał": {
+      "podzial": "do-stał",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "doszedł": {
+      "podzial": "do-szedł",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "dotarł": {
+      "podzial": "do-tarł",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "drapał": {
+      "podzial": "dra-pał",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "drewniany": {
+      "podzial": "drew-nia-ny",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "drodze": {
+      "podzial": "dro-dze",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "droga": {
+      "podzial": "dro-ga",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "drzewie": {
+      "podzial": "drze-wie",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "drżał": {
+      "podzial": "drżał",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "dumny": {
+      "podzial": "dum-ny",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "dym": {
+      "podzial": "dym",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "dzisiaj": {
+      "podzial": "dzi-siaj",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "dziób": {
+      "podzial": "dziób",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "dziękuję": {
+      "podzial": "dzię-ku-ję",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "długie": {
+      "podzial": "dłu-gie",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "długo": {
+      "podzial": "dłu-go",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "długą": {
+      "podzial": "dłu-gą",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "falach": {
+      "podzial": "fa-lach",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "flagę": {
+      "podzial": "fla-gę",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "frunęła": {
+      "podzial": "fru-nę-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "garnka": {
+      "podzial": "garn-ka",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "gdzie": {
+      "podzial": "gdzie",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "go": {
+      "podzial": "go",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "groźny": {
+      "podzial": "groź-ny",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "gruby": {
+      "podzial": "gru-by",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "gwiazdkami": {
+      "podzial": "gwiazd-ka-mi",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "gwiazdy": {
+      "podzial": "gwiaz-dy",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "góra": {
+      "podzial": "gó-ra",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "górami": {
+      "podzial": "gó-ra-mi",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "góry": {
+      "podzial": "gó-ry",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "górze": {
+      "podzial": "gó-rze",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "głowie": {
+      "podzial": "gło-wie",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "głowę": {
+      "podzial": "gło-wę",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "głośno": {
+      "podzial": "głoś-no",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "głębokiej": {
+      "podzial": "głę-bo-kiej",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "hak": {
+      "podzial": "hak",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "huknęła": {
+      "podzial": "huk-nę-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "ich": {
+      "podzial": "ich",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "idź": {
+      "podzial": "idź",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "inni": {
+      "podzial": "in-ni",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "jabłek": {
+      "podzial": "jab-łek",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "jak": {
+      "podzial": "jak",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "jaskini": {
+      "podzial": "jas-ki-ni",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "jasny": {
+      "podzial": "jas-ny",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "je": {
+      "podzial": "je",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "jedli": {
+      "podzial": "jed-li",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "jej": {
+      "podzial": "jej",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "jest": {
+      "podzial": "jest",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "już": {
+      "podzial": "już",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "ją": {
+      "podzial": "ją",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "jęknął": {
+      "podzial": "jęk-nął",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "kamienia": {
+      "podzial": "ka-mie-nia",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "kamieniu": {
+      "podzial": "ka-mie-niu",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "kamienny": {
+      "podzial": "ka-mien-ny",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "kamień": {
+      "podzial": "ka-mień",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "kap": {
+      "podzial": "kap",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "kapała": {
+      "podzial": "ka-pa-ła",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "kapitan": {
+      "podzial": "ka-pi-tan",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "każdy": {
+      "podzial": "każ-dy",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "konie": {
+      "podzial": "ko-nie",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "kopnął": {
+      "podzial": "kop-nął",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "koszyk": {
+      "podzial": "ko-szyk",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "kowala": {
+      "podzial": "ko-wa-la",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "koło": {
+      "podzial": "ko-ło",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "kołysał": {
+      "podzial": "ko-ły-sał",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "kości": {
+      "podzial": "koś-ci",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "kradł": {
+      "podzial": "kradł",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "krzyknął": {
+      "podzial": "krzyk-nął",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "krzyknęła": {
+      "podzial": "krzyk-nę-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "królem": {
+      "podzial": "kró-lem",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "krótsza": {
+      "podzial": "krót-sza",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "kręta": {
+      "podzial": "krę-ta",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "kto": {
+      "podzial": "kto",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "ktoś": {
+      "podzial": "ktoś",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "kuba": {
+      "podzial": "ku-ba",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "kuchni": {
+      "podzial": "kuch-ni",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "kuźni": {
+      "podzial": "kuź-ni",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "kółko": {
+      "podzial": "kół-ko",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "kąt": {
+      "podzial": "kąt",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "kłapał": {
+      "podzial": "kła-pał",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "lasem": {
+      "podzial": "la-sem",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "lasu": {
+      "podzial": "la-su",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "leciał": {
+      "podzial": "le-ciał",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "leciała": {
+      "podzial": "le-cia-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "leczyć": {
+      "podzial": "le-czyć",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "leżały": {
+      "podzial": "le-ża-ły",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "liny": {
+      "podzial": "li-ny",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "lubił": {
+      "podzial": "lu-bił",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "ludzie": {
+      "podzial": "lu-dzie",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "lustro": {
+      "podzial": "lus-tro",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "lśniła": {
+      "podzial": "lśni-ła",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "machał": {
+      "podzial": "ma-chał",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "machnął": {
+      "podzial": "mach-nął",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "magiem": {
+      "podzial": "ma-giem",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "majtkiem": {
+      "podzial": "majt-kiem",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "mamy": {
+      "podzial": "ma-my",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "martwił": {
+      "podzial": "mar-twił",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "masła": {
+      "podzial": "mas-ła",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "mały": {
+      "podzial": "ma-ły",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "małym": {
+      "podzial": "ma-łym",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "medal": {
+      "podzial": "me-dal",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "merlin": {
+      "podzial": "mer-lin",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "merlina": {
+      "podzial": "mer-li-na",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "miał": {
+      "podzial": "miał",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "miała": {
+      "podzial": "mia-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "miecz": {
+      "podzial": "miecz",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "mieczem": {
+      "podzial": "mie-czem",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "mieli": {
+      "podzial": "mie-li",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "mieszkał": {
+      "podzial": "miesz-kał",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "moc": {
+      "podzial": "moc",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "mocno": {
+      "podzial": "moc-no",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "mogę": {
+      "podzial": "mo-gę",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "moja": {
+      "podzial": "mo-ja",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "mokrych": {
+      "podzial": "mo-krych",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "most": {
+      "podzial": "most",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "mostem": {
+      "podzial": "mos-tem",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "mostu": {
+      "podzial": "mos-tu",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "moście": {
+      "podzial": "moś-cie",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "możesz": {
+      "podzial": "mo-żesz",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "mrugnęła": {
+      "podzial": "mrug-nę-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "mu": {
+      "podzial": "mu",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "musiał": {
+      "podzial": "mu-siał",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "mył": {
+      "podzial": "mył",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "myślał": {
+      "podzial": "myś-lał",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "mógł": {
+      "podzial": "mógł",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "mój": {
+      "podzial": "mój",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "mądrym": {
+      "podzial": "mą-drym",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "młot": {
+      "podzial": "młot",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "nad": {
+      "podzial": "nad",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "nagle": {
+      "podzial": "nag-le",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "najpierw": {
+      "podzial": "naj-pierw",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "nawet": {
+      "podzial": "na-wet",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "nie": {
+      "podzial": "nie",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "niego": {
+      "podzial": "nie-go",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "niej": {
+      "podzial": "niej",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "nigdy": {
+      "podzial": "nig-dy",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "nigdzie": {
+      "podzial": "nig-dzie",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "nikt": {
+      "podzial": "nikt",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "nim": {
+      "podzial": "nim",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "nimi": {
+      "podzial": "ni-mi",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "niósł": {
+      "podzial": "niósł",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "noc": {
+      "podzial": "noc",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "nocy": {
+      "podzial": "no-cy",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "nogi": {
+      "podzial": "no-gi",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "nosił": {
+      "podzial": "no-sił",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "nowe": {
+      "podzial": "no-we",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "nowy": {
+      "podzial": "no-wy",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "noże": {
+      "podzial": "no-że",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "o": {
+      "podzial": "o",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "oczu": {
+      "podzial": "o-czu",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "oczy": {
+      "podzial": "o-czy",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "od": {
+      "podzial": "od",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "odbił": {
+      "podzial": "od-bił",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "oddaj": {
+      "podzial": "od-daj",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "oddam": {
+      "podzial": "od-dam",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "oddała": {
+      "podzial": "od-da-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "odszedł": {
+      "podzial": "od-szedł",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "odważny": {
+      "podzial": "od-waż-ny",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "ogień": {
+      "podzial": "o-gień",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "ognia": {
+      "podzial": "og-nia",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "ogniem": {
+      "podzial": "og-niem",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "ogon": {
+      "podzial": "o-gon",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "ogonem": {
+      "podzial": "o-go-nem",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "okiem": {
+      "podzial": "o-kiem",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "okna": {
+      "podzial": "ok-na",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "olek": {
+      "podzial": "o-lek",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "oparli": {
+      "podzial": "o-par-li",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "orzechy": {
+      "podzial": "o-rze-chy",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "osiem": {
+      "podzial": "o-siem",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "owce": {
+      "podzial": "ow-ce",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "padł": {
+      "podzial": "padł",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "pająk": {
+      "podzial": "pa-jąk",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "pająka": {
+      "podzial": "pa-ją-ka",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "palił": {
+      "podzial": "pa-lił",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "patrzyli": {
+      "podzial": "pa-trzy-li",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "pazury": {
+      "podzial": "pa-zu-ry",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "pchnął": {
+      "podzial": "pchnął",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "pewnego": {
+      "podzial": "pew-ne-go",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "pewnej": {
+      "podzial": "pew-nej",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "piecem": {
+      "podzial": "pie-cem",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "pierwszy": {
+      "podzial": "pier-wszy",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "piraci": {
+      "podzial": "pi-ra-ci",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "piratów": {
+      "podzial": "pi-ra-tów",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "pisnęła": {
+      "podzial": "pis-nę-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "pisnęło": {
+      "podzial": "pis-nę-ło",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "pięścią": {
+      "podzial": "pięś-cią",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "plac": {
+      "podzial": "plac",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "placu": {
+      "podzial": "pla-cu",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "plusk": {
+      "podzial": "plusk",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "po": {
+      "podzial": "po",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "pobiegł": {
+      "podzial": "po-biegł",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "pochodnię": {
+      "podzial": "po-chod-nię",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "pociągnął": {
+      "podzial": "po-ciąg-nął",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "pod": {
+      "podzial": "pod",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "podszedł": {
+      "podzial": "pod-szedł",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "pokład": {
+      "podzial": "pok-ład",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "pola": {
+      "podzial": "po-la",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "poleciał": {
+      "podzial": "po-le-ciał",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "pomogę": {
+      "podzial": "po-mo-gę",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "powiedział": {
+      "podzial": "po-wie-dział",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "precz": {
+      "podzial": "precz",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "promień": {
+      "podzial": "pro-mień",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "prosto": {
+      "podzial": "pros-to",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "proszę": {
+      "podzial": "pro-szę",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "przejść": {
+      "podzial": "przejść",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "przeszedł": {
+      "podzial": "prze-szedł",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "przez": {
+      "podzial": "przez",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "przychodzić": {
+      "podzial": "przy-cho-dzić",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "przypalił": {
+      "podzial": "przy-pa-lił",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "psa": {
+      "podzial": "psa",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "puf": {
+      "podzial": "puf",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "puste": {
+      "podzial": "pus-te",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "pusty": {
+      "podzial": "pus-ty",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "pyska": {
+      "podzial": "pys-ka",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "pójdziesz": {
+      "podzial": "pój-dziesz",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "pójdę": {
+      "podzial": "pój-dę",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "pół": {
+      "podzial": "pół",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "późno": {
+      "podzial": "póź-no",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "pękł": {
+      "podzial": "pękł",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "płynął": {
+      "podzial": "pły-nął",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "pływali": {
+      "podzial": "pły-wa-li",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "pływał": {
+      "podzial": "pły-wał",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "rano": {
+      "podzial": "ra-no",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "ratunku": {
+      "podzial": "ra-tun-ku",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "razem": {
+      "podzial": "ra-zem",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "robiła": {
+      "podzial": "ro-bi-ła",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "ryczał": {
+      "podzial": "ry-czał",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "ryknął": {
+      "podzial": "ryk-nął",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "rzeki": {
+      "podzial": "rze-ki",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "rzeką": {
+      "podzial": "rze-ką",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "rzekę": {
+      "podzial": "rze-kę",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "różdżką": {
+      "podzial": "różdż-ką",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "ręki": {
+      "podzial": "rę-ki",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "ręku": {
+      "podzial": "rę-ku",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "sapał": {
+      "podzial": "sa-pał",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "schował": {
+      "podzial": "scho-wał",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "serce": {
+      "podzial": "ser-ce",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "siana": {
+      "podzial": "sia-na",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "się": {
+      "podzial": "się",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "siły": {
+      "podzial": "si-ły",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "skakał": {
+      "podzial": "ska-kał",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "skoczył": {
+      "podzial": "sko-czył",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "smok": {
+      "podzial": "smok",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "smoka": {
+      "podzial": "smo-ka",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "smutna": {
+      "podzial": "smut-na",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "sobie": {
+      "podzial": "so-bie",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "sową": {
+      "podzial": "so-wą",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "spadła": {
+      "podzial": "spad-ła",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "spalone": {
+      "podzial": "spa-lo-ne",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "spać": {
+      "podzial": "spać",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "spod": {
+      "podzial": "spod",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "sprytny": {
+      "podzial": "spryt-ny",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "spróbuję": {
+      "podzial": "spró-bu-ję",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "stadem": {
+      "podzial": "sta-dem",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "stanął": {
+      "podzial": "sta-nął",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "stara": {
+      "podzial": "sta-ra",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "stary": {
+      "podzial": "sta-ry",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "statek": {
+      "podzial": "sta-tek",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "statku": {
+      "podzial": "stat-ku",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "stać": {
+      "podzial": "stać",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "stał": {
+      "podzial": "stał",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "stogi": {
+      "podzial": "sto-gi",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "stoi": {
+      "podzial": "sto-i",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "strachu": {
+      "podzial": "stra-chu",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "stroma": {
+      "podzial": "stro-ma",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "stół": {
+      "podzial": "stół",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "stąd": {
+      "podzial": "stąd",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "swój": {
+      "podzial": "swój",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "syczał": {
+      "podzial": "sy-czał",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "synem": {
+      "podzial": "sy-nem",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "szable": {
+      "podzial": "szab-le",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "szafie": {
+      "podzial": "sza-fie",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "szary": {
+      "podzial": "sza-ry",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "szedł": {
+      "podzial": "szedł",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "szepnął": {
+      "podzial": "szep-nął",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "szli": {
+      "podzial": "szli",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "szukali": {
+      "podzial": "szu-ka-li",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "szukał": {
+      "podzial": "szu-kał",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "szur": {
+      "podzial": "szur",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "szybciej": {
+      "podzial": "szyb-ciej",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "słońca": {
+      "podzial": "słoń-ca",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "słońce": {
+      "podzial": "słoń-ce",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "tacie": {
+      "podzial": "ta-cie",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "tam": {
+      "podzial": "tam",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "tarczy": {
+      "podzial": "tar-czy",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "tarczą": {
+      "podzial": "tar-czą",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "tarczę": {
+      "podzial": "tar-czę",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "targu": {
+      "podzial": "tar-gu",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "tata": {
+      "podzial": "ta-ta",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "ten": {
+      "podzial": "ten",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "teraz": {
+      "podzial": "te-raz",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "tkwił": {
+      "podzial": "tkwił",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "to": {
+      "podzial": "to",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "tomek": {
+      "podzial": "to-mek",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "topór": {
+      "podzial": "to-pór",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "tosia": {
+      "podzial": "to-sia",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "tosiu": {
+      "podzial": "to-siu",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "tosią": {
+      "podzial": "to-sią",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "trochę": {
+      "podzial": "tro-chę",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "troll": {
+      "podzial": "troll",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "trolla": {
+      "podzial": "trol-la",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "trolle": {
+      "podzial": "trol-le",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "trząsł": {
+      "podzial": "trząsł",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "tu": {
+      "podzial": "tu",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "tylko": {
+      "podzial": "tyl-ko",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "tę": {
+      "podzial": "tę",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "uciekł": {
+      "podzial": "u-ciekł",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "ucieszył": {
+      "podzial": "u-cie-szył",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "uczta": {
+      "podzial": "ucz-ta",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "ujadał": {
+      "podzial": "u-ja-dał",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "uniósł": {
+      "podzial": "u-niósł",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "usiadł": {
+      "podzial": "u-siadł",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "walił": {
+      "podzial": "wa-lił",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "warczał": {
+      "podzial": "war-czał",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "wiatr": {
+      "podzial": "wiatr",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "wiał": {
+      "podzial": "wiał",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "widział": {
+      "podzial": "wi-dział",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "wieczorem": {
+      "podzial": "wie-czo-rem",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "wiedział": {
+      "podzial": "wie-dział",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "wielka": {
+      "podzial": "wiel-ka",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "wielki": {
+      "podzial": "wiel-ki",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "wielkim": {
+      "podzial": "wiel-kim",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "wielu": {
+      "podzial": "wie-lu",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "wiewiórka": {
+      "podzial": "wie-wiór-ka",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "wiewiórki": {
+      "podzial": "wie-wiór-ki",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "wieży": {
+      "podzial": "wie-ży",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "wieżę": {
+      "podzial": "wie-żę",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "wiosce": {
+      "podzial": "wios-ce",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "wioski": {
+      "podzial": "wios-ki",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "woda": {
+      "podzial": "wo-da",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "wody": {
+      "podzial": "wo-dy",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "wodę": {
+      "podzial": "wo-dę",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "wojak": {
+      "podzial": "wo-jak",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "wołali": {
+      "podzial": "wo-ła-li",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "wołał": {
+      "podzial": "wo-łał",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "wpadał": {
+      "podzial": "wpa-dał",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "wpadli": {
+      "podzial": "wpad-li",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "wpadniesz": {
+      "podzial": "wpad-niesz",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "wpadł": {
+      "podzial": "wpadł",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "wracał": {
+      "podzial": "wra-cał",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "wrócił": {
+      "podzial": "wró-cił",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "wróciła": {
+      "podzial": "wró-ci-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "wstał": {
+      "podzial": "wstał",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "wszyscy": {
+      "podzial": "wszys-cy",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "wyjmie": {
+      "podzial": "wyj-mie",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "wyjąć": {
+      "podzial": "wy-jąć",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "wyjść": {
+      "podzial": "wyjść",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "wyskoczył": {
+      "podzial": "wy-sko-czył",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "wysoko": {
+      "podzial": "wy-so-ko",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "wysoką": {
+      "podzial": "wy-so-ką",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "wyszedł": {
+      "podzial": "wy-szedł",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "wyszli": {
+      "podzial": "wysz-li",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "wył": {
+      "podzial": "wył",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "wziął": {
+      "podzial": "wziął",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "wzięła": {
+      "podzial": "wzię-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "włożył": {
+      "podzial": "wło-żył",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "za": {
+      "podzial": "za",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "zagadka": {
+      "podzial": "za-gad-ka",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "zagadki": {
+      "podzial": "za-gad-ki",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "zagrody": {
+      "podzial": "za-gro-dy",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "zajrzał": {
+      "podzial": "zaj-rzał",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "zamiast": {
+      "podzial": "za-miast",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "zamienił": {
+      "podzial": "za-mie-nił",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "zamknęli": {
+      "podzial": "zam-knę-li",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "zasłonił": {
+      "podzial": "za-sło-nił",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "zawołał": {
+      "podzial": "za-wo-łał",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "zaśmiał": {
+      "podzial": "za-śmiał",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "zbladł": {
+      "podzial": "zbladł",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "zdrowe": {
+      "podzial": "zdro-we",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "ze": {
+      "podzial": "ze",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "zgubiona": {
+      "podzial": "zgu-bio-na",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "zielony": {
+      "podzial": "zie-lo-ny",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "ziemi": {
+      "podzial": "zie-mi",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "zimno": {
+      "podzial": "zim-no",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "zimny": {
+      "podzial": "zim-ny",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "zjechał": {
+      "podzial": "zje-chał",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "zmienia": {
+      "podzial": "zmie-nia",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "zobaczyć": {
+      "podzial": "zo-ba-czyć",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "zobaczył": {
+      "podzial": "zo-ba-czył",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "zostanie": {
+      "podzial": "zo-sta-nie",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "zrobiła": {
+      "podzial": "zro-bi-ła",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "zupą": {
+      "podzial": "zu-pą",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "zwiał": {
+      "podzial": "zwiał",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "zęby": {
+      "podzial": "zę-by",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "złapał": {
+      "podzial": "zła-pał",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "złota": {
+      "podzial": "zło-ta",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "złoto": {
+      "podzial": "zło-to",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "złoty": {
+      "podzial": "zło-ty",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "złości": {
+      "podzial": "złoś-ci",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "zły": {
+      "podzial": "zły",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "ładowni": {
+      "podzial": "ła-dow-ni",
+      "zrodlo": "czytanka 01, przegląd AI"
+    },
+    "łóżkiem": {
+      "podzial": "łóż-kiem",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "łąką": {
+      "podzial": "łą-ką",
+      "zrodlo": "czytanka 04, przegląd AI"
+    },
+    "ścianą": {
+      "podzial": "ścia-ną",
+      "zrodlo": "czytanka 02, przegląd AI"
+    },
+    "ściskał": {
+      "podzial": "ścis-kał",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "śmiali": {
+      "podzial": "śmia-li",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "śmiał": {
+      "podzial": "śmiał",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "śmie": {
+      "podzial": "śmie",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "środka": {
+      "podzial": "środ-ka",
+      "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "świecił": {
+      "podzial": "świe-cił",
+      "zrodlo": "czytanka 03, przegląd AI"
+    },
+    "że": {
+      "podzial": "że",
+      "zrodlo": "czytanka 06, przegląd AI"
+    },
+    "żył": {
+      "podzial": "żył",
+      "zrodlo": "czytanka 05, przegląd AI"
     }
   }
 }

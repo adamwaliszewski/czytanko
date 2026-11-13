@@ -316,6 +316,21 @@ button {
     width: auto;
   }
 }
+.ksiazka--wkrotce {
+  cursor: default;
+}
+.ksiazka--wkrotce .ksiazka__okladka {
+  background: transparent;
+  box-shadow: none;
+  border: 2px dashed var(--cz-dot);
+}
+.ksiazka--wkrotce .ksiazka__krawedz {
+  display: none;
+}
+.ksiazka--wkrotce .ksiazka__tytul {
+  color: var(--cz-muted);
+  font-weight: 400;
+}
 .ksiazka__krawedz {
   position: absolute;
   left: 6px;

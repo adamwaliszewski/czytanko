@@ -93,7 +93,8 @@ Do rozstrzygnięcia:
 
 Status: `rozstrzygnięte` → [specyfikacja §2.5](specs/mechanizm-sylabizacji.md#2-silnik-reguł):
 konwencja szkolna, stała, bez ustawienia w aplikacji; algorytm i przykłady
-w specyfikacji. Wynikło z tego nowe pytanie Q-19.
+w specyfikacji. Uzupełnienie po przeglądzie: para zwarta + r/rz nie jest
+rozdzielana (o-gród, pa-trzy). Wynikło z tego nowe pytanie Q-19.
 
 ### Q-06 · Połączenia „au” i „eu” — jaki podział domyślny?
 

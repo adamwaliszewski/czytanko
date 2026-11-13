@@ -29,7 +29,7 @@ const silnik = new Silnik(dane);
 const { bledy, zgodnosc } = waliduj(silnik, wzorcowe, czytanki);
 
 console.log(`Zestaw wzorcowy: ${zgodnosc.zgodne}/${zgodnosc.wszystkie} zgodnych`);
-console.log(`Czytanki: ${czytanki.length}${czytanki.some((c) => c.przyklad) ? ' (w tym przykładowe)' : ''}`);
+console.log(`Czytanki: ${czytanki.filter((c) => !c.wkrotce).length} gotowych, ${czytanki.filter((c) => c.wkrotce).length} „wkrótce”`);
 if (bledy.length) {
   console.error(`\nBuild danych przerwany (${bledy.length}):`);
   for (const b of bledy) console.error(`  ✗ ${b}`);

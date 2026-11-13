@@ -23,13 +23,20 @@ export function Start({ czytanki, teksty, onCzytanka, onTekst, onUstawienia }: P
       <h2 class="etykieta">Czytanki</h2>
       <div class="ksiazki">
         {czytanki.map((c) => (
-          <button key={c.kolejnosc} type="button" class="ksiazka" onClick={() => onCzytanka(c)}>
+          <button
+            key={c.kolejnosc}
+            type="button"
+            class={`ksiazka ${c.wkrotce ? 'ksiazka--wkrotce' : ''}`}
+            disabled={c.wkrotce}
+            aria-label={c.wkrotce ? `Czytanka ${c.kolejnosc}: wkrótce` : undefined}
+            onClick={() => onCzytanka(c)}
+          >
             {[9, 6, 3].map((p) => (
               <span key={p} class="ksiazka__krawedz" style={{ right: `${-p}px`, top: `${p * 0.66}px`, bottom: `${p * 0.66}px` }} aria-hidden="true" />
             ))}
             <span class="ksiazka__okladka">
               <span class="ksiazka__numer">{c.kolejnosc}</span>
-              <span class="ksiazka__tytul">{c.tytul}</span>
+              <span class="ksiazka__tytul">{c.wkrotce ? 'Wkrótce' : c.tytul}</span>
             </span>
           </button>
         ))}

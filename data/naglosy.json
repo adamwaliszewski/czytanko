@@ -1,5 +1,5 @@
 {
-  "wersja": 2,
+  "wersja": 3,
   "status": "propozycja – źródło 1 z 2 (spec §2.4); czeka na zliczenie z listy słów i przegląd autora bazy",
   "zrodlo": {
     "model": "claude-opus-5-5",
@@ -108,7 +108,6 @@
     "szw": "szwagier",
     "sł": "słoń",
     "tch": "tchórz",
-    "tk": "tkać",
     "tl": "tlen",
     "tr": "trawa",
     "trw": "trwać",
@@ -190,9 +189,11 @@
     "gz": "tylko „gzyms”",
     "gż": "tylko „gżegżółka”",
     "ćp": "tylko potoczne „ćpać”",
-    "źdźb": "tylko „źdźbło”"
+    "źdźb": "tylko „źdźbło”",
+    "tk": "„tkać”, „tkwić” to nagłos, ale w środku wyrazu daje „Bar-tku”, „maj-tkiem” obok „Bar-tek”; odrzucony przy przeglądzie czytanek"
   },
   "zmiany": [
-    "v2: poprawki zapisu miękkości wg spec §2.5 (chc→chć, dodane śń, mń, dń, pś, kć), wykryte przy porównaniu z listą pl_50k"
+    "v2: poprawki zapisu miękkości wg spec §2.5 (chc→chć, dodane śń, mń, dń, pś, kć), wykryte przy porównaniu z listą pl_50k",
+    "v3: „tk” przeniesione do odrzuconych (przegląd czytanek, 2026-11-13)"
   ]
 }
