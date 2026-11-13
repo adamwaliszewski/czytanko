@@ -247,12 +247,12 @@ Wzorce służą tylko jako sygnał ostrzegawczy przy kuracji, ale trzeba
 potwierdzić, czy dane od nich pochodne (np. lista słów do przeglądu) mogą
 trafić do repozytorium i APK.
 
-Status: częściowo rozstrzygnięte → [specyfikacja §7](specs/mechanizm-sylabizacji.md#7-runda-startowa-jednorazowo):
-- lista słów: **KWJP (IPI PAN)**. Licencji nie udało się jeszcze potwierdzić
-  (strona projektu niedostępna z sesji, wyszukiwanie nie dało warunków).
-  **Blokuje rundę startową**, nie blokuje implementacji silnika.
-- wzorce LibreOffice `hyph_pl_PL`: GNU LGPL; używane tylko lokalnie jako
-  sygnał ostrzegawczy, nie trafiają do repozytorium ani APK.
+Status: `rozstrzygnięte` → [`data/ZRODLA.md`](../data/ZRODLA.md), [specyfikacja §7](specs/mechanizm-sylabizacji.md#7-runda-startowa-jednorazowo):
+- lista słów: **FrequencyWords `pl_50k`**, CC BY-SA 4.0 (licencja potwierdzona
+  w README repozytorium). Dane wyprowadzone wydajemy na CC BY-SA 4.0 ze
+  wskazaniem źródła. KWJP odrzucone: strona projektu niedostępna, licencji nie
+  dało się potwierdzić.
+- wzorce LibreOffice `hyph_pl_PL`: GNU LGPL; używane tylko lokalnie.
 
 ### Q-18 · Format i miejsce czytanek
 

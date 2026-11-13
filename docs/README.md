@@ -30,9 +30,8 @@ otwarte pytania; implementację zaczynamy od dokumentów `accepted`.
 ## Aktualny etap
 
 Przegląd szkiców PRD i specyfikacji prawie zakończony: rozstrzygnięte są
-wszystkie pytania poza trzema częściowymi w [open-questions.md](open-questions.md):
-kolory (Q-13, czekają na projekt graficzny), licencja listy słów KWJP (Q-17,
-blokuje tylko rundę startową) i apostrofy (Q-08). Interfejs jest w projektowaniu
+wszystkie pytania poza dwoma częściowymi w [open-questions.md](open-questions.md):
+kolory (Q-13, czekają na projekt graficzny) i apostrofy (Q-08). Interfejs jest w projektowaniu
 ([handoff](design/handoff-claude-design.md)).
 
 Następny krok: podniesienie PRD i specyfikacji do statusu `accepted`

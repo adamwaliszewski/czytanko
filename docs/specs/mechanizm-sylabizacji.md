@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.10
+version: 0.11
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -164,8 +164,7 @@ Opcjonalny tryb API korzysta z dokładnie tego samego formatu. Uruchamia się ty
 
 ## 7. Runda startowa (jednorazowo)
 
-0. **Warunek wstępny:** potwierdzenie licencji listy słów (poniżej) i zapisanie jej w `data/ZRODLA.md`.
-1. Pobranie listy około 50 tys. najczęstszych polskich słów (formy wyrazowe, nie lematy). Źródło: listy frekwencyjne **KWJP** (Korpus Współczesnego Języka Polskiego, IPI PAN).
+1. Pobranie listy około 50 tys. najczęstszych polskich słów (formy wyrazowe, nie lematy). Źródło: **FrequencyWords `pl_50k`** (napisy filmowe OpenSubtitles 2018, licencja CC BY-SA 4.0), pobierane z przypiętego commitu; szczegóły w `data/ZRODLA.md`.
 2. Uruchomienie na niej silnika reguł.
 3. Dla porównania uruchomienie niezależnej metody: wzorców dzielenia wyrazów z LibreOffice. Liczą się tylko granice wewnątrz słowa, bo ta metoda ma inną konwencję i służy wyłącznie jako sygnał ostrzegawczy. Wzorce (`hyph_pl_PL`, licencja GNU LGPL) skrypt pobiera do lokalnej pamięci podręcznej poza kontrolą wersji; nie są przechowywane w repozytorium ani dołączane do APK.
 4. Przegląd partiami słów z rozbieżnością albo niską pewnością.
