@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.8
+version: 0.9
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -47,14 +47,20 @@ Każde słowo przechodzi przez te same kroki:
 4. **Zbitki spółgłosek między jądrami.**
     - Brak spółgłoski: podział między samogłoskami.
     - Jedna spółgłoska: idzie do następnej sylaby (o-ko).
-    - Dwie lub więcej: decyduje tabela dozwolonych nagłosów. Program buduje ją automatycznie z listy słów, zbierając zbitki, od których zaczynają się polskie wyrazy.
+    - Dwie lub więcej: decyduje tabela dozwolonych nagłosów (`data/naglosy.json`). Tabela powstaje z dwóch niezależnych źródeł (Q-19):
+        1. **Propozycja Claude Opus**: model wypisuje nagłosy na podstawie wiedzy o języku, każdy z przykładowym słowem, oraz listę nagłosów świadomie odrzuconych z uzasadnieniem (np. marginalne „łk” z „łkać”). Polecenie jest zapisane w repozytorium (`tools/prompts/naglosy.md`), a w pliku tabeli zapisany jest model i data, żeby wynik dało się odtworzyć.
+        2. **Zliczenie z listy słów** (§7): zbitki, od których zaczynają się co najmniej 3 różne słowa.
+
+        Nagłos z obu źródeł trafia do tabeli. Rozbieżności (tylko w jednym źródle albo nagłos z listy słów, który Opus odrzucił) rozstrzyga ręcznie autor bazy. Tabela jest wersjonowana w `data/`, a każda jej zmiana jest sprawdzana na zestawie wzorcowym, tak jak nowa reguła (§5.3).
     - Jaką strategię wybrać przy zbitkach, ustala parametr konwencji. Przykład różnicy: szkolne „mat-ka” wobec fonetycznego „ma-tka”.
 5. **Konwencja szkolna** (jedyna w v1, stała, bez ustawienia w aplikacji). Dla zbitki spółgłosek C₁…Cₙ (n ≥ 2, liczonych w grafemach) między dwoma jądrami:
     1. Sprawdź kolejno k = 1, 2, …, n−1.
     2. Jeśli C₍ₖ₊₁₎…Cₙ jest dozwolonym nagłosem, granica sylaby wypada po Cₖ. Koniec.
     3. Pojedyncza spółgłoska zawsze jest dozwolonym nagłosem, więc dla k = n−1 granica zawsze się znajdzie.
 
-    Spółgłoska ze zmiękczającym „i” (np. „ni”, „si”, „bi” przed samogłoską) liczy się jako jeden grafem, zarówno w zbitce, jak i w tabeli nagłosów.
+    Spółgłoska ze zmiękczającym „i” (np. „ni”, „si”, „bi” przed samogłoską) liczy się jako jeden grafem. W tabeli nagłosów „si”, „ci”, „zi”, „ni”, „dzi” zapisuje się jako ś, ć, ź, ń, dź („gniazdo” → „gń”), a po innych spółgłoskach „i” się pomija („zbiór” → „zb”).
+
+    Przy zbitce dwóch spółgłosek tabela nie ma znaczenia: już dla k = 1 reszta to jedna spółgłoska, więc granica zawsze wypada w środku (mat-ka). Tabela rozstrzyga dopiero zbitki trzech i więcej spółgłosek.
 
     Przykłady (wchodzą do zestawu wzorcowego):
 
@@ -65,7 +71,7 @@ Każde słowo przechodzi przez te same kroki:
     | piłka | pił-ka | „k” – dozwolony |
     | siostra | sios-tra | „tr” – dozwolony |
     | lampka | lamp-ka | „pk” – niedozwolony, „k” – dozwolony |
-    | jabłko | jabł-ko | „łk” – niedozwolony |
+    | jabłko | jabł-ko | „łk” – odrzucony przy przeglądzie („łkać” jest marginalny) |
     | gwiazdka | gwiazd-ka | „dk” – niedozwolony |
     | zmarszczka | zmarszcz-ka | „szczk”, „czk” – niedozwolone |
     | końce | koń-ce | „c” – dozwolony |

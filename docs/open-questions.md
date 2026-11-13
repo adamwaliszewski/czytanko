@@ -157,7 +157,9 @@ Przy konwencji szkolnej każdy nadmiarowy nagłos bezpośrednio zmienia podział
 Do ustalenia: minimalna liczba różnych słów, od których zbitka musi się
 zaczynać; czy tabela przechodzi ręczny przegląd i jest wersjonowana w `data/`.
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [specyfikacja §2.4](specs/mechanizm-sylabizacji.md#2-silnik-reguł):
+dwa niezależne źródła (propozycja Claude Opus + zliczenie z listy słów, próg 3),
+rozbieżności rozstrzyga autor bazy, tabela wersjonowana w `data/`.
 
 ---
 
