@@ -4,6 +4,7 @@
 |---|---|---|
 | [PRD](product/prd.md) | Co budujemy, dla kogo i czego świadomie nie robimy | szkic |
 | [Mechanizm sylabizacji](specs/mechanizm-sylabizacji.md) | Jak tekst jest dzielony na sylaby i jak rozwija się baza wyjątków | szkic |
+| [Handoff dla Claude Design](design/handoff-claude-design.md) | Brief do projektu interfejsu: ekrany, reguły tekstu, kryteria palety | gotowy |
 | [Otwarte pytania](open-questions.md) | Niespójności i luki znalezione w przeglądzie | żywy dokument |
 | [Decyzje (ADR)](decisions/) | Decyzje architektoniczne i procesowe z uzasadnieniem | — |
 
