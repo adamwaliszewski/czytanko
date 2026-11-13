@@ -1,0 +1,99 @@
+---
+title: Mechanizm sylabizacji – specyfikacja
+status: draft
+version: 0.1
+updated: 2026-11-13
+parent: ../product/prd.md
+---
+
+# Mechanizm sylabizacji – specyfikacja
+
+## 1. Ścieżka przetwarzania
+
+Każde słowo przechodzi przez te same kroki:
+
+**tokenizacja → normalizacja → wyjątki → silnik reguł → ocena pewności → wynik**
+
+- **Tokenizacja** oddziela słowa od interpunkcji i liczb.
+- **Normalizacja** zamienia litery na małe, a program zapamiętuje oryginalną wielkość liter, żeby ją potem odtworzyć.
+- Najpierw sprawdzane są **wyjątki**. Jeśli żaden nie pasuje, słowo dzieli **silnik reguł**.
+
+## 2. Silnik reguł
+
+1. **Grafemy.** Program łączy dwuznaki w jedną jednostkę: ch, cz, dz, dź, dż, rz, sz.
+2. **Jądra sylab.** Jądrem jest każda samogłoska: a ą e ę i o ó u y.
+3. **„i” przed samogłoską.**
+    - Po s, c, z, n, dz zawsze tylko zmiękcza (sie, cia, dzia), więc nie tworzy osobnej sylaby. Tu reguła jest pewna.
+    - Po innych spółgłoskach zwykle też zmiękcza (bia-ły, kie-dy). W słowach obcych bywa jednak osobną sylabą (kli-ent, di-e-ta). Takie słowo program dzieli według reguły i dostaje niską pewność.
+4. **Zbitki spółgłosek między jądrami.**
+    - Brak spółgłoski: podział między samogłoskami.
+    - Jedna spółgłoska: idzie do następnej sylaby (o-ko).
+    - Dwie lub więcej: decyduje tabela dozwolonych nagłosów. Program buduje ją automatycznie z listy słów, zbierając zbitki, od których zaczynają się polskie wyrazy.
+    - Jaką strategię wybrać przy zbitkach, ustala parametr konwencji. Przykład różnicy: szkolne „mat-ka” wobec fonetycznego „ma-tka”.
+
+## 3. Wyjątki jako drzewo prefiksów
+
+To jest najważniejszy element. Wyjątek nie zapisuje całego gotowego słowa, tylko wymuszone granice na początku słowa. Resztę silnik dzieli normalnie, więc jeden wpis obejmuje wszystkie formy odmiany:
+
+```
+pod|ziem*   → pod-ziem-ny, pod-ziem-ia
+po|dziel*   → po-dzie-lić, po-dzia-łu
+ro|zum*     → ro-zum, ro-zu-mieć
+mar|zn*     → mar-znąć
+```
+
+W „podziemny” i „podzielić” są te same litery, a podział jest inny. Bez takiego wpisu silnik nie ma szans tego rozróżnić. Znak `|` przy okazji rozbija dwuznak, gdy trzeba (d|z, r|z).
+
+Gdy pasuje kilka wpisów, program ustala pierwszeństwo tak:
+
+1. pełne słowo poprawione przez użytkownika,
+2. pełne słowo poprawione przez AI,
+3. najdłuższy pasujący wzorzec (przy remisie wygrywa użytkownik),
+4. silnik reguł.
+
+## 4. Pewność i kolejka
+
+Pewność całego słowa to najniższa pewność spośród decyzji, które przy nim zapadły. Niską pewność dają między innymi:
+
+- „i” przed samogłoską po spółgłosce innej niż s, c, z, n, dz,
+- zbitka trzech lub więcej spółgłosek,
+- możliwa granica przedrostka przy dz, rz albo dż,
+- połączenia au i eu,
+- słowo spoza listy częstych słów,
+- wielka litera w środku zdania.
+
+Słowa poniżej progu pewności trafiają do kolejki razem ze zdaniem, w którym wystąpiły, i liczbą wystąpień.
+
+## 5. Runda uczenia z AI
+
+1. **Eksport.** Program przygotowuje paczkę JSON: konwencję, wersję reguł, kolejkę i gotowe polecenie dla AI. Wszystko trafia do schowka.
+2. **Odpowiedź AI.** AI odpowiada w ściśle określonym formacie:
+
+    ```json
+    {"slowa":[{"w":"klient","s":"kli-ent"}],
+     "reguly":[{"wzorzec":"po|dziel*",
+       "przyklady":["podzielić"],
+       "kontrprzyklady":[]}]}
+    ```
+
+3. **Walidacja przy imporcie:**
+    - Po usunięciu myślników musi zostać identyczne słowo, więc AI nie może zmienić żadnej litery.
+    - Każda sylaba musi mieć dokładnie jedno jądro. W przeciwnym razie program pokazuje ostrzeżenie.
+    - Każda nowa reguła jest sprawdzana na całym zestawie wzorcowym (wszystkich zweryfikowanych słowach). Program pokazuje raport typu „zmienia 140 słów, psuje 0 zweryfikowanych” i dopiero wtedy decydujesz, czy ją przyjąć.
+    - Jeśli propozycja AI kłóci się z Twoją poprawką, wygrywa Twoja, a program pokazuje różnicę.
+4. **Zapis zmian.** Każdy import to osobny, numerowany zestaw zmian, który można wycofać.
+
+Opcjonalny tryb API korzysta z dokładnie tego samego formatu. Uruchamia się tylko przyciskiem, nigdy sam.
+
+## 6. Przechowywanie
+
+- **Wersja HTML:** baza wyjątków w IndexedDB, czyli pamięci przeglądarki. Przeglądarka może ją jednak wyczyścić, dlatego jest eksport i import pliku JSON. Ten sam plik pozwala też ręcznie zsynchronizować telefon z komputerem.
+- **Wersja Python:** te same pliki JSON obok skryptu, więc obie wersje korzystają z jednej bazy.
+
+## 7. Runda startowa (jednorazowo)
+
+1. Pobranie listy około 50 tys. najczęstszych polskich słów.
+2. Uruchomienie na niej silnika reguł.
+3. Dla porównania uruchomienie niezależnej metody: wzorców dzielenia wyrazów z LibreOffice. Liczą się tylko granice wewnątrz słowa, bo ta metoda ma inną konwencję i służy wyłącznie jako sygnał ostrzegawczy.
+4. Przegląd partiami słów z rozbieżnością albo niską pewnością.
+5. Utworzenie z tego startowych wyjątków, reguł i zestawu wzorcowego.

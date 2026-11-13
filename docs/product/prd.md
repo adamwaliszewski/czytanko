@@ -1,0 +1,70 @@
+---
+title: PRD – Aplikacja do nauki czytania sylabowego
+status: draft
+version: 0.1
+updated: 2026-11-13
+---
+
+# Product Requirements Document (PRD) – Aplikacja do nauki czytania sylabowego
+
+## 1. Cel produktu
+
+Stworzenie darmowej, minimalistycznej aplikacji na urządzenia z systemem Android, która wspiera dzieci w przejściu do płynnego czytania poprzez automatyczny podział tekstu na sylaby. Aplikacja ma dostarczać spersonalizowane, wolne od rozpraszaczy środowisko czytelnicze.
+
+## 2. Grupa docelowa
+
+Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania zdań oraz czytania prostych tekstów (czytanek), ale potrzebują wsparcia w postaci podziału na sylaby.
+
+## 3. Główne funkcjonalności
+
+*   **Przetwarzanie tekstu własnego:** Możliwość wklejenia dowolnego tekstu ze schowka systemowego (zrezygnowano z bezpośredniego wgrywania plików np. Word).
+*   **Zapisywanie tekstów:** Wklejone teksty zapisują się w pamięci urządzenia (lokalnym magazynie aplikacji), aby można było do nich wrócić bez ponownego wklejania.
+*   **Otwieranie tekstu:** Tekst zawsze otwiera się od pierwszej strony (aplikacja nie zapamiętuje miejsca, w którym dziecko skończyło).
+*   **Wbudowana baza treści:** Aplikacja zawiera gotowy zestaw 10 czytanek o zróżnicowanym poziomie trudności i tematyce. Autorem wszystkich czytanek jest właściciel produktu.
+*   **Podział na sylaby:** Automatyczne dzielenie wklejonego lub wybranego tekstu na sylaby, zgodnie z zasadami języka polskiego. Poprawność każdej reguły musi zostać dokładnie sprawdzona na etapie implementacji. Szczegóły: osobny dokument [„Mechanizm sylabizacji”](../specs/mechanizm-sylabizacji.md).
+
+## 4. Personalizacja i wygląd (UI/UX)
+
+*   **Styl wizualny i interfejs:**
+    *   Ultraniskoprofilowy, czysty i skrajnie minimalistyczny interfejs.
+    *   Tło: Neutralne, matowe (np. złamany biały lub kremowy), zapobiegające odblaskom.
+    *   Czcionka: Czysta, bezszeryfowa, o jednakowej grubości.
+*   **Personalizacja typografii (Ustawienia):**
+    *   Dostosowanie rozmiaru czcionki.
+    *   Dostosowanie odstępów między liniami.
+    *   Dostosowanie odstępów między wyrazami.
+    *   Dostosowanie odstępów między literami.
+    *   Dwa tryby wielkości liter:
+        *   wielkie litery: „ALA MA KOTA. KOT PIJE MLEKO.”
+        *   zwykłe litery: „Ala ma kota. Kot pije mleko.”
+    *   Dwa tryby wyświetlania sylab: naprzemienne kolorowanie (czerwony/niebieski, kolory stałe) lub wyłączone kolorowanie (tylko podział wizualny/odstęp).
+*   **Nawigacja i czytanie (Child-proof UX):**
+    *   Brak ciągłego przewijania (continuous scroll). Zmiana treści odbywa się całymi stronami (model znany z czytników np. Kindle).
+    *   Nawigacja stronami za pomocą wyraźnych przycisków, aktywowanych przytrzymaniem przez chwilę (zabezpieczenie przed przypadkowym wciśnięciem przez dziecko).
+    *   Możliwość swobodnego wodzenia palcem po ekranie i dotykania słów bez wywoływania jakichkolwiek akcji (brak podświetleń, słowników popup itp.).
+    *   Wejście do menu ustawień wymaga przytrzymania przycisku przez chwilę.
+
+## 5. Architektura i silnik (Działanie Offline)
+
+*   Aplikacja działa całkowicie w trybie offline (brak połączeń z API/AI w czasie rzeczywistym).
+*   **Hybrydowy silnik sylabizacji:**
+    1.  **Lokalny słownik wyjątków:** Baza kilku tysięcy najczęściej występujących w języku polskim słów (przygotowana i zweryfikowana wcześniej przez AI na etapie dewelopmentu), przeszukiwana w pierwszej kolejności.
+    2.  **Algorytm regułowy:** Dla słów, których nie ma w słowniku, aplikacja stosuje zasady podziału na sylaby zgodne z zasadami języka polskiego.
+
+## 6. Platforma i dystrybucja
+
+*   **Platforma:** System Android.
+*   **Responsywność:** Pełne dostosowanie do działania na tabletach oraz smartfonach.
+*   **Dystrybucja:** Plik instalacyjny .APK (wczesna dystrybucja wśród znajomych).
+*   **Model biznesowy:** 100% darmowa.
+
+## 7. Świadome wykluczenia i luki w koncepcji (v1.0)
+
+*   Brak analityki użytkowania i popularności czytanek.
+*   Brak profili użytkowników (każde dziecko zaczyna z tymi samymi, globalnymi ustawieniami).
+*   Brak możliwości wgrywania plików (np. .doc, .pdf).
+*   Brak zapamiętywania miejsca czytania (tekst zawsze otwiera się od początku).
+*   Brak ręcznej korekty podziału słów przez rodzica (jakość zapewniają słownik i algorytm).
+*   Brak wyboru kolorów sylab (stałe: czerwony/niebieski).
+*   Ryzyko błędnego podziału bardzo nietypowych słów przez algorytm (jeśli nie znajdą się w predefiniowanej bazie).
+*   Brak możliwości aktualizacji bazy słów bez wypuszczenia nowej wersji aplikacji (pliku APK).
