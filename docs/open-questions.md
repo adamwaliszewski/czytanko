@@ -171,7 +171,8 @@ rozbieżności rozstrzyga autor bazy, tabela wersjonowana w `data/`.
 nawigacji i dla ustawień?) oraz informacja, czy postęp przytrzymania jest
 pokazywany (np. wypełniający się pierścień).
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
+strony 0,5 s, ustawienia 2 s; pierścień postępu o średnicy ≥ 88 dp, widoczny spod palca.
 
 ### Q-12 · Zakresy i trwałość ustawień typografii
 
