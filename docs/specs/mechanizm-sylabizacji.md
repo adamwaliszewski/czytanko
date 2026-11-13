@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.2
+version: 0.3
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -30,6 +30,28 @@ Każde słowo przechodzi przez te same kroki:
     - Jedna spółgłoska: idzie do następnej sylaby (o-ko).
     - Dwie lub więcej: decyduje tabela dozwolonych nagłosów. Program buduje ją automatycznie z listy słów, zbierając zbitki, od których zaczynają się polskie wyrazy.
     - Jaką strategię wybrać przy zbitkach, ustala parametr konwencji. Przykład różnicy: szkolne „mat-ka” wobec fonetycznego „ma-tka”.
+5. **Konwencja szkolna** (jedyna w v1, stała, bez ustawienia w aplikacji). Dla zbitki spółgłosek C₁…Cₙ (n ≥ 2, liczonych w grafemach) między dwoma jądrami:
+    1. Sprawdź kolejno k = 1, 2, …, n−1.
+    2. Jeśli C₍ₖ₊₁₎…Cₙ jest dozwolonym nagłosem, granica sylaby wypada po Cₖ. Koniec.
+    3. Pojedyncza spółgłoska zawsze jest dozwolonym nagłosem, więc dla k = n−1 granica zawsze się znajdzie.
+
+    Spółgłoska ze zmiękczającym „i” (np. „ni”, „si”, „bi” przed samogłoską) liczy się jako jeden grafem, zarówno w zbitce, jak i w tabeli nagłosów.
+
+    Przykłady (wchodzą do zestawu wzorcowego):
+
+    | słowo | podział | uzasadnienie |
+    |---|---|---|
+    | matka | mat-ka | „k” – dozwolony |
+    | okno | ok-no | „n” – dozwolony |
+    | piłka | pił-ka | „k” – dozwolony |
+    | siostra | sios-tra | „tr” – dozwolony |
+    | lampka | lamp-ka | „pk” – niedozwolony, „k” – dozwolony |
+    | jabłko | jabł-ko | „łk” – niedozwolony |
+    | gwiazdka | gwiazd-ka | „dk” – niedozwolony |
+    | zmarszczka | zmarszcz-ka | „szczk”, „czk” – niedozwolone |
+    | końce | koń-ce | „c” – dozwolony |
+
+    Identyfikator konwencji (`szkolna`) jest zapisywany w bazie wyjątków i w paczce eksportu (§5), żeby w przyszłości dało się dodać inną konwencję bez mieszania danych.
 
 ## 3. Wyjątki jako drzewo prefiksów
 

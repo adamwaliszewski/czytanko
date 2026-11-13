@@ -2,8 +2,8 @@
 
 | Dokument | Co opisuje | Status |
 |---|---|---|
-| [PRD](product/prd.md) | Co budujemy, dla kogo i czego świadomie nie robimy | szkic 0.1 |
-| [Mechanizm sylabizacji](specs/mechanizm-sylabizacji.md) | Jak tekst jest dzielony na sylaby i jak rozwija się baza wyjątków | szkic 0.1 |
+| [PRD](product/prd.md) | Co budujemy, dla kogo i czego świadomie nie robimy | szkic |
+| [Mechanizm sylabizacji](specs/mechanizm-sylabizacji.md) | Jak tekst jest dzielony na sylaby i jak rozwija się baza wyjątków | szkic |
 | [Otwarte pytania](open-questions.md) | Niespójności i luki znalezione w przeglądzie | żywy dokument |
 | [Decyzje (ADR)](decisions/) | Decyzje architektoniczne i procesowe z uzasadnieniem | — |
 
@@ -28,7 +28,7 @@ otwarte pytania; implementację zaczynamy od dokumentów `accepted`.
 
 ## Aktualny etap
 
-Przegląd szkiców PRD i specyfikacji. Następny krok: rozstrzygnąć pytania
-blokujące z [open-questions.md](open-questions.md) (przede wszystkim Q-01,
-Q-02, Q-05), zapisać decyzję o stosie technologicznym jako ADR-0002
-i podnieść oba dokumenty do statusu `accepted`.
+Przegląd szkiców PRD i specyfikacji. Pytania blokujące Q-01, Q-02 i Q-05
+są rozstrzygnięte (stos technologiczny: [ADR-0002](decisions/0002-stos-technologiczny.md)).
+Następny krok: pozostałe pytania z [open-questions.md](open-questions.md),
+potem podniesienie obu dokumentów do statusu `accepted`.

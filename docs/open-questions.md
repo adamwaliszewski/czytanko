@@ -89,7 +89,9 @@ Do rozstrzygnięcia:
   z przykładami (np. „siostra”: sios-tra czy sio-stra; „gwiazdka”;
   „zmarszczka”), bo bez niej nie da się napisać testów.
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [specyfikacja §2.5](specs/mechanizm-sylabizacji.md#2-silnik-reguł):
+konwencja szkolna, stała, bez ustawienia w aplikacji; algorytm i przykłady
+w specyfikacji. Wynikło z tego nowe pytanie Q-19.
 
 ### Q-06 · Połączenia „au” i „eu” — jaki podział domyślny?
 
@@ -131,6 +133,18 @@ PRD §3: „Poprawność każdej reguły musi zostać dokładnie sprawdzona”.
 Potrzebne mierzalne kryterium, np.: 100% zgodności na zestawie wzorcowym,
 minimalny rozmiar zestawu wzorcowego, 100% zgodności na słowach z 10
 wbudowanych czytanek.
+
+Status: `otwarte`
+
+### Q-19 · Jakość tabeli dozwolonych nagłosów
+
+Tabela budowana automatycznie z listy słów (spec §2.4) może złapać zbitki
+z wyrazów obcych, skrótów albo błędów (np. „ps” z „psalm” jest w porządku,
+ale „dk” czy „pk” z przypadkowego wpisu zepsułyby „gwiazd-ka” i „lamp-ka”).
+Przy konwencji szkolnej każdy nadmiarowy nagłos bezpośrednio zmienia podział.
+
+Do ustalenia: minimalna liczba różnych słów, od których zbitka musi się
+zaczynać; czy tabela przechodzi ręczny przegląd i jest wersjonowana w `data/`.
 
 Status: `otwarte`
 
