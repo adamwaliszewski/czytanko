@@ -120,7 +120,11 @@ Spec §1 nie określa zachowania dla:
 - skrótów i akronimów („np.”, „PKP”, „XXI”),
 - liczb z przyrostkami („5-latek”), apostrofów, wyrazów obcych.
 
-Status: `otwarte`
+Status: częściowo rozstrzygnięte → [specyfikacja §1](specs/mechanizm-sylabizacji.md#1-ścieżka-przetwarzania):
+typy tokenów, wyrazy z łącznikiem, akronimy, skróty z kropką, liczby.
+Wyrazy obce obsługuje niska pewność (§4). Otwarte: apostrofy („Mc'Donald”,
+„Kennedy'ego”), rzadkie w tekstach dla dzieci — do rozstrzygnięcia przy
+rundzie startowej.
 
 ### Q-09 · Pewność: skala i próg
 

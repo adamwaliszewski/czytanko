@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.5
+version: 0.6
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -14,7 +14,26 @@ Każde słowo przechodzi przez te same kroki:
 
 **tokenizacja → normalizacja → wyjątki → silnik reguł → ocena pewności → wynik**
 
-- **Tokenizacja** oddziela słowa od interpunkcji i liczb.
+- **Tokenizacja** oddziela słowa od interpunkcji i liczb. Każdy token ma jeden z typów:
+    - **słowo** – ciąg liter; przechodzi dalsze kroki i jest dzielone na sylaby,
+    - **liczba** – ciąg cyfr,
+    - **interpunkcja** – w tym łącznik,
+    - **skrót** – akronim albo skrót z kropką; nie jest dzielony.
+
+    Liczby, interpunkcja i skróty są wyświetlane bez koloru i nie liczą się w naprzemienności (PRD §4).
+
+    Szczegółowe reguły (Q-08):
+    - **Wyraz z łącznikiem** („biało-czerwony”, „5-latek”) to kilka tokenów: części są dzielone osobno, łącznik jest interpunkcją. Cały wyraz razem z łącznikiem nie jest rozdzielany między liniami.
+    - **Akronim**: co najmniej 2 litery, wszystkie wielkie („PKP”, „USA”, „XXI”). Nie dotyczy tekstu, który w oryginale jest w całości pisany wielkimi literami: tam takie słowa są zwykłymi słowami.
+    - **Skrót z kropką**: słowo z listy znanych skrótów (`data/`, np. „np.”, „itd.”, „ul.”) bezpośrednio przed kropką. Kropka należy do skrótu.
+
+    | tekst | tokeny |
+    |---|---|
+    | biało-czerwony | [bia-ło] [-] [czer-wo-ny] |
+    | 5-latek | [5] [-] [la-tek] |
+    | Jedziemy PKP. | [Je-dzie-my] [PKP] [.] |
+    | np. kot | [np.] [kot] |
+    | JEDZIEMY PKP. (cały tekst wielkimi) | [JE-DZIE-MY] [PKP] [.] – „PKP” jest słowem bez samogłoski (§2.7) |
 - **Normalizacja** zamienia litery na małe, a program zapamiętuje oryginalną wielkość liter, żeby ją potem odtworzyć.
 - Najpierw sprawdzane są **wyjątki**. Jeśli żaden nie pasuje, słowo dzieli **silnik reguł**.
 
