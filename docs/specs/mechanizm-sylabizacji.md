@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.7
+version: 0.8
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -163,3 +163,12 @@ Opcjonalny tryb API korzysta z dokładnie tego samego formatu. Uruchamia się ty
 3. Dla porównania uruchomienie niezależnej metody: wzorców dzielenia wyrazów z LibreOffice. Liczą się tylko granice wewnątrz słowa, bo ta metoda ma inną konwencję i służy wyłącznie jako sygnał ostrzegawczy.
 4. Przegląd partiami słów z rozbieżnością albo niską pewnością.
 5. Utworzenie z tego startowych wyjątków, reguł i zestawu wzorcowego.
+
+## 8. Kryteria akceptacji jakości (v1.0)
+
+Wydanie v1.0 wymaga spełnienia wszystkich warunków:
+
+1. **Zestaw wzorcowy: 100% zgodności.** Sprawdzane automatycznie przy każdej zmianie (CI); niezgodność blokuje build.
+2. **Słowa z 10 wbudowanych czytanek: wszystkie zweryfikowane ręcznie** i dodane do zestawu wzorcowego.
+3. **3000 najczęstszych słów** z listy z §7: zweryfikowane i dodane do zestawu wzorcowego.
+4. **Próba kontrolna:** 200 słów wylosowanych z listy z §7 spoza zestawu wzorcowego, sprawdzonych ręcznie: co najmniej 97% (≥ 194) podzielonych poprawnie. Próba mierzy jakość dla słów, których nikt wcześniej nie sprawdzał, np. we wklejonych tekstach. Słowa z próby po sprawdzeniu trafiają do zestawu wzorcowego, więc każda kolejna próba losowana jest od nowa.

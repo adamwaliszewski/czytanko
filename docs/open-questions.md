@@ -143,7 +143,9 @@ Potrzebne mierzalne kryterium, np.: 100% zgodności na zestawie wzorcowym,
 minimalny rozmiar zestawu wzorcowego, 100% zgodności na słowach z 10
 wbudowanych czytanek.
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [specyfikacja §8](specs/mechanizm-sylabizacji.md#8-kryteria-akceptacji-jakości-v10):
+100% zestawu wzorcowego w CI, słowa z czytanek i 3000 najczęstszych słów
+zweryfikowane, próba 200 losowych słów ≥ 97%.
 
 ### Q-19 · Jakość tabeli dozwolonych nagłosów
 
