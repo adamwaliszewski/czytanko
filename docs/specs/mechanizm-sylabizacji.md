@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.3
+version: 0.4
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -52,6 +52,19 @@ Każde słowo przechodzi przez te same kroki:
     | końce | koń-ce | „c” – dozwolony |
 
     Identyfikator konwencji (`szkolna`) jest zapisywany w bazie wyjątków i w paczce eksportu (§5), żeby w przyszłości dało się dodać inną konwencję bez mieszania danych.
+6. **Połączenia „au” i „eu”.** Wyjątek od pkt 2: domyślnie „au” i „eu” tworzą jedno jądro (jedną sylabę). Decyzja dostaje niską pewność (§4), więc nowe przypadki trafiają do kolejki.
+    - **Końcówka „-eum”**: jeśli słowo kończy się na „eum”, „e” i „u” są osobnymi jądrami (mu-ze-um, li-ce-um). To reguła silnika, bo wyjątki z §3 działają tylko od początku słowa.
+    - **Granica przedrostka**: obsługują ją wyjątki z §3. Wpisy startowe: `na|u*`, `za|u*`, `prze|u*`.
+
+    | słowo | podział | źródło |
+    |---|---|---|
+    | auto | au-to | reguła |
+    | Europa | Eu-ro-pa | reguła |
+    | laur | laur | reguła |
+    | muzeum | mu-ze-um | reguła „-eum” |
+    | liceum | li-ce-um | reguła „-eum” |
+    | nauka | na-u-ka | wyjątek `na\|u*` |
+    | zauważyć | za-u-wa-żyć | wyjątek `za\|u*` |
 
 ## 3. Wyjątki jako drzewo prefiksów
 

@@ -98,7 +98,9 @@ w specyfikacji. Wynikło z tego nowe pytanie Q-19.
 Spec §4 tylko obniża pewność. Nie wiadomo, co silnik ma zwrócić:
 „au-to” czy „a-u-to”, „na-u-ka” czy „nau-ka”, „Eu-ro-pa” czy „E-u-ro-pa”.
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [specyfikacja §2.6](specs/mechanizm-sylabizacji.md#2-silnik-reguł):
+domyślnie jedna sylaba, reguła dla końcówki „-eum”, wyjątki startowe dla
+przedrostków.
 
 ### Q-07 · Słowa bez samogłoski i jednoliterowe
 
