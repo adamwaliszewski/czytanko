@@ -1,7 +1,7 @@
 ---
 title: PRD – Aplikacja do nauki czytania sylabowego
 status: draft
-version: 0.6
+version: 0.7
 updated: 2026-11-13
 ---
 
@@ -19,6 +19,10 @@ Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania z
 
 *   **Przetwarzanie tekstu własnego:** Możliwość wklejenia dowolnego tekstu ze schowka systemowego (zrezygnowano z bezpośredniego wgrywania plików np. Word).
 *   **Zapisywanie tekstów:** Wklejone teksty zapisują się w pamięci urządzenia (lokalnym magazynie aplikacji), aby można było do nich wrócić bez ponownego wklejania.
+    *   Tytuł tekstu to domyślnie jego pierwsze ok. 5 słów; rodzic może go zmienić przy wklejaniu.
+    *   Wklejanie i usuwanie tekstów jest dostępne tylko w menu ustawień (chronionym przytrzymaniem 2 s), więc dziecko nie może niczego usunąć.
+    *   Liczba zapisanych tekstów nie jest ograniczona.
+*   **Ekran startowy:** dwie sekcje: „Czytanki” (10 wbudowanych, w ustalonej kolejności) i „Moje teksty” (od najnowszego).
 *   **Otwieranie tekstu:** Tekst zawsze otwiera się od pierwszej strony (aplikacja nie zapamiętuje miejsca, w którym dziecko skończyło).
 *   **Wbudowana baza treści:** Aplikacja zawiera gotowy zestaw 10 czytanek o zróżnicowanym poziomie trudności i tematyce. Autorem wszystkich czytanek jest właściciel produktu.
 *   **Podział na sylaby:** Automatyczne dzielenie wklejonego lub wybranego tekstu na sylaby, zgodnie z zasadami języka polskiego. Poprawność każdej reguły musi zostać dokładnie sprawdzona na etapie implementacji. Szczegóły: osobny dokument [„Mechanizm sylabizacji”](../specs/mechanizm-sylabizacji.md).

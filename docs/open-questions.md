@@ -226,7 +226,9 @@ PRD §3 mówi o zapisywaniu wklejonych tekstów. Nie określono: tytułu
 (wpisywany czy z pierwszych słów), usuwania, limitu, kolejności na liście,
 odróżnienia od 10 wbudowanych czytanek.
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [PRD §3](product/prd.md#3-główne-funkcjonalności):
+tytuł z pierwszych słów (do zmiany), wklejanie i usuwanie w ustawieniach,
+bez limitu, ekran startowy z dwiema sekcjami.
 
 ---
 
