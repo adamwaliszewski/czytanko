@@ -1,0 +1,1005 @@
+{
+  "opis": "Próba kontrolna (spec §8 pkt 4): 200 słów z pl_50k spoza zestawu wzorcowego, ziarno 20261113. Pole „poprawny” wypełnia osoba sprawdzająca.",
+  "slowa": [
+    {
+      "slowo": "czepia",
+      "podzial": "cze-pia",
+      "poprawny": null
+    },
+    {
+      "slowo": "skan",
+      "podzial": "skan",
+      "poprawny": null
+    },
+    {
+      "slowo": "pines",
+      "podzial": "pi-nes",
+      "poprawny": null
+    },
+    {
+      "slowo": "sprzątaczką",
+      "podzial": "sprzą-tacz-ką",
+      "poprawny": null
+    },
+    {
+      "slowo": "oszczędź",
+      "podzial": "osz-czędź",
+      "poprawny": null
+    },
+    {
+      "slowo": "formacja",
+      "podzial": "for-mac-ja",
+      "poprawny": null
+    },
+    {
+      "slowo": "synu",
+      "podzial": "sy-nu",
+      "poprawny": null
+    },
+    {
+      "slowo": "książeczki",
+      "podzial": "ksią-żecz-ki",
+      "poprawny": null
+    },
+    {
+      "slowo": "popytać",
+      "podzial": "po-py-tać",
+      "poprawny": null
+    },
+    {
+      "slowo": "more",
+      "podzial": "mo-re",
+      "poprawny": null
+    },
+    {
+      "slowo": "maluję",
+      "podzial": "ma-lu-ję",
+      "poprawny": null
+    },
+    {
+      "slowo": "pozwólcie",
+      "podzial": "poz-wól-cie",
+      "poprawny": null
+    },
+    {
+      "slowo": "łobuzie",
+      "podzial": "ło-bu-zie",
+      "poprawny": null
+    },
+    {
+      "slowo": "misia",
+      "podzial": "mi-sia",
+      "poprawny": null
+    },
+    {
+      "slowo": "poważaniem",
+      "podzial": "po-wa-ża-niem",
+      "poprawny": null
+    },
+    {
+      "slowo": "zarabiać",
+      "podzial": "za-ra-biać",
+      "poprawny": null
+    },
+    {
+      "slowo": "włóczęgów",
+      "podzial": "włó-czę-gów",
+      "poprawny": null
+    },
+    {
+      "slowo": "balon",
+      "podzial": "ba-lon",
+      "poprawny": null
+    },
+    {
+      "slowo": "przeszkodzi",
+      "podzial": "przesz-ko-dzi",
+      "poprawny": null
+    },
+    {
+      "slowo": "wymyśliła",
+      "podzial": "wy-myś-li-ła",
+      "poprawny": null
+    },
+    {
+      "slowo": "książek",
+      "podzial": "ksią-żek",
+      "poprawny": null
+    },
+    {
+      "slowo": "pieprzyk",
+      "podzial": "pie-przyk",
+      "poprawny": null
+    },
+    {
+      "slowo": "nocki",
+      "podzial": "noc-ki",
+      "poprawny": null
+    },
+    {
+      "slowo": "drama",
+      "podzial": "dra-ma",
+      "poprawny": null
+    },
+    {
+      "slowo": "ujrzała",
+      "podzial": "uj-rza-ła",
+      "poprawny": null
+    },
+    {
+      "slowo": "zielonym",
+      "podzial": "zie-lo-nym",
+      "poprawny": null
+    },
+    {
+      "slowo": "musieliśmy",
+      "podzial": "mu-sie-liś-my",
+      "poprawny": null
+    },
+    {
+      "slowo": "puścić",
+      "podzial": "puś-cić",
+      "poprawny": null
+    },
+    {
+      "slowo": "żab",
+      "podzial": "żab",
+      "poprawny": null
+    },
+    {
+      "slowo": "dałoby",
+      "podzial": "da-ło-by",
+      "poprawny": null
+    },
+    {
+      "slowo": "obejrzeniu",
+      "podzial": "o-bej-rze-niu",
+      "poprawny": null
+    },
+    {
+      "slowo": "batalionu",
+      "podzial": "ba-ta-lio-nu",
+      "poprawny": null
+    },
+    {
+      "slowo": "dnie",
+      "podzial": "dnie",
+      "poprawny": null
+    },
+    {
+      "slowo": "rampy",
+      "podzial": "ram-py",
+      "poprawny": null
+    },
+    {
+      "slowo": "mechaniki",
+      "podzial": "me-cha-ni-ki",
+      "poprawny": null
+    },
+    {
+      "slowo": "give",
+      "podzial": "gi-ve",
+      "poprawny": null
+    },
+    {
+      "slowo": "ekscytująca",
+      "podzial": "ek-scy-tu-ją-ca",
+      "poprawny": null
+    },
+    {
+      "slowo": "funk",
+      "podzial": "funk",
+      "poprawny": null
+    },
+    {
+      "slowo": "schowałeś",
+      "podzial": "scho-wa-łeś",
+      "poprawny": null
+    },
+    {
+      "slowo": "zwariował",
+      "podzial": "zwa-rio-wał",
+      "poprawny": null
+    },
+    {
+      "slowo": "młodego",
+      "podzial": "mło-de-go",
+      "poprawny": null
+    },
+    {
+      "slowo": "znana",
+      "podzial": "zna-na",
+      "poprawny": null
+    },
+    {
+      "slowo": "konsultant",
+      "podzial": "kon-sul-tant",
+      "poprawny": null
+    },
+    {
+      "slowo": "ciężka",
+      "podzial": "cięż-ka",
+      "poprawny": null
+    },
+    {
+      "slowo": "gówniany",
+      "podzial": "gów-nia-ny",
+      "poprawny": null
+    },
+    {
+      "slowo": "stopę",
+      "podzial": "sto-pę",
+      "poprawny": null
+    },
+    {
+      "slowo": "ramirez",
+      "podzial": "ra-mi-rez",
+      "poprawny": null
+    },
+    {
+      "slowo": "pelt",
+      "podzial": "pelt",
+      "poprawny": null
+    },
+    {
+      "slowo": "techniczny",
+      "podzial": "tech-nicz-ny",
+      "poprawny": null
+    },
+    {
+      "slowo": "procedura",
+      "podzial": "pro-ce-du-ra",
+      "poprawny": null
+    },
+    {
+      "slowo": "rainbow",
+      "podzial": "ra-in-bow",
+      "poprawny": null
+    },
+    {
+      "slowo": "nazwę",
+      "podzial": "naz-wę",
+      "poprawny": null
+    },
+    {
+      "slowo": "działa",
+      "podzial": "dzia-ła",
+      "poprawny": null
+    },
+    {
+      "slowo": "leela",
+      "podzial": "le-e-la",
+      "poprawny": null
+    },
+    {
+      "slowo": "dupcia",
+      "podzial": "dup-cia",
+      "poprawny": null
+    },
+    {
+      "slowo": "zatrzymywał",
+      "podzial": "za-trzy-my-wał",
+      "poprawny": null
+    },
+    {
+      "slowo": "gospodarstwa",
+      "podzial": "gos-po-dar-stwa",
+      "poprawny": null
+    },
+    {
+      "slowo": "obsada",
+      "podzial": "ob-sa-da",
+      "poprawny": null
+    },
+    {
+      "slowo": "sportu",
+      "podzial": "spor-tu",
+      "poprawny": null
+    },
+    {
+      "slowo": "kolorach",
+      "podzial": "ko-lo-rach",
+      "poprawny": null
+    },
+    {
+      "slowo": "wspaniałymi",
+      "podzial": "wspa-nia-ły-mi",
+      "poprawny": null
+    },
+    {
+      "slowo": "gniazda",
+      "podzial": "gniaz-da",
+      "poprawny": null
+    },
+    {
+      "slowo": "mienie",
+      "podzial": "mie-nie",
+      "poprawny": null
+    },
+    {
+      "slowo": "konsulatu",
+      "podzial": "kon-su-la-tu",
+      "poprawny": null
+    },
+    {
+      "slowo": "prywatnymi",
+      "podzial": "pry-wat-ny-mi",
+      "poprawny": null
+    },
+    {
+      "slowo": "wielokrotnie",
+      "podzial": "wie-lo-krot-nie",
+      "poprawny": null
+    },
+    {
+      "slowo": "julius",
+      "podzial": "ju-lius",
+      "poprawny": null
+    },
+    {
+      "slowo": "fasolkę",
+      "podzial": "fa-sol-kę",
+      "poprawny": null
+    },
+    {
+      "slowo": "turcy",
+      "podzial": "tur-cy",
+      "poprawny": null
+    },
+    {
+      "slowo": "dobijają",
+      "podzial": "do-bi-ja-ją",
+      "poprawny": null
+    },
+    {
+      "slowo": "wskazywał",
+      "podzial": "wska-zy-wał",
+      "poprawny": null
+    },
+    {
+      "slowo": "legendę",
+      "podzial": "le-gen-dę",
+      "poprawny": null
+    },
+    {
+      "slowo": "academy",
+      "podzial": "a-ca-de-my",
+      "poprawny": null
+    },
+    {
+      "slowo": "zachodni",
+      "podzial": "za-chod-ni",
+      "poprawny": null
+    },
+    {
+      "slowo": "ziva",
+      "podzial": "zi-va",
+      "poprawny": null
+    },
+    {
+      "slowo": "kupili",
+      "podzial": "ku-pi-li",
+      "poprawny": null
+    },
+    {
+      "slowo": "mouse",
+      "podzial": "mo-u-se",
+      "poprawny": null
+    },
+    {
+      "slowo": "molekuły",
+      "podzial": "mo-le-ku-ły",
+      "poprawny": null
+    },
+    {
+      "slowo": "davida",
+      "podzial": "da-vi-da",
+      "poprawny": null
+    },
+    {
+      "slowo": "wczesniej",
+      "podzial": "wczes-niej",
+      "poprawny": null
+    },
+    {
+      "slowo": "klienta",
+      "podzial": "klien-ta",
+      "poprawny": null
+    },
+    {
+      "slowo": "ośmielił",
+      "podzial": "oś-mie-lił",
+      "poprawny": null
+    },
+    {
+      "slowo": "szczęśliwi",
+      "podzial": "szczęś-li-wi",
+      "poprawny": null
+    },
+    {
+      "slowo": "kilkakrotnie",
+      "podzial": "kil-ka-krot-nie",
+      "poprawny": null
+    },
+    {
+      "slowo": "piłeś",
+      "podzial": "pi-łeś",
+      "poprawny": null
+    },
+    {
+      "slowo": "mie",
+      "podzial": "mie",
+      "poprawny": null
+    },
+    {
+      "slowo": "dysponujemy",
+      "podzial": "dys-po-nu-je-my",
+      "poprawny": null
+    },
+    {
+      "slowo": "sztuce",
+      "podzial": "sztu-ce",
+      "poprawny": null
+    },
+    {
+      "slowo": "umówisz",
+      "podzial": "u-mó-wisz",
+      "poprawny": null
+    },
+    {
+      "slowo": "oskarżeni",
+      "podzial": "os-kar-że-ni",
+      "poprawny": null
+    },
+    {
+      "slowo": "oceniasz",
+      "podzial": "o-ce-niasz",
+      "poprawny": null
+    },
+    {
+      "slowo": "zdjęciową",
+      "podzial": "zdję-cio-wą",
+      "poprawny": null
+    },
+    {
+      "slowo": "alf",
+      "podzial": "alf",
+      "poprawny": null
+    },
+    {
+      "slowo": "damskie",
+      "podzial": "dam-skie",
+      "poprawny": null
+    },
+    {
+      "slowo": "namalować",
+      "podzial": "na-ma-lo-wać",
+      "poprawny": null
+    },
+    {
+      "slowo": "józek",
+      "podzial": "jó-zek",
+      "poprawny": null
+    },
+    {
+      "slowo": "pokażcie",
+      "podzial": "po-każ-cie",
+      "poprawny": null
+    },
+    {
+      "slowo": "połączeni",
+      "podzial": "po-łą-cze-ni",
+      "poprawny": null
+    },
+    {
+      "slowo": "drewnianą",
+      "podzial": "drew-nia-ną",
+      "poprawny": null
+    },
+    {
+      "slowo": "tłuściochu",
+      "podzial": "tłuś-cio-chu",
+      "poprawny": null
+    },
+    {
+      "slowo": "przeciek",
+      "podzial": "prze-ciek",
+      "poprawny": null
+    },
+    {
+      "slowo": "blanche",
+      "podzial": "blan-che",
+      "poprawny": null
+    },
+    {
+      "slowo": "chciałyby",
+      "podzial": "chcia-ły-by",
+      "poprawny": null
+    },
+    {
+      "slowo": "dyskutowaliśmy",
+      "podzial": "dys-ku-to-wa-liś-my",
+      "poprawny": null
+    },
+    {
+      "slowo": "przebywać",
+      "podzial": "prze-by-wać",
+      "poprawny": null
+    },
+    {
+      "slowo": "edycja",
+      "podzial": "e-dyc-ja",
+      "poprawny": null
+    },
+    {
+      "slowo": "obcasach",
+      "podzial": "ob-ca-sach",
+      "poprawny": null
+    },
+    {
+      "slowo": "śmiałaś",
+      "podzial": "śmia-łaś",
+      "poprawny": null
+    },
+    {
+      "slowo": "pewne",
+      "podzial": "pew-ne",
+      "poprawny": null
+    },
+    {
+      "slowo": "przemieszczać",
+      "podzial": "prze-miesz-czać",
+      "poprawny": null
+    },
+    {
+      "slowo": "image",
+      "podzial": "i-ma-ge",
+      "poprawny": null
+    },
+    {
+      "slowo": "zachowuję",
+      "podzial": "za-cho-wu-ję",
+      "poprawny": null
+    },
+    {
+      "slowo": "kończąc",
+      "podzial": "koń-cząc",
+      "poprawny": null
+    },
+    {
+      "slowo": "miala",
+      "podzial": "mia-la",
+      "poprawny": null
+    },
+    {
+      "slowo": "matmy",
+      "podzial": "mat-my",
+      "poprawny": null
+    },
+    {
+      "slowo": "rory",
+      "podzial": "ro-ry",
+      "poprawny": null
+    },
+    {
+      "slowo": "lustrem",
+      "podzial": "lus-trem",
+      "poprawny": null
+    },
+    {
+      "slowo": "kochałeś",
+      "podzial": "ko-cha-łeś",
+      "poprawny": null
+    },
+    {
+      "slowo": "napastników",
+      "podzial": "na-past-ni-ków",
+      "poprawny": null
+    },
+    {
+      "slowo": "opary",
+      "podzial": "o-pa-ry",
+      "poprawny": null
+    },
+    {
+      "slowo": "turniej",
+      "podzial": "tur-niej",
+      "poprawny": null
+    },
+    {
+      "slowo": "przytulne",
+      "podzial": "przy-tul-ne",
+      "poprawny": null
+    },
+    {
+      "slowo": "znajoma",
+      "podzial": "zna-jo-ma",
+      "poprawny": null
+    },
+    {
+      "slowo": "przyrodnim",
+      "podzial": "przy-rod-nim",
+      "poprawny": null
+    },
+    {
+      "slowo": "wyborne",
+      "podzial": "wy-bor-ne",
+      "poprawny": null
+    },
+    {
+      "slowo": "enid",
+      "podzial": "e-nid",
+      "poprawny": null
+    },
+    {
+      "slowo": "włączą",
+      "podzial": "włą-czą",
+      "poprawny": null
+    },
+    {
+      "slowo": "patty",
+      "podzial": "pat-ty",
+      "poprawny": null
+    },
+    {
+      "slowo": "ogłosić",
+      "podzial": "og-ło-sić",
+      "poprawny": null
+    },
+    {
+      "slowo": "kościołowi",
+      "podzial": "koś-cio-ło-wi",
+      "poprawny": null
+    },
+    {
+      "slowo": "whistler",
+      "podzial": "whis-tler",
+      "poprawny": null
+    },
+    {
+      "slowo": "cliffa",
+      "podzial": "clif-fa",
+      "poprawny": null
+    },
+    {
+      "slowo": "pułapki",
+      "podzial": "pu-łap-ki",
+      "poprawny": null
+    },
+    {
+      "slowo": "układać",
+      "podzial": "uk-ła-dać",
+      "poprawny": null
+    },
+    {
+      "slowo": "okrutną",
+      "podzial": "o-krut-ną",
+      "poprawny": null
+    },
+    {
+      "slowo": "zdecydują",
+      "podzial": "zde-cy-du-ją",
+      "poprawny": null
+    },
+    {
+      "slowo": "bojowa",
+      "podzial": "bo-jo-wa",
+      "poprawny": null
+    },
+    {
+      "slowo": "cukrem",
+      "podzial": "cu-krem",
+      "poprawny": null
+    },
+    {
+      "slowo": "dojdziemy",
+      "podzial": "doj-dzie-my",
+      "poprawny": null
+    },
+    {
+      "slowo": "radiem",
+      "podzial": "ra-diem",
+      "poprawny": null
+    },
+    {
+      "slowo": "okazji",
+      "podzial": "o-kaz-ji",
+      "poprawny": null
+    },
+    {
+      "slowo": "zrezygnowałam",
+      "podzial": "zre-zyg-no-wa-łam",
+      "poprawny": null
+    },
+    {
+      "slowo": "wstanie",
+      "podzial": "wsta-nie",
+      "poprawny": null
+    },
+    {
+      "slowo": "przedziału",
+      "podzial": "prze-dzia-łu",
+      "poprawny": null
+    },
+    {
+      "slowo": "słyszałyśmy",
+      "podzial": "sły-sza-łyś-my",
+      "poprawny": null
+    },
+    {
+      "slowo": "mayday",
+      "podzial": "ma-y-da-y",
+      "poprawny": null
+    },
+    {
+      "slowo": "epi",
+      "podzial": "e-pi",
+      "poprawny": null
+    },
+    {
+      "slowo": "coli",
+      "podzial": "co-li",
+      "poprawny": null
+    },
+    {
+      "slowo": "rodzinom",
+      "podzial": "ro-dzi-nom",
+      "poprawny": null
+    },
+    {
+      "slowo": "brzmią",
+      "podzial": "brzmią",
+      "poprawny": null
+    },
+    {
+      "slowo": "teen",
+      "podzial": "te-en",
+      "poprawny": null
+    },
+    {
+      "slowo": "side",
+      "podzial": "si-de",
+      "poprawny": null
+    },
+    {
+      "slowo": "let",
+      "podzial": "let",
+      "poprawny": null
+    },
+    {
+      "slowo": "uzgodnione",
+      "podzial": "uz-god-nio-ne",
+      "poprawny": null
+    },
+    {
+      "slowo": "pozbieraj",
+      "podzial": "poz-bie-raj",
+      "poprawny": null
+    },
+    {
+      "slowo": "funkcja",
+      "podzial": "funkc-ja",
+      "poprawny": null
+    },
+    {
+      "slowo": "zeke",
+      "podzial": "ze-ke",
+      "poprawny": null
+    },
+    {
+      "slowo": "koce",
+      "podzial": "ko-ce",
+      "poprawny": null
+    },
+    {
+      "slowo": "ac",
+      "podzial": "ac",
+      "poprawny": null
+    },
+    {
+      "slowo": "produkcję",
+      "podzial": "pro-dukc-ję",
+      "poprawny": null
+    },
+    {
+      "slowo": "północą",
+      "podzial": "pół-no-cą",
+      "poprawny": null
+    },
+    {
+      "slowo": "węży",
+      "podzial": "wę-ży",
+      "poprawny": null
+    },
+    {
+      "slowo": "wychować",
+      "podzial": "wy-cho-wać",
+      "poprawny": null
+    },
+    {
+      "slowo": "zamówiłem",
+      "podzial": "za-mó-wi-łem",
+      "poprawny": null
+    },
+    {
+      "slowo": "założyciele",
+      "podzial": "za-ło-ży-cie-le",
+      "poprawny": null
+    },
+    {
+      "slowo": "wcisnąć",
+      "podzial": "wcis-nąć",
+      "poprawny": null
+    },
+    {
+      "slowo": "cewnik",
+      "podzial": "cew-nik",
+      "poprawny": null
+    },
+    {
+      "slowo": "stworzeniu",
+      "podzial": "stwo-rze-niu",
+      "poprawny": null
+    },
+    {
+      "slowo": "stefanie",
+      "podzial": "ste-fa-nie",
+      "poprawny": null
+    },
+    {
+      "slowo": "cywilnym",
+      "podzial": "cy-wil-nym",
+      "poprawny": null
+    },
+    {
+      "slowo": "lokator",
+      "podzial": "lo-ka-tor",
+      "poprawny": null
+    },
+    {
+      "slowo": "kontynent",
+      "podzial": "kon-ty-nent",
+      "poprawny": null
+    },
+    {
+      "slowo": "dillon",
+      "podzial": "dil-lon",
+      "poprawny": null
+    },
+    {
+      "slowo": "psich",
+      "podzial": "psich",
+      "poprawny": null
+    },
+    {
+      "slowo": "maczał",
+      "podzial": "ma-czał",
+      "poprawny": null
+    },
+    {
+      "slowo": "aparatem",
+      "podzial": "a-pa-ra-tem",
+      "poprawny": null
+    },
+    {
+      "slowo": "bakteria",
+      "podzial": "bak-te-ria",
+      "poprawny": null
+    },
+    {
+      "slowo": "prawniczką",
+      "podzial": "praw-nicz-ką",
+      "poprawny": null
+    },
+    {
+      "slowo": "odpadów",
+      "podzial": "od-pa-dów",
+      "poprawny": null
+    },
+    {
+      "slowo": "postępować",
+      "podzial": "pos-tę-po-wać",
+      "poprawny": null
+    },
+    {
+      "slowo": "wyrzucają",
+      "podzial": "wy-rzu-ca-ją",
+      "poprawny": null
+    },
+    {
+      "slowo": "odprowadzisz",
+      "podzial": "od-pro-wa-dzisz",
+      "poprawny": null
+    },
+    {
+      "slowo": "maszynowni",
+      "podzial": "ma-szy-now-ni",
+      "poprawny": null
+    },
+    {
+      "slowo": "odległego",
+      "podzial": "od-leg-łe-go",
+      "poprawny": null
+    },
+    {
+      "slowo": "cc",
+      "podzial": "cc",
+      "poprawny": null
+    },
+    {
+      "slowo": "spuszczę",
+      "podzial": "spusz-czę",
+      "poprawny": null
+    },
+    {
+      "slowo": "megan",
+      "podzial": "me-gan",
+      "poprawny": null
+    },
+    {
+      "slowo": "poleca",
+      "podzial": "po-le-ca",
+      "poprawny": null
+    },
+    {
+      "slowo": "luster",
+      "podzial": "lus-ter",
+      "poprawny": null
+    },
+    {
+      "slowo": "zgrywa",
+      "podzial": "zgry-wa",
+      "poprawny": null
+    },
+    {
+      "slowo": "świetnego",
+      "podzial": "świet-ne-go",
+      "poprawny": null
+    },
+    {
+      "slowo": "warty",
+      "podzial": "war-ty",
+      "poprawny": null
+    },
+    {
+      "slowo": "oślep",
+      "podzial": "oś-lep",
+      "poprawny": null
+    },
+    {
+      "slowo": "niewyobrażalnie",
+      "podzial": "nie-wy-o-bra-żal-nie",
+      "poprawny": null
+    },
+    {
+      "slowo": "podejrzewam",
+      "podzial": "po-dej-rze-wam",
+      "poprawny": null
+    },
+    {
+      "slowo": "popełnia",
+      "podzial": "po-peł-nia",
+      "poprawny": null
+    },
+    {
+      "slowo": "ekspedycji",
+      "podzial": "ek-spe-dyc-ji",
+      "poprawny": null
+    },
+    {
+      "slowo": "eksperymentem",
+      "podzial": "ek-spe-ry-men-tem",
+      "poprawny": null
+    },
+    {
+      "slowo": "wozu",
+      "podzial": "wo-zu",
+      "poprawny": null
+    },
+    {
+      "slowo": "stwierdzić",
+      "podzial": "stwier-dzić",
+      "poprawny": null
+    }
+  ]
+}

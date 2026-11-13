@@ -28,6 +28,8 @@ Służy tylko jako materiał do kuracji, nie jako gotowy słownik.
 ## Wzorce dzielenia wyrazów (sygnał ostrzegawczy, spec §7)
 
 - **Źródło:** `hyph_pl_PL` ze słowników LibreOffice / OpenOffice.
+- **Plik:** https://github.com/LibreOffice/dictionaries, commit
+  `7e39825881960213866314e892a5208b98d60a9f`, `pl_PL/hyph_pl_PL.dic`.
 - **Licencja:** GNU LGPL.
 - **W repozytorium:** nie są przechowywane ani dołączane do APK; skrypt
   pobiera je do lokalnej pamięci podręcznej.

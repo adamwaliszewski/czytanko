@@ -52,8 +52,16 @@ Testy: każdy przykład ze specyfikacji + zestaw wzorcowy z `data/wzorcowe.json`
 | 4.1 | Konfiguracja Capacitor | ADR-0002 |
 | 4.2 | GitHub Actions: testy, build danych, build APK | ADR-0003 |
 
+## Etap 5 · Runda startowa i jakość — 🟡 w toku
+
+| # | zadanie | źródło | stan |
+|---|---|---|---|
+| 5.1 | `tools/runda-startowa.ts`: silnik na `pl_50k`, porównanie z LibreOffice (Liang), kolejka, próba kontrolna | spec §7, §8 | ✅ [raport](../raporty/runda-startowa.md) |
+| 5.2 | Słowa 6 czytanek w zestawie wzorcowym | spec §8 pkt 2 | ✅ przegląd AI, do zatwierdzenia przez autora |
+| 5.3 | Reguły dla grup błędów z próby (przedrostki, -cja) | spec §2, §3 | ⏳ decyzja autora |
+| 5.4 | 3000 najczęstszych słów zweryfikowanych | spec §8 pkt 3 | ⏳ |
+| 5.5 | Próba kontrolna ≥ 97% (ręcznie) | spec §8 pkt 4 | ⏳ wstępnie ok. 91% |
+
 ## Poza v1.0 (osobny plan)
 
 - Narzędzie do kuracji (`apps/curator`) i runda uczenia z AI (spec §5).
-- Runda startowa na liście `pl_50k` i kryteria jakości z spec §8
-  (3000 słów, próba 200 słów).

@@ -10,6 +10,8 @@
     "test": "vitest run",
     "typecheck": "tsc -p packages/engine && tsc -p apps/reader && tsc -p tools",
     "build:data": "tsx tools/build-data.ts",
+    "runda-startowa": "tsx tools/runda-startowa.ts",
+    "przeglad-czytanek": "tsx tools/przeglad-czytanek.ts",
     "dev": "npm run build:data && npm run dev -w apps/reader",
     "build": "npm run build:data && npm run build -w apps/reader"
   },
