@@ -45,7 +45,7 @@ Testy: każdy przykład ze specyfikacji + zestaw wzorcowy z `data/wzorcowe.json`
 | 3.6 | Teksty: wklejanie, zmiana tytułu, usuwanie z potwierdzeniem | PRD §3, Q-16 |
 | 3.7 | Wersje danych i silnika, źródła danych w ustawieniach | ADR-0003, `data/ZRODLA.md` |
 
-## Etap 4 · Android i CI — 🟡 workflow gotowy, APK niezweryfikowany (brak Android SDK lokalnie)
+## Etap 4 · Android i CI — ✅ APK (debug) budowany w CI; niesprawdzony jeszcze na urządzeniu
 
 | # | zadanie | źródło |
 |---|---|---|
