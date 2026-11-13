@@ -38,9 +38,9 @@ Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania z
         *   wielkie litery: „ALA MA KOTA. KOT PIJE MLEKO.”
         *   zwykłe litery: „Ala ma kota. Kot pije mleko.”
     *   Dwa tryby wyświetlania sylab: naprzemienne kolorowanie (czerwony/niebieski, kolory stałe) lub wyłączone kolorowanie (tylko podział wizualny/odstęp).
-        *   Kolory zmieniają się sylaba po sylabie przez cały tekst, bez zaczynania od nowa w każdym słowie ("[ko][tek] [pi][je]": czerwony, niebieski, czerwony, niebieski).
+        *   Kolory zmieniają się sylaba po sylabie przez cały tekst, bez zaczynania od nowa w każdym słowie („[ko][tek] [pi][je]”: czerwony, niebieski, czerwony, niebieski).
         *   Naprzemienność liczona jest od początku tekstu, więc nie zależy od podziału na strony: zmiana rozmiaru czcionki nie zmienia kolorów sylab.
-        *   Słowo bez samogłoski ("w", "z") jest kolorowane jak jedna sylaba i liczy się w naprzemienności.
+        *   Słowo bez samogłoski („w”, „z”) jest kolorowane jak jedna sylaba i liczy się w naprzemienności.
         *   Interpunkcja i liczby nie są kolorowane i nie liczą się w naprzemienności.
 *   **Nawigacja i czytanie (Child-proof UX):**
     *   Brak ciągłego przewijania (continuous scroll). Zmiana treści odbywa się całymi stronami (model znany z czytników np. Kindle).
