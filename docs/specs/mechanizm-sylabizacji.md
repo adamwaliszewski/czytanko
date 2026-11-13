@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.6
+version: 0.7
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -110,14 +110,22 @@ Gdy pasuje kilka wpisów, program ustala pierwszeństwo tak:
 
 ## 4. Pewność i kolejka
 
-Pewność całego słowa to najniższa pewność spośród decyzji, które przy nim zapadły. Niską pewność dają między innymi:
+Pewność to liczba z przedziału 0–1. Pewność całego słowa to najniższa pewność spośród decyzji, które przy nim zapadły. Decyzja bez żadnego powodu z tabeli ma pewność 1,0. Każde słowo ma też listę kodów powodów, żeby narzędzie do kuracji mogło pokazać, dlaczego trafiło do kolejki.
 
-- „i” przed samogłoską po spółgłosce innej niż s, c, z, n, dz,
-- zbitka trzech lub więcej spółgłosek,
-- możliwa granica przedrostka przy dz, rz albo dż,
-- połączenia au i eu,
-- słowo spoza listy częstych słów,
-- wielka litera w środku zdania.
+Niską pewność dają:
+
+| kod | powód | waga startowa |
+|---|---|---|
+| `I_PO_SPOLGLOSCE` | „i” przed samogłoską po spółgłosce innej niż s, c, z, n, dz | 0,5 |
+| `PRZEDROSTEK_DZ_RZ` | możliwa granica przedrostka przy dz, rz albo dż | 0,5 |
+| `ZBITKA_3` | zbitka trzech lub więcej spółgłosek | 0,6 |
+| `AU_EU` | połączenia au i eu (§2.6) | 0,6 |
+| `RZADKIE_SLOWO` | słowo spoza listy częstych słów | 0,7 |
+| `WIELKA_LITERA` | wielka litera w środku zdania | 0,7 |
+
+Granice wymuszone przez wyjątek (§3) mają pewność 1,0, jeśli wpis pochodzi od użytkownika, a 0,9, jeśli od AI. Przy wzorcu prefiksowym resztę słowa dzieli silnik i jej decyzje oceniane są normalnie.
+
+Wagi i próg są zapisane w pliku konfiguracyjnym w `data/` (wersjonowanym razem z regułami) i można je zmienić w narzędziu do kuracji. Wartości startowe zostaną skalibrowane w rundzie startowej (§7). Próg domyślny: **0,8**, czyli na start do kolejki trafia każde słowo z co najmniej jednym powodem. Kolejka jest posortowana rosnąco według pewności, a przy równej pewności malejąco według liczby wystąpień.
 
 Słowa poniżej progu pewności trafiają do kolejki razem ze zdaniem, w którym wystąpiły, i liczbą wystąpień.
 

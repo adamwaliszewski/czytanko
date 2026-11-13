@@ -132,7 +132,9 @@ Spec §4 wymienia źródła niskiej pewności, ale nie podaje skali (0–1? pozi
 dyskretne?), wartości dla poszczególnych przypadków ani progu, od którego
 słowo trafia do kolejki.
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [specyfikacja §4](specs/mechanizm-sylabizacji.md#4-pewność-i-kolejka):
+skala 0–1, wagi startowe dla każdego powodu, próg 0,8, kody powodów;
+wagi do kalibracji w rundzie startowej.
 
 ### Q-10 · Kryterium akceptacji jakości
 
