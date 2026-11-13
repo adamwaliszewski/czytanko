@@ -1,0 +1,21 @@
+{
+  "name": "czytanko",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/engine && tsc -p apps/reader --noEmit && tsc -p tools --noEmit",
+    "build:data": "tsx tools/build-data.ts",
+    "dev": "npm run build:data && npm run dev -w apps/reader",
+    "build": "npm run build:data && npm run build -w apps/reader"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}

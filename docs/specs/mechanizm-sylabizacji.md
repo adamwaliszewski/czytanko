@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.12
+version: 0.13
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -19,6 +19,8 @@ Każde słowo przechodzi przez te same kroki:
     - **liczba** – ciąg cyfr,
     - **interpunkcja** – w tym łącznik,
     - **skrót** – akronim albo skrót z kropką; nie jest dzielony.
+
+    **Akapity:** każdy podział wiersza w tekście zaczyna nowy akapit; puste wiersze są pomijane.
 
     Liczby, interpunkcja i skróty są wyświetlane bez koloru i nie liczą się w naprzemienności (PRD §4).
 
@@ -98,8 +100,8 @@ Każde słowo przechodzi przez te same kroki:
 To jest najważniejszy element. Wyjątek nie zapisuje całego gotowego słowa, tylko wymuszone granice na początku słowa. Resztę silnik dzieli normalnie, więc jeden wpis obejmuje wszystkie formy odmiany:
 
 ```
-pod|ziem*   → pod-ziem-ny, pod-ziem-ia
-po|dziel*   → po-dzie-lić, po-dzia-łu
+pod|ziem*   → pod-ziem-ny, pod-zie-mia
+po|dziel*   → po-dzie-lić, po-dzie-lo-ny
 ro|zum*     → ro-zum, ro-zu-mieć
 mar|zn*     → mar-znąć
 ```

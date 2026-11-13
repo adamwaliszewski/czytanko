@@ -1,0 +1,210 @@
+{
+  "wersja": 1,
+  "opis": "Zestaw wzorcowy: zweryfikowane podziały (spec §8). Źródło każdego wpisu w polu zrodlo.",
+  "slowa": {
+    "oko": {
+      "podzial": "o-ko",
+      "zrodlo": "spec §2.4"
+    },
+    "matka": {
+      "podzial": "mat-ka",
+      "zrodlo": "spec §2.5"
+    },
+    "okno": {
+      "podzial": "ok-no",
+      "zrodlo": "spec §2.5"
+    },
+    "piłka": {
+      "podzial": "pił-ka",
+      "zrodlo": "spec §2.5"
+    },
+    "siostra": {
+      "podzial": "sios-tra",
+      "zrodlo": "spec §2.5"
+    },
+    "lampka": {
+      "podzial": "lamp-ka",
+      "zrodlo": "spec §2.5"
+    },
+    "jabłko": {
+      "podzial": "jabł-ko",
+      "zrodlo": "spec §2.5"
+    },
+    "gwiazdka": {
+      "podzial": "gwiazd-ka",
+      "zrodlo": "spec §2.5"
+    },
+    "zmarszczka": {
+      "podzial": "zmarszcz-ka",
+      "zrodlo": "spec §2.5"
+    },
+    "końce": {
+      "podzial": "koń-ce",
+      "zrodlo": "spec §2.5"
+    },
+    "biały": {
+      "podzial": "bia-ły",
+      "zrodlo": "spec §2.3"
+    },
+    "kiedy": {
+      "podzial": "kie-dy",
+      "zrodlo": "spec §2.3"
+    },
+    "klient": {
+      "podzial": "kli-ent",
+      "zrodlo": "spec §2.3"
+    },
+    "dieta": {
+      "podzial": "di-e-ta",
+      "zrodlo": "spec §2.3"
+    },
+    "auto": {
+      "podzial": "au-to",
+      "zrodlo": "spec §2.6"
+    },
+    "europa": {
+      "podzial": "eu-ro-pa",
+      "zrodlo": "spec §2.6"
+    },
+    "laur": {
+      "podzial": "laur",
+      "zrodlo": "spec §2.6"
+    },
+    "muzeum": {
+      "podzial": "mu-ze-um",
+      "zrodlo": "spec §2.6"
+    },
+    "liceum": {
+      "podzial": "li-ce-um",
+      "zrodlo": "spec §2.6"
+    },
+    "nauka": {
+      "podzial": "na-u-ka",
+      "zrodlo": "spec §2.6"
+    },
+    "zauważyć": {
+      "podzial": "za-u-wa-żyć",
+      "zrodlo": "spec §2.6"
+    },
+    "nieudany": {
+      "podzial": "nie-u-da-ny",
+      "zrodlo": "spec §2.6"
+    },
+    "w": {
+      "podzial": "w",
+      "zrodlo": "spec §2.7"
+    },
+    "z": {
+      "podzial": "z",
+      "zrodlo": "spec §2.7"
+    },
+    "pst": {
+      "podzial": "pst",
+      "zrodlo": "spec §2.7"
+    },
+    "podziemny": {
+      "podzial": "pod-ziem-ny",
+      "zrodlo": "spec §3"
+    },
+    "podziemia": {
+      "podzial": "pod-zie-mia",
+      "zrodlo": "spec §3"
+    },
+    "podzielić": {
+      "podzial": "po-dzie-lić",
+      "zrodlo": "spec §3"
+    },
+    "podziału": {
+      "podzial": "po-dzia-łu",
+      "zrodlo": "spec §3"
+    },
+    "rozum": {
+      "podzial": "ro-zum",
+      "zrodlo": "spec §3"
+    },
+    "rozumieć": {
+      "podzial": "ro-zu-mieć",
+      "zrodlo": "spec §3"
+    },
+    "marznąć": {
+      "podzial": "mar-znąć",
+      "zrodlo": "spec §3"
+    },
+    "biało": {
+      "podzial": "bia-ło",
+      "zrodlo": "spec §1"
+    },
+    "czerwony": {
+      "podzial": "czer-wo-ny",
+      "zrodlo": "spec §1"
+    },
+    "latek": {
+      "podzial": "la-tek",
+      "zrodlo": "spec §1"
+    },
+    "jedziemy": {
+      "podzial": "je-dzie-my",
+      "zrodlo": "spec §1"
+    },
+    "kot": {
+      "podzial": "kot",
+      "zrodlo": "spec §1"
+    },
+    "ala": {
+      "podzial": "a-la",
+      "zrodlo": "czytanka 01"
+    },
+    "ma": {
+      "podzial": "ma",
+      "zrodlo": "czytanka 01"
+    },
+    "kota": {
+      "podzial": "ko-ta",
+      "zrodlo": "czytanka 01"
+    },
+    "pije": {
+      "podzial": "pi-je",
+      "zrodlo": "czytanka 01"
+    },
+    "mleko": {
+      "podzial": "mle-ko",
+      "zrodlo": "czytanka 01"
+    },
+    "miski": {
+      "podzial": "mis-ki",
+      "zrodlo": "czytanka 01"
+    },
+    "potem": {
+      "podzial": "po-tem",
+      "zrodlo": "czytanka 01"
+    },
+    "kotek": {
+      "podzial": "ko-tek",
+      "zrodlo": "czytanka 01"
+    },
+    "idzie": {
+      "podzial": "i-dzie",
+      "zrodlo": "czytanka 01"
+    },
+    "na": {
+      "podzial": "na",
+      "zrodlo": "czytanka 01"
+    },
+    "dywan": {
+      "podzial": "dy-wan",
+      "zrodlo": "czytanka 01"
+    },
+    "i": {
+      "podzial": "i",
+      "zrodlo": "czytanka 01"
+    },
+    "zasypia": {
+      "podzial": "za-sy-pia",
+      "zrodlo": "czytanka 01"
+    },
+    "podzielony": {
+      "podzial": "po-dzie-lo-ny",
+      "zrodlo": "spec §3"
+    }
+  }
+}

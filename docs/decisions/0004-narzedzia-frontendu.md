@@ -21,7 +21,7 @@ i musi mieć mało zależności, bo jest utrzymywana przez jedną osobę.
 | UI | Preact | 4 kB, komponenty JSX bez ciężaru Reacta |
 | czcionka | `@fontsource/lexend` | Lexend (SIL OFL) dołączony lokalnie, w tym `latin-ext` z polskimi znakami |
 | pamięć | `localStorage` | ustawienia i teksty to kilka kB; WebView Capacitora zachowuje je między uruchomieniami |
-| Android | Capacitor 6 | opakowanie aplikacji webowej w APK (ADR-0002) |
+| Android | Capacitor 8 | opakowanie aplikacji webowej w APK (ADR-0002) |
 
 Skrypty w `tools/` są pisane w TypeScript i uruchamiane przez `tsx`, więc
 korzystają bezpośrednio ze źródeł silnika, bez osobnej kompilacji.

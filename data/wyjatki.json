@@ -1,0 +1,16 @@
+{
+  "wersja": 1,
+  "konwencja": "szkolna",
+  "wpisy": [
+    { "wzorzec": "pod|ziem*", "zrodlo": "uzytkownik" },
+    { "wzorzec": "po|dziel*", "zrodlo": "uzytkownik" },
+    { "wzorzec": "ro|zum*", "zrodlo": "uzytkownik" },
+    { "wzorzec": "mar|zn*", "zrodlo": "uzytkownik" },
+    { "wzorzec": "na|u*", "zrodlo": "uzytkownik" },
+    { "wzorzec": "za|u*", "zrodlo": "uzytkownik" },
+    { "wzorzec": "prze|u*", "zrodlo": "uzytkownik" },
+    { "wzorzec": "nie|u*", "zrodlo": "uzytkownik" },
+    { "wzorzec": "kli|ent", "zrodlo": "uzytkownik" },
+    { "wzorzec": "di|e|ta", "zrodlo": "uzytkownik" }
+  ]
+}

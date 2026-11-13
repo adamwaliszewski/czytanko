@@ -1,0 +1,13 @@
+{
+  "wersja": 1,
+  "wagi": {
+    "I_PO_SPOLGLOSCE": 0.5,
+    "PRZEDROSTEK_DZ_RZ": 0.5,
+    "ZBITKA_3": 0.6,
+    "AU_EU": 0.6,
+    "RZADKIE_SLOWO": 0.7,
+    "WIELKA_LITERA": 0.7
+  },
+  "prog": 0.8,
+  "wyjatki": { "uzytkownik": 1, "ai": 0.9 }
+}
