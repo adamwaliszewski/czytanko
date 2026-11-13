@@ -1,7 +1,7 @@
 ---
 title: PRD – Aplikacja do nauki czytania sylabowego
 status: draft
-version: 0.3
+version: 0.4
 updated: 2026-11-13
 ---
 
@@ -34,10 +34,22 @@ Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania z
     *   Dostosowanie odstępów między liniami.
     *   Dostosowanie odstępów między wyrazami.
     *   Dostosowanie odstępów między literami.
+    *   Zakresy i wartości domyślne (wartości startowe, do korekty po pierwszych testach z dziećmi):
+
+        | ustawienie | zakres | krok | domyślnie |
+        |---|---|---|---|
+        | rozmiar liter | 20–64 sp | 2 sp | 36 sp |
+        | odstęp między liniami | 1,2–2,5× | 0,1 | 1,8× |
+        | odstęp między wyrazami (ponad zwykłą spację) | +0–+1,5 em | 0,1 em | +0,5 em |
+        | odstęp między literami | +0–+0,3 em | 0,02 em | +0,05 em |
+        | wielkość liter | zwykłe / WIELKIE | – | zwykłe |
+        | tryb wyświetlania | sylaby w kolorach / zwykły tekst | – | sylaby w kolorach |
+
+    *   Ustawienia są zapisywane lokalnie na urządzeniu i obowiązują dla wszystkich tekstów.
     *   Dwa tryby wielkości liter:
         *   wielkie litery: „ALA MA KOTA. KOT PIJE MLEKO.”
         *   zwykłe litery: „Ala ma kota. Kot pije mleko.”
-    *   Dwa tryby wyświetlania sylab: naprzemienne kolorowanie (czerwony/niebieski, kolory stałe) lub wyłączone kolorowanie (tylko podział wizualny/odstęp).
+    *   Dwa tryby wyświetlania: naprzemienne kolorowanie sylab (czerwony/niebieski, kolory stałe) lub zwykły tekst bez podziału na sylaby, jak w książce (bez kolorów i bez odstępów wewnątrz słów).
         *   Kolory zmieniają się sylaba po sylabie przez cały tekst, bez zaczynania od nowa w każdym słowie („[ko][tek] [pi][je]”: czerwony, niebieski, czerwony, niebieski).
         *   Naprzemienność liczona jest od początku tekstu, więc nie zależy od podziału na strony: zmiana rozmiaru czcionki nie zmienia kolorów sylab.
         *   Słowo bez samogłoski („w”, „z”) jest kolorowane jak jedna sylaba i liczy się w naprzemienności.

@@ -181,7 +181,10 @@ czcionki i odstępów. Nie powiedziano też, czy ustawienia są zapamiętywane
 między uruchomieniami (zakładam, że tak — PRD §7 mówi o „globalnych
 ustawieniach”).
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
+tabela zakresów i wartości domyślnych, ustawienia zapisywane lokalnie.
+Przy okazji zmieniony tryb bez kolorowania: to zwykły tekst bez podziału
+na sylaby, a nie podział odstępem.
 
 ### Q-13 · Naprzemienne kolorowanie: od nowa w każdym słowie czy ciągle?
 
