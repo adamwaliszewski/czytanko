@@ -1,7 +1,7 @@
 ---
 title: PRD – Aplikacja do nauki czytania sylabowego
 status: draft
-version: 0.7
+version: 0.8
 updated: 2026-11-13
 ---
 
@@ -24,7 +24,7 @@ Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania z
     *   Liczba zapisanych tekstów nie jest ograniczona.
 *   **Ekran startowy:** dwie sekcje: „Czytanki” (10 wbudowanych, w ustalonej kolejności) i „Moje teksty” (od najnowszego).
 *   **Otwieranie tekstu:** Tekst zawsze otwiera się od pierwszej strony (aplikacja nie zapamiętuje miejsca, w którym dziecko skończyło).
-*   **Wbudowana baza treści:** Aplikacja zawiera gotowy zestaw 10 czytanek o zróżnicowanym poziomie trudności i tematyce. Autorem wszystkich czytanek jest właściciel produktu.
+*   **Wbudowana baza treści:** Aplikacja zawiera gotowy zestaw 10 czytanek o zróżnicowanym poziomie trudności i tematyce. Autorem wszystkich czytanek jest właściciel produktu. Format plików: [ADR-0003](../decisions/0003-dane-i-paczka-w-apk.md).
 *   **Podział na sylaby:** Automatyczne dzielenie wklejonego lub wybranego tekstu na sylaby, zgodnie z zasadami języka polskiego. Poprawność każdej reguły musi zostać dokładnie sprawdzona na etapie implementacji. Szczegóły: osobny dokument [„Mechanizm sylabizacji”](../specs/mechanizm-sylabizacji.md).
 
 ## 4. Personalizacja i wygląd (UI/UX)
@@ -77,8 +77,8 @@ Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania z
 
 *   Aplikacja działa całkowicie w trybie offline (brak połączeń z API/AI w czasie rzeczywistym).
 *   **Hybrydowy silnik sylabizacji:**
-    1.  **Lokalny słownik wyjątków:** Baza kilku tysięcy najczęściej występujących w języku polskim słów (przygotowana i zweryfikowana wcześniej przez AI na etapie dewelopmentu), przeszukiwana w pierwszej kolejności.
-    2.  **Algorytm regułowy:** Dla słów, których nie ma w słowniku, aplikacja stosuje zasady podziału na sylaby zgodne z zasadami języka polskiego.
+    1.  **Lokalna baza wyjątków:** wymuszone podziały pełnych słów i wzorce prefiksowe obejmujące wszystkie formy odmiany (np. `pod|ziem*`), przygotowane na etapie dewelopmentu przez autora z pomocą AI i sprawdzane na zestawie wzorcowym. Przeszukiwana w pierwszej kolejności. Szczegóły: [specyfikacja §3](../specs/mechanizm-sylabizacji.md#3-wyjątki-jako-drzewo-prefiksów).
+    2.  **Algorytm regułowy:** Dla słów i części słów, których nie obejmuje baza wyjątków, aplikacja stosuje zasady podziału na sylaby zgodne z zasadami języka polskiego.
 
 ## 6. Platforma i dystrybucja
 

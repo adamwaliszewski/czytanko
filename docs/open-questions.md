@@ -62,7 +62,8 @@ opisuje inny model: wzorce prefiksowe (`po|dziel*`) plus pełne słowa.
 Propozycja: w sprawach mechanizmu specyfikacja jest nadrzędna; PRD §5
 należy zaktualizować, żeby się do niej odwoływał.
 
-Status: `propozycja`
+Status: `rozstrzygnięte` → [PRD §5](product/prd.md#5-architektura-i-silnik-działanie-offline):
+PRD opisuje teraz bazę wyjątków (pełne słowa + wzorce prefiksowe) i odsyła do specyfikacji.
 
 ### Q-04 · Format bazy w APK i wersjonowanie
 
@@ -71,7 +72,8 @@ wymaga nowego APK. Nie określono, jak baza trafia do aplikacji (plik
 w zasobach? wygenerowany kod?), jak jest wersjonowana i jak powiązać wersję
 bazy z wersją silnika.
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [ADR-0003](decisions/0003-dane-i-paczka-w-apk.md):
+źródła JSON w `data/`, build składa jedną paczkę z wersją danych i silnika, wersje widoczne w ustawieniach.
 
 ---
 
@@ -245,7 +247,12 @@ Wzorce służą tylko jako sygnał ostrzegawczy przy kuracji, ale trzeba
 potwierdzić, czy dane od nich pochodne (np. lista słów do przeglądu) mogą
 trafić do repozytorium i APK.
 
-Status: `otwarte`
+Status: częściowo rozstrzygnięte → [specyfikacja §7](specs/mechanizm-sylabizacji.md#7-runda-startowa-jednorazowo):
+- lista słów: **KWJP (IPI PAN)**. Licencji nie udało się jeszcze potwierdzić
+  (strona projektu niedostępna z sesji, wyszukiwanie nie dało warunków).
+  **Blokuje rundę startową**, nie blokuje implementacji silnika.
+- wzorce LibreOffice `hyph_pl_PL`: GNU LGPL; używane tylko lokalnie jako
+  sygnał ostrzegawczy, nie trafiają do repozytorium ani APK.
 
 ### Q-18 · Format i miejsce czytanek
 
@@ -253,4 +260,5 @@ Gdzie i w jakim formacie przechowywane są wbudowane czytanki (tekst, tytuł,
 poziom trudności, kolejność), i czy ich słowa są obowiązkowo w zestawie
 wzorcowym (zob. Q-10).
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [ADR-0003](decisions/0003-dane-i-paczka-w-apk.md):
+pliki Markdown w `data/czytanki/` z nagłówkiem (tytuł, kolejność, poziom 1–3).

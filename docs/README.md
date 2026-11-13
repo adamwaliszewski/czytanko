@@ -29,7 +29,11 @@ otwarte pytania; implementację zaczynamy od dokumentów `accepted`.
 
 ## Aktualny etap
 
-Przegląd szkiców PRD i specyfikacji. Pytania blokujące Q-01, Q-02 i Q-05
-są rozstrzygnięte (stos technologiczny: [ADR-0002](decisions/0002-stos-technologiczny.md)).
-Następny krok: pozostałe pytania z [open-questions.md](open-questions.md),
-potem podniesienie obu dokumentów do statusu `accepted`.
+Przegląd szkiców PRD i specyfikacji prawie zakończony: rozstrzygnięte są
+wszystkie pytania poza trzema częściowymi w [open-questions.md](open-questions.md):
+kolory (Q-13, czekają na projekt graficzny), licencja listy słów KWJP (Q-17,
+blokuje tylko rundę startową) i apostrofy (Q-08). Interfejs jest w projektowaniu
+([handoff](design/handoff-claude-design.md)).
+
+Następny krok: podniesienie PRD i specyfikacji do statusu `accepted`
+i plan implementacji silnika.
