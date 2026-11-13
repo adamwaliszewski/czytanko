@@ -16,7 +16,7 @@ jobs:
       - run: npm ci
       - name: Testy (silnik, zestaw wzorcowy, logika aplikacji)
         run: npm test
-      - name: Build danych (ADR-0003: 100% zestawu wzorcowego)
+      - name: "Build danych (ADR-0003, 100% zestawu wzorcowego)"
         run: npm run build:data
       - name: Typy
         run: npm run typecheck
