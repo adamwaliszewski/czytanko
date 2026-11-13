@@ -51,7 +51,8 @@ a PRD §7 wyklucza ręczną korektę podziału przez rodzica.
 Propozycja: „użytkownik” = autor/kurator bazy na etapie dewelopmentu.
 W aplikacji baza jest tylko do odczytu.
 
-Status: `propozycja`
+Status: `rozstrzygnięte` → [specyfikacja §3](specs/mechanizm-sylabizacji.md#3-wyjątki-jako-drzewo-prefiksów):
+„użytkownik” to wyłącznie autor bazy w narzędziu do kuracji.
 
 ### Q-03 · Słownik w PRD a drzewo prefiksów w specyfikacji
 

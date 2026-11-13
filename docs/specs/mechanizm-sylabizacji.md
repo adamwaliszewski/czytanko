@@ -51,6 +51,8 @@ Gdy pasuje kilka wpisów, program ustala pierwszeństwo tak:
 3. najdłuższy pasujący wzorzec (przy remisie wygrywa użytkownik),
 4. silnik reguł.
 
+„Użytkownik” oznacza tu autora bazy, który pracuje w narzędziu do kuracji. Rodzic i dziecko nie zmieniają bazy: w aplikacji jest ona tylko do odczytu (PRD §7).
+
 ## 4. Pewność i kolejka
 
 Pewność całego słowa to najniższa pewność spośród decyzji, które przy nim zapadły. Niską pewność dają między innymi:
