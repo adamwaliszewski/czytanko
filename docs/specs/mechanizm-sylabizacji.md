@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.1
+version: 0.2
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -87,8 +87,9 @@ Opcjonalny tryb API korzysta z dokładnie tego samego formatu. Uruchamia się ty
 
 ## 6. Przechowywanie
 
-- **Wersja HTML:** baza wyjątków w IndexedDB, czyli pamięci przeglądarki. Przeglądarka może ją jednak wyczyścić, dlatego jest eksport i import pliku JSON. Ten sam plik pozwala też ręcznie zsynchronizować telefon z komputerem.
-- **Wersja Python:** te same pliki JSON obok skryptu, więc obie wersje korzystają z jednej bazy.
+- **Narzędzie do kuracji (HTML):** baza wyjątków w IndexedDB, czyli pamięci przeglądarki. Przeglądarka może ją jednak wyczyścić, dlatego jest eksport i import pliku JSON. Ten sam plik pozwala też ręcznie zsynchronizować telefon z komputerem.
+- **Skrypty wsadowe (Node):** te same pliki JSON w repozytorium (`data/`), więc narzędzie i skrypty korzystają z jednej bazy i jednego silnika ([ADR-0002](../decisions/0002-stos-technologiczny.md)).
+- **Aplikacja dla dziecka:** baza wyjątków dołączona do APK, tylko do odczytu.
 
 ## 7. Runda startowa (jednorazowo)
 

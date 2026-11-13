@@ -39,7 +39,9 @@ Do rozstrzygnięcia:
   implementacjach potrzebny jest wspólny zestaw wzorcowy uruchamiany
   na każdej z nich, inaczej wyniki się rozjadą.
 
-Status: `otwarte` → wynik: ADR o stosie technologicznym.
+Status: `rozstrzygnięte` → [ADR-0002](decisions/0002-stos-technologiczny.md):
+jeden silnik w TypeScript, aplikacja w Capacitor, narzędzie do kuracji w HTML,
+skrypty w Node; wersja Python odpada.
 
 ### Q-02 · Kim jest „użytkownik” w pierwszeństwie wyjątków (spec §3) — blokujące
 
