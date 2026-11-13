@@ -8,7 +8,7 @@
   ],
   "scripts": {
     "test": "vitest run",
-    "typecheck": "tsc -p packages/engine && tsc -p apps/reader --noEmit && tsc -p tools --noEmit",
+    "typecheck": "tsc -p packages/engine && tsc -p apps/reader && tsc -p tools",
     "build:data": "tsx tools/build-data.ts",
     "dev": "npm run build:data && npm run dev -w apps/reader",
     "build": "npm run build:data && npm run build -w apps/reader"

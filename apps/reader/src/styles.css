@@ -1,0 +1,579 @@
+/* Tokeny z projektu C1 „Papier” (docs/design/projekt-c1.md, tokens-c1.css). */
+:root {
+  --cz-bg: #eae1cf;
+  --cz-sheet: #fcf9f2;
+  --cz-sheet-edge: #f3ede1;
+  --cz-line: rgba(90, 66, 30, 0.12);
+  --cz-ink: #2a2723;
+  --cz-muted: #6b5f4e;
+  --cz-syl-red: #b83a1e;
+  --cz-syl-blue: #1f62b8;
+  --cz-icon: #5a4f3f;
+  --cz-icon-parent: #8e8170;
+  --cz-ring: #7a6a52;
+  --cz-primary: #5a4f3f;
+  --cz-danger: #8a3420;
+  --cz-dot: #cdbfa6;
+
+  --cz-hold-ring: 92px;
+  --cz-hold-disc: 68px;
+  --cz-hold-inset: 14px;
+
+  --cz-sheet-radius: 26px;
+  --cz-radius-card: 18px;
+  --cz-radius-pill: 28px;
+  --cz-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 1px 2px rgba(90, 66, 30, 0.06),
+    0 8px 20px rgba(90, 66, 30, 0.08);
+  --cz-shadow-sheet: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 2px 4px rgba(90, 66, 30, 0.05),
+    0 14px 34px rgba(90, 66, 30, 0.1);
+  --cz-shadow-disc: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 2px 3px rgba(90, 66, 30, 0.1),
+    0 6px 14px rgba(90, 66, 30, 0.1);
+
+  /* typografia tekstu – nadpisywane z ustawień (PRD §4) */
+  --fs: 36px;
+  --lh: 1.8;
+  --ws: 0.5em;
+  --ls: 0.05em;
+
+  font-family: 'Lexend', sans-serif;
+  color: var(--cz-ink);
+  background: var(--cz-bg);
+}
+
+/* „Child-proof” (PRD §4): bez zaznaczania, menu kontekstowego, podświetleń dotyku i przewijania strony. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: var(--cz-bg);
+}
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: manipulation;
+}
+input,
+textarea {
+  -webkit-user-select: text;
+  user-select: text;
+  font: inherit;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+#app {
+  height: 100%;
+}
+
+/* ---------- Przycisk z przytrzymaniem (PRD §4, Q-11) ---------- */
+.przytrzymaj {
+  position: relative;
+  width: var(--cz-hold-ring);
+  height: var(--cz-hold-ring);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  touch-action: none;
+  flex: none;
+}
+.przytrzymaj__krazek {
+  position: absolute;
+  inset: calc((var(--cz-hold-ring) - var(--cz-hold-disc)) / 2);
+  border-radius: 50%;
+  background: var(--cz-sheet);
+  box-shadow: var(--cz-shadow-disc);
+}
+.przytrzymaj svg {
+  position: absolute;
+  inset: 0;
+}
+.przytrzymaj__pierscien {
+  fill: none;
+  stroke: var(--cz-ring);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.przytrzymaj--cofanie .przytrzymaj__pierscien {
+  transition: stroke-dashoffset 200ms ease-out;
+}
+.przytrzymaj__ikona {
+  fill: none;
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.kropka {
+  width: var(--cz-hold-ring);
+  height: var(--cz-hold-ring);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.kropka::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--cz-dot);
+}
+
+/* ---------- Tekst w sylabach ---------- */
+.tekst {
+  font-size: var(--fs);
+  line-height: var(--lh);
+  word-spacing: var(--ws);
+  letter-spacing: var(--ls);
+  color: var(--cz-ink);
+  font-weight: 400;
+}
+.tekst p {
+  margin: 0 0 0.55em;
+}
+/* Grupa = słowo z przyklejoną interpunkcją. Nie łamie się między liniami, chyba że jest dłuższa niż linia:
+   wtedy jedyne miejsca podziału to <wbr> między sylabami (PRD §4, Q-14). */
+.grupa {
+  display: inline-block;
+  max-width: 100%;
+  word-spacing: normal;
+}
+.s0 {
+  color: var(--cz-syl-red);
+}
+.s1 {
+  color: var(--cz-syl-blue);
+}
+
+/* ---------- Ekran czytania ---------- */
+.czytanie {
+  height: 100%;
+  display: grid;
+  padding: var(--cz-hold-inset);
+  padding-top: max(var(--cz-hold-inset), env(safe-area-inset-top));
+  padding-bottom: max(var(--cz-hold-inset), env(safe-area-inset-bottom));
+  gap: 14px 8px;
+  grid-template:
+    'dom . ust' auto
+    'kartka kartka kartka' 1fr
+    'wstecz . dalej' auto / auto 1fr auto;
+}
+@media (orientation: landscape) {
+  .czytanie {
+    grid-template:
+      'dom kartka ust' auto
+      'wstecz kartka dalej' 1fr / auto 1fr auto;
+    gap: 8px 14px;
+  }
+  .czytanie__wstecz,
+  .czytanie__dalej {
+    align-self: center;
+  }
+}
+.czytanie__dom {
+  grid-area: dom;
+}
+.czytanie__ust {
+  grid-area: ust;
+}
+.czytanie__wstecz {
+  grid-area: wstecz;
+}
+.czytanie__dalej {
+  grid-area: dalej;
+}
+.kartka {
+  grid-area: kartka;
+  position: relative;
+  min-height: 0;
+  margin: 0 12px;
+}
+.kartka__krawedz {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--cz-sheet-radius);
+  background: var(--cz-sheet-edge);
+  box-shadow: 0 0 0 1px rgba(120, 98, 64, 0.1);
+}
+.kartka__strona {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--cz-sheet-radius);
+  background: var(--cz-sheet);
+  box-shadow: var(--cz-shadow-sheet);
+  padding: max(18px, calc(var(--fs) * 0.6)) clamp(14px, calc(var(--fs) * 0.45 + 6px), 36px);
+  overflow: hidden;
+}
+.kartka__tresc {
+  position: relative;
+  height: 100%;
+}
+.pomiar {
+  position: absolute;
+  inset: 0 0 auto 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* ---------- Ekrany rodzica i startowy ---------- */
+.ekran {
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 20px max(24px, env(safe-area-inset-bottom));
+}
+.ekran__naglowek {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 84px;
+  padding-top: env(safe-area-inset-top);
+}
+.ekran__tytul {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0;
+}
+.start__tytul {
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  margin: 0 0 0 4px;
+  flex: 1;
+}
+.start__naglowek {
+  display: flex;
+  align-items: center;
+  padding: max(14px, env(safe-area-inset-top)) 0 0;
+  margin-right: -6px;
+}
+.etykieta {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cz-muted);
+  margin: 22px 4px 10px;
+}
+.wstecz {
+  width: 52px;
+  height: 52px;
+  border: 0;
+  border-radius: 26px;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  margin-left: -8px;
+}
+.karta {
+  background: var(--cz-sheet);
+  border-radius: var(--cz-radius-card);
+  box-shadow: var(--cz-shadow-card);
+}
+
+/* Czytanki: karuzela na telefonie, siatka na szerokim ekranie */
+.ksiazki {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  padding: 4px 24px 18px;
+  margin: 0 -20px;
+  scrollbar-width: none;
+  scroll-snap-type: x proximity;
+}
+.ksiazki::-webkit-scrollbar {
+  display: none;
+}
+@media (min-width: 700px) {
+  .ksiazki {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    overflow: visible;
+    margin: 0;
+    padding: 4px 9px 8px 0;
+  }
+}
+.ksiazka {
+  position: relative;
+  flex: none;
+  width: 150px;
+  height: 186px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  text-align: left;
+  scroll-snap-align: start;
+}
+@media (min-width: 700px) {
+  .ksiazka {
+    width: auto;
+  }
+}
+.ksiazka__krawedz {
+  position: absolute;
+  left: 6px;
+  border-radius: 16px;
+  background: var(--cz-sheet-edge);
+  box-shadow: 0 0 0 1px var(--cz-line);
+}
+.ksiazka__okladka {
+  position: absolute;
+  inset: 0;
+  background: var(--cz-sheet);
+  border-radius: 16px;
+  box-shadow: var(--cz-shadow-card);
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.ksiazka__numer {
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  background: var(--cz-bg);
+  color: var(--cz-muted);
+  font-size: 15px;
+  font-weight: 500;
+  display: grid;
+  place-items: center;
+}
+.ksiazka__tytul {
+  font-size: 20px;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  font-weight: 500;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.wiersz {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 64px;
+  padding: 0 10px 0 18px;
+  width: 100%;
+  border: 0;
+  text-align: left;
+  background: var(--cz-sheet);
+  border-radius: 16px;
+  box-shadow: var(--cz-shadow-card);
+}
+.wiersz__tytul {
+  flex: 1;
+  min-width: 0;
+  font-size: 18px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pusto {
+  padding: 22px;
+  color: var(--cz-muted);
+  font-size: 16px;
+  line-height: 1.5;
+}
+.pusto strong {
+  display: block;
+  color: var(--cz-ink);
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+/* Ustawienia */
+.ustawienia {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.podglad {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 18px 22px;
+  max-height: 40vh;
+  overflow: hidden;
+}
+.naglowek-sekcji {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.link {
+  border: 0;
+  background: transparent;
+  color: #6e6556;
+  text-decoration: underline;
+  font-size: 15px;
+  padding: 8px 4px;
+}
+.opcje {
+  padding: 4px 20px;
+}
+.opcja {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--cz-line);
+}
+.opcja:last-child {
+  border-bottom: 0;
+}
+.opcja--pion {
+  display: block;
+}
+.opcja__nazwa {
+  flex: 1;
+  min-width: 0;
+  font-size: 17px;
+}
+.opcja__zakres {
+  font-size: 14px;
+  color: var(--cz-muted);
+  margin-top: 2px;
+}
+.opcja__wartosc {
+  width: 76px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+}
+.okragly {
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 24px;
+  background: var(--cz-bg);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.okragly:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.okragly--przezroczysty {
+  background: transparent;
+}
+.segmenty {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--cz-bg);
+  border-radius: 26px;
+  margin-top: 10px;
+}
+.segmenty button {
+  flex: 1;
+  height: 44px;
+  border: 0;
+  border-radius: 22px;
+  font-size: 16px;
+  background: transparent;
+  color: var(--cz-muted);
+}
+.segmenty button[aria-pressed='true'] {
+  background: var(--cz-sheet);
+  color: var(--cz-ink);
+  font-weight: 500;
+  box-shadow: 0 1px 3px rgba(90, 66, 30, 0.18);
+}
+.przycisk {
+  height: 56px;
+  border: 0;
+  border-radius: var(--cz-radius-pill);
+  background: var(--cz-primary);
+  color: var(--cz-sheet);
+  font-size: 17px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 24px;
+  width: 100%;
+}
+.przycisk--drugi {
+  background: var(--cz-sheet);
+  color: var(--cz-ink);
+  box-shadow: var(--cz-shadow-card);
+}
+.przycisk--usun {
+  background: var(--cz-danger);
+}
+.stopka {
+  margin: 28px 4px 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--cz-muted);
+}
+
+/* Wklejanie */
+.pole {
+  width: 100%;
+  border: 1px solid var(--cz-line);
+  border-radius: 14px;
+  background: var(--cz-sheet);
+  padding: 14px 16px;
+  font-size: 18px;
+  color: var(--cz-ink);
+}
+.pole--obszar {
+  min-height: 160px;
+  resize: vertical;
+}
+.podpowiedz {
+  font-size: 14px;
+  color: var(--cz-muted);
+  margin: 6px 4px 0;
+}
+.akcje {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  gap: 12px;
+  padding: 16px 0 max(16px, env(safe-area-inset-bottom));
+  background: linear-gradient(to bottom, rgba(234, 225, 207, 0), var(--cz-bg) 30%);
+}
+
+/* Okno potwierdzenia */
+.zaslona {
+  position: fixed;
+  inset: 0;
+  background: rgba(42, 39, 35, 0.35);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  z-index: 10;
+}
+.dialog {
+  width: min(420px, 100%);
+  padding: 24px;
+}
+.dialog h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 500;
+}
+.dialog p {
+  margin: 0 0 6px;
+  color: var(--cz-muted);
+  line-height: 1.5;
+}
+.dialog .akcje {
+  position: static;
+  background: none;
+  padding: 18px 0 0;
+}

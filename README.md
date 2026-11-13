@@ -10,9 +10,36 @@ Działa w pełni offline.
 
 ## Stan projektu
 
-Faza specyfikacji — kodu jeszcze nie ma. Projekt jest prowadzony według
+Specyfikacja zaakceptowana w przeglądzie, implementacja w toku
+([plan](docs/plan/plan-implementacji.md)). Projekt jest prowadzony według
 zasady „najpierw specyfikacja, potem kod”
 ([ADR-0001](docs/decisions/0001-proces-spec-driven.md)).
+
+```
+packages/engine   silnik sylabizacji (TypeScript, bez zależności)
+apps/reader       aplikacja dla dziecka (Preact + Vite → Capacitor/APK)
+tools/            build danych z walidacją zestawu wzorcowego
+data/             tabela nagłosów, wyjątki, zestaw wzorcowy, czytanki
+docs/             PRD, specyfikacja, decyzje (ADR), projekt, plan
+```
+
+## Uruchomienie
+
+```bash
+npm install
+```
+
+```bash
+npm test
+```
+
+```bash
+npm run dev
+```
+
+`npm run dev` buduje paczkę danych (przerywa się, jeśli silnik nie zgadza się
+z zestawem wzorcowym) i uruchamia aplikację w przeglądarce. APK buduje CI
+(`.github/workflows/ci.yml`).
 
 ## Dokumentacja
 

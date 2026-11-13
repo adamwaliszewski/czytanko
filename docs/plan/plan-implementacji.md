@@ -10,7 +10,7 @@ Każdy etap kończy się działającym, przetestowanym przyrostem. Kolumna
 „źródło” wskazuje dokument, z którego wynika zachowanie; kod i testy
 odwołują się do tych samych sekcji.
 
-## Etap 1 · Silnik sylabizacji (`packages/engine`)
+## Etap 1 · Silnik sylabizacji (`packages/engine`) — ✅ gotowe
 
 | # | zadanie | źródło |
 |---|---|---|
@@ -25,7 +25,7 @@ odwołują się do tych samych sekcji.
 
 Testy: każdy przykład ze specyfikacji + zestaw wzorcowy z `data/wzorcowe.json`.
 
-## Etap 2 · Dane i build danych (`data/`, `tools/`)
+## Etap 2 · Dane i build danych (`data/`, `tools/`) — ✅ gotowe (czytanki: 1 przykładowa z 10)
 
 | # | zadanie | źródło |
 |---|---|---|
@@ -33,7 +33,7 @@ Testy: każdy przykład ze specyfikacji + zestaw wzorcowy z `data/wzorcowe.json`
 | 2.2 | Czytanki w `data/czytanki/*.md` (przykład; 10 docelowych pisze autor) | ADR-0003, PRD §3 |
 | 2.3 | `tools/build-data`: walidacja, 100% zestawu wzorcowego, słowa z czytanek w zestawie, paczka z wersjami | ADR-0003, spec §8 |
 
-## Etap 3 · Aplikacja dla dziecka (`apps/reader`)
+## Etap 3 · Aplikacja dla dziecka (`apps/reader`) — ✅ gotowe, sprawdzone w przeglądarce
 
 | # | zadanie | źródło |
 |---|---|---|
@@ -45,7 +45,7 @@ Testy: każdy przykład ze specyfikacji + zestaw wzorcowy z `data/wzorcowe.json`
 | 3.6 | Teksty: wklejanie, zmiana tytułu, usuwanie z potwierdzeniem | PRD §3, Q-16 |
 | 3.7 | Wersje danych i silnika, źródła danych w ustawieniach | ADR-0003, `data/ZRODLA.md` |
 
-## Etap 4 · Android i CI
+## Etap 4 · Android i CI — 🟡 workflow gotowy, APK niezweryfikowany (brak Android SDK lokalnie)
 
 | # | zadanie | źródło |
 |---|---|---|
