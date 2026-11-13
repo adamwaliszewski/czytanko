@@ -195,7 +195,10 @@ przy zaburzeniach widzenia barw).
 
 Status: częściowo rozstrzygnięte → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
 naprzemienność ciągła przez cały tekst, liczona od jego początku.
-Otwarte: dokładne wartości kolorów.
+Wartości kolorów (tło, tekst, sylaby): **czekają na projekt graficzny.**
+Proponowane kryteria do sprawdzenia projektu: każdy kolor tekstu
+z kontrastem ≥ 4,5:1 do tła (WCAG AA), oba kolory sylab o zbliżonym
+kontraście, para rozróżnialna przy protanopii i deuteranopii.
 
 ### Q-14 · Stronicowanie
 
@@ -212,7 +215,8 @@ się czytać zwykle wybiera się kroje z jednopiętrowymi „a” i „g” (np.
 licencja SIL OFL). Do wyboru konkretny krój z licencją pozwalającą dołączyć go
 do APK.
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
+Lexend (SIL OFL). Świadomie wybrany mimo dwupiętrowego „a”.
 
 ### Q-16 · Zarządzanie zapisanymi tekstami
 

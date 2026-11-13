@@ -1,7 +1,7 @@
 ---
 title: PRD – Aplikacja do nauki czytania sylabowego
 status: draft
-version: 0.4
+version: 0.5
 updated: 2026-11-13
 ---
 
@@ -29,6 +29,7 @@ Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania z
     *   Ultraniskoprofilowy, czysty i skrajnie minimalistyczny interfejs.
     *   Tło: Neutralne, matowe (np. złamany biały lub kremowy), zapobiegające odblaskom.
     *   Czcionka: Czysta, bezszeryfowa, o jednakowej grubości.
+        *   Krój: **Lexend** (licencja SIL OFL, dołączony do APK). Przed implementacją sprawdzić obsługę wszystkich polskich znaków we wszystkich używanych odmianach.
 *   **Personalizacja typografii (Ustawienia):**
     *   Dostosowanie rozmiaru czcionki.
     *   Dostosowanie odstępów między liniami.
