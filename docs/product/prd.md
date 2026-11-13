@@ -1,7 +1,7 @@
 ---
 title: PRD – Aplikacja do nauki czytania sylabowego
 status: draft
-version: 0.9
+version: 0.10
 updated: 2026-11-13
 ---
 
@@ -64,6 +64,7 @@ Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania z
     *   Stronicowanie:
         *   Słowo nigdy nie jest dzielone między liniami ani stronami. Jedyny wyjątek: słowo dłuższe niż cała linia (duże litery na telefonie) jest przenoszone na granicy sylaby.
         *   Akapity z wklejonego tekstu są zachowane.
+        *   Słowo jednoliterowe (np. „w”, „z”, „i”, „a”, „o”, „u”) nie zostaje samo na końcu linii: przechodzi do następnej linii razem z następnym słowem (zasada polskiej typografii).
         *   Po zmianie ustawień albo obróceniu ekranu tekst dzieli się na strony od nowa i otwiera się strona, na której jest pierwsze słowo strony czytanej wcześniej. To pozycja tylko w trakcie czytania; po zamknięciu tekst i tak otwiera się od początku (§3).
         *   Obsługiwana jest orientacja pionowa i pozioma.
     *   Nawigacja stronami za pomocą wyraźnych przycisków, aktywowanych przytrzymaniem przez chwilę (zabezpieczenie przed przypadkowym wciśnięciem przez dziecko).

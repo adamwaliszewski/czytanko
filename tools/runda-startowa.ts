@@ -86,18 +86,15 @@ async function main() {
   const kolejka = wyniki.filter((w) => w.pewnosc < prog || w.libreoffice);
   writeFileSync(join(cache, 'runda-startowa.json'), JSON.stringify({ wyniki, kolejka: kolejka.map((k) => k.slowo) }));
 
-  // Próba kontrolna: 200 słów spoza zestawu wzorcowego (spec §8 pkt 4).
+  // Próba kontrolna: 200 słów spoza zestawu wzorcowego (spec §8 pkt 4). Kolejność losowana
+  // z całej listy, więc rozszerzenie zestawu wzorcowego nie zmienia pozostałych słów próby.
   const los = losowy(20261113);
-  const pula = wyniki.filter((w) => !(w.slowo in wzorcowe));
-  const proba: typeof wyniki = [];
-  const uzyte = new Set<number>();
-  while (proba.length < 200 && uzyte.size < pula.length) {
-    const i = Math.floor(los() * pula.length);
-    if (uzyte.has(i)) continue;
-    uzyte.add(i);
-    const w = pula[i];
-    if (w) proba.push(w);
+  const kolejnosc = [...wyniki];
+  for (let i = kolejnosc.length - 1; i > 0; i--) {
+    const j = Math.floor(los() * (i + 1));
+    [kolejnosc[i], kolejnosc[j]] = [kolejnosc[j] as (typeof wyniki)[number], kolejnosc[i] as (typeof wyniki)[number]];
   }
+  const proba = kolejnosc.filter((w) => !(w.slowo in wzorcowe)).slice(0, 200);
   mkdirSync(join(korzen, 'data/przeglad'), { recursive: true });
   writeFileSync(
     join(korzen, 'data/przeglad/proba-kontrolna.json'),

@@ -143,7 +143,6 @@ button {
 .grupa {
   display: inline-block;
   max-width: 100%;
-  word-spacing: normal;
 }
 .s0 {
   color: var(--cz-syl-red);

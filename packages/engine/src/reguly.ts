@@ -14,10 +14,14 @@ export interface WynikRegul {
 }
 
 const ZWARTE = new Set(['p', 'b', 't', 'd', 'k', 'g']);
+const PLYNNE = new Set(['r', 'rz', 'l', 'ł']);
+const PRZED_J = new Set(['c', 's', 'z']);
 
-/** Para zwarta + r/rz, której nie wolno rozdzielić (spec §2.5 pkt 4). */
-function paraZwartaR(a: Jednostka | undefined, b: Jednostka | undefined): boolean {
-  return !!a && !!b && !a.miekka && ZWARTE.has(a.tekst) && (b.baza === 'r' || b.baza === 'rz');
+/** Pary nierozdzielne (spec §2.5 pkt 4): zwarta + r/rz/l/ł oraz c/s/z + j. */
+function paraNierozdzielna(a: Jednostka | undefined, b: Jednostka | undefined): boolean {
+  if (!a || !b || a.miekka) return false;
+  if (ZWARTE.has(a.tekst) && PLYNNE.has(b.baza)) return true;
+  return PRZED_J.has(a.tekst) && b.tekst === 'j';
 }
 
 /**
@@ -28,8 +32,8 @@ function paraZwartaR(a: Jednostka | undefined, b: Jednostka | undefined): boolea
 function granicaZbitki(zbitka: Jednostka[], naglosy: ReadonlySet<string>): number {
   const n = zbitka.length;
   if (n <= 1) return 0;
-  // Granica po Cₖ rozdzieliłaby parę zwarta + r: niedozwolona.
-  const rozdziela = (k: number) => paraZwartaR(zbitka[k - 1], zbitka[k]);
+  // Granica po Cₖ rozdzieliłaby parę nierozdzielną: niedozwolona.
+  const rozdziela = (k: number) => paraNierozdzielna(zbitka[k - 1], zbitka[k]);
   for (let k = 1; k < n - 1; k++) {
     if (rozdziela(k)) continue;
     const ogon = zbitka.slice(k).map(zapisNaglosu).join('');

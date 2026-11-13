@@ -61,6 +61,18 @@
     {
       "wzorzec": "zo|st*",
       "zrodlo": "ai"
+    },
+    {
+      "wzorzec": "roz|j*",
+      "zrodlo": "ai"
+    },
+    {
+      "wzorzec": "bez|j*",
+      "zrodlo": "ai"
+    },
+    {
+      "wzorzec": "pierw|sz*",
+      "zrodlo": "uzytkownik"
     }
   ]
 }

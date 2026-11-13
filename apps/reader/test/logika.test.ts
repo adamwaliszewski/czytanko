@@ -13,6 +13,11 @@ describe('PRD §4 – stronicowanie', () => {
     expect(g.map((x) => x.akapit)).toEqual([0, 0, 0, 0, 1]);
   });
 
+  it('słowo jednoliterowe przechodzi do linii razem z następnym (PRD §4)', () => {
+    const g = grupuj(podzielTekst(silnik, 'Mieszkał w wieży i z sową.'));
+    expect(g.map((x) => x.tokeny.map((t) => t.tekst).join(''))).toEqual(['Mieszkał', 'w\u00a0wieży', 'i\u00a0z\u00a0sową.']);
+  });
+
   it('łamie strony na początku linii, która się nie mieści', () => {
     // 3 linie po 2 grupy, wysokość linii 10, strona na 2 linie
     const miary = [0, 0, 10, 10, 20, 20].map((g) => ({ gora: g, dol: g + 10 }));

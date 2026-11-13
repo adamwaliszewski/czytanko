@@ -671,7 +671,7 @@
       "zrodlo": "czytanka 01, przegląd AI"
     },
     "jabłek": {
-      "podzial": "jab-łek",
+      "podzial": "ja-błek",
       "zrodlo": "czytanka 06, przegląd AI"
     },
     "jak": {
@@ -691,7 +691,7 @@
       "zrodlo": "czytanka 06, przegląd AI"
     },
     "jedli": {
-      "podzial": "jed-li",
+      "podzial": "je-dli",
       "zrodlo": "czytanka 04, przegląd AI"
     },
     "jej": {
@@ -1027,8 +1027,8 @@
       "zrodlo": "czytanka 04, przegląd AI"
     },
     "nagle": {
-      "podzial": "nag-le",
-      "zrodlo": "czytanka 01, przegląd AI"
+      "podzial": "na-gle",
+      "zrodlo": "spec §2.5"
     },
     "najpierw": {
       "podzial": "naj-pierw",
@@ -1231,8 +1231,8 @@
       "zrodlo": "czytanka 04, przegląd AI"
     },
     "pierwszy": {
-      "podzial": "pier-wszy",
-      "zrodlo": "czytanka 06, przegląd AI"
+      "podzial": "pierw-szy",
+      "zrodlo": "decyzja autora"
     },
     "piraci": {
       "podzial": "pi-ra-ci",
@@ -1291,7 +1291,7 @@
       "zrodlo": "czytanka 03, przegląd AI"
     },
     "pokład": {
-      "podzial": "pok-ład",
+      "podzial": "po-kład",
       "zrodlo": "czytanka 01, przegląd AI"
     },
     "pola": {
@@ -1499,7 +1499,7 @@
       "zrodlo": "czytanka 04, przegląd AI"
     },
     "spadła": {
-      "podzial": "spad-ła",
+      "podzial": "spa-dła",
       "zrodlo": "czytanka 01, przegląd AI"
     },
     "spalone": {
@@ -1591,7 +1591,7 @@
       "zrodlo": "czytanka 05, przegląd AI"
     },
     "szable": {
-      "podzial": "szab-le",
+      "podzial": "sza-ble",
       "zrodlo": "czytanka 01, przegląd AI"
     },
     "szafie": {
@@ -1855,7 +1855,7 @@
       "zrodlo": "czytanka 06, przegląd AI"
     },
     "wpadli": {
-      "podzial": "wpad-li",
+      "podzial": "wpa-dli",
       "zrodlo": "czytanka 01, przegląd AI"
     },
     "wpadniesz": {
@@ -2117,6 +2117,26 @@
     "żył": {
       "podzial": "żył",
       "zrodlo": "czytanka 05, przegląd AI"
+    },
+    "mogła": {
+      "podzial": "mo-gła",
+      "zrodlo": "spec §2.5"
+    },
+    "formacja": {
+      "podzial": "for-ma-cja",
+      "zrodlo": "spec §2.5"
+    },
+    "okazji": {
+      "podzial": "o-ka-zji",
+      "zrodlo": "spec §2.5"
+    },
+    "rozjazd": {
+      "podzial": "roz-jazd",
+      "zrodlo": "spec §2.5"
+    },
+    "misja": {
+      "podzial": "mi-sja",
+      "zrodlo": "spec §2.5"
     }
   }
 }

@@ -1,7 +1,10 @@
 /** Stronicowanie tekstu (PRD §4, Q-14). Czyste funkcje: pomiary dostarcza ekran czytania. */
 import type { PodzialTekstu, Token } from '@czytanko/engine';
 
-/** Grupa: słowa i znaki bez odstępu między nimi (np. „kota.”, „biało-czerwony”); nie dzieli się między liniami. */
+/**
+ * Grupa: słowa i znaki bez odstępu między nimi (np. „kota.”, „biało-czerwony”); nie dzieli się między liniami.
+ * Słowo jednoliterowe jest sklejane z następną grupą odstępem nierozdzielającym (PRD §4).
+ */
 export interface Grupa {
   akapit: number;
   tokeny: Token[];
@@ -12,12 +15,20 @@ export function grupuj(podzial: PodzialTekstu): Grupa[] {
   podzial.akapity.forEach((akapit, a) => {
     let biezaca: Token[] = [];
     for (const t of akapit.tokeny) {
-      if (t.typ === 'odstep') {
-        if (biezaca.length) grupy.push({ akapit: a, tokeny: biezaca });
-        biezaca = [];
-      } else {
+      if (t.typ !== 'odstep') {
         biezaca.push(t);
+        continue;
       }
+      // Grupa kończy się słowem jednoliterowym bez interpunkcji („w”, „i z”): sklej z następnym.
+      const ostatni = biezaca[biezaca.length - 1];
+      const przedOstatnim = biezaca[biezaca.length - 2];
+      const samoSlowo = !przedOstatnim || przedOstatnim.typ === 'odstep';
+      if (ostatni?.typ === 'slowo' && [...ostatni.tekst].length === 1 && samoSlowo) {
+        biezaca.push({ typ: 'odstep', tekst: '\u00a0' });
+        continue;
+      }
+      if (biezaca.length) grupy.push({ akapit: a, tokeny: biezaca });
+      biezaca = [];
     }
     if (biezaca.length) grupy.push({ akapit: a, tokeny: biezaca });
   });

@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.14
+version: 0.15
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -59,7 +59,11 @@ Każde słowo przechodzi przez te same kroki:
     1. Sprawdź kolejno k = 1, 2, …, n−1.
     2. Jeśli C₍ₖ₊₁₎…Cₙ jest dozwolonym nagłosem, granica sylaby wypada po Cₖ. Koniec.
     3. Pojedyncza spółgłoska zawsze jest dozwolonym nagłosem, więc dla k = n−1 granica zawsze się znajdzie.
-    4. **Wyjątek: zwarta + r.** Para spółgłoska zwarta (p, b, t, d, k, g) + „r” albo „rz” nigdy nie jest rozdzielana: granica nie może wypaść między nimi. Przy zbitce dwóch spółgłosek cała para przechodzi do następnej sylaby (o-gród, pa-trzy, do-bry), przy dłuższej zbitce granica przesuwa się w lewo przed parę (Q-05, decyzja autora po przeglądzie projektu).
+    4. **Pary nierozdzielne.** Granica nie może wypaść wewnątrz pary:
+        - spółgłoska zwarta (p, b, t, d, k, g) + „r”, „rz”, „l” albo „ł” (o-gród, pa-trzy, na-gle, mo-gła),
+        - „c”, „s” albo „z” + „j” (for-ma-cja, mi-sja, o-ka-zji).
+
+       Przy zbitce dwóch spółgłosek cała para przechodzi do następnej sylaby, przy dłuższej zbitce granica przesuwa się w lewo przed parę (Q-05; para zwarta + r po przeglądzie projektu, pozostałe po rundzie startowej). Granice przedrostków przed taką parą obsługują wyjątki (`roz|j*`, `bez|j*`: roz-jazd).
 
     Spółgłoska ze zmiękczającym „i” (np. „ni”, „si”, „bi” przed samogłoską) liczy się jako jeden grafem. W tabeli nagłosów „si”, „ci”, „zi”, „ni”, „dzi” zapisuje się jako ś, ć, ź, ń, dź („gniazdo” → „gń”), a po innych spółgłoskach „i” się pomija („zbiór” → „zb”).
 
@@ -83,6 +87,11 @@ Każde słowo przechodzi przez te same kroki:
     | dobry | do-bry | para „br” (pkt 4) |
     | wiadro | wia-dro | para „dr” (pkt 4) |
     | kompromis | kom-pro-mis | „pr” – dozwolony, para nienaruszona |
+    | nagle | na-gle | para „gl” (pkt 4) |
+    | mogła | mo-gła | para „gł” (pkt 4) |
+    | formacja | for-ma-cja | para „cj” (pkt 4) |
+    | okazji | o-ka-zji | para „zj” (pkt 4) |
+    | rozjazd | roz-jazd | wyjątek `roz\|j*` |
 
     Identyfikator konwencji (`szkolna`) jest zapisywany w bazie wyjątków i w paczce eksportu (§5), żeby w przyszłości dało się dodać inną konwencję bez mieszania danych.
 6. **Połączenia „au” i „eu”.** Wyjątek od pkt 2: domyślnie „au” i „eu” tworzą jedno jądro (jedną sylabę). Decyzja dostaje niską pewność (§4), więc nowe przypadki trafiają do kolejki.
