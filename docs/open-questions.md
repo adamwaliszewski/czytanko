@@ -195,12 +195,9 @@ się przez cały tekst? Jak liczą się słowa jednosylabowe i bez jądra (Q-07)
 Potrzebne też dokładne wartości kolorów (kontrast na kremowym tle, czytelność
 przy zaburzeniach widzenia barw).
 
-Status: częściowo rozstrzygnięte → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
-naprzemienność ciągła przez cały tekst, liczona od jego początku.
-Wartości kolorów (tło, tekst, sylaby): **czekają na projekt graficzny.**
-Proponowane kryteria do sprawdzenia projektu: każdy kolor tekstu
-z kontrastem ≥ 4,5:1 do tła (WCAG AA), oba kolory sylab o zbliżonym
-kontraście, para rozróżnialna przy protanopii i deuteranopii.
+Status: `rozstrzygnięte` → [projekt C1](design/projekt-c1.md): naprzemienność
+ciągła (PRD §4); kolory z projektu: sylaby #B83A1E (5,45:1) i #1F62B8 (5,71:1)
+na kartce #FCF9F2, tekst #2A2723.
 
 ### Q-14 · Stronicowanie
 

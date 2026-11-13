@@ -1,7 +1,7 @@
 ---
 title: PRD – Aplikacja do nauki czytania sylabowego
 status: draft
-version: 0.8
+version: 0.9
 updated: 2026-11-13
 ---
 
@@ -69,6 +69,10 @@ Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania z
     *   Nawigacja stronami za pomocą wyraźnych przycisków, aktywowanych przytrzymaniem przez chwilę (zabezpieczenie przed przypadkowym wciśnięciem przez dziecko).
     *   Możliwość swobodnego wodzenia palcem po ekranie i dotykania słów bez wywoływania jakichkolwiek akcji (brak podświetleń, słowników popup itp.).
     *   Wejście do menu ustawień wymaga przytrzymania przycisku przez chwilę.
+    *   Powrót z ekranu czytania do ekranu startowego: osobny przycisk, przytrzymanie 2 s (jak ustawienia).
+    *   Na pierwszej stronie zamiast przycisku „wstecz”, a na ostatniej zamiast „dalej” zostaje mała kropka; nic się nie przesuwa.
+    *   Postęp czytania pokazują krawędzie stron wystające spod kartki (z lewej przeczytane, z prawej pozostałe), bez liczb i pasków.
+    *   Projekt graficzny: [kierunek C1 „Papier”](../design/projekt-c1.md).
     *   Czasy przytrzymania: zmiana strony **0,5 s**, wejście do ustawień **2 s**.
     *   Postęp przytrzymania pokazuje wypełniający się pierścień wokół przycisku. Pierścień musi być widoczny spod palca: jego średnica zewnętrzna to co najmniej 88 dp (ok. 14 mm, więcej niż opuszek palca dziecka), a przyciski są tak oddalone od krawędzi ekranu, żeby pierścień nie był ucięty.
     *   Puszczenie przycisku przed czasem albo zsunięcie z niego palca anuluje akcję, a pierścień się cofa. Bez dźwięku i wibracji.
