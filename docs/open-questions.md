@@ -108,7 +108,8 @@ Przyimki „w”, „z” nie mają jądra. Spec §5.3 każe ostrzegać, gdy syl
 dokładnie jednego jądra. Potrzebna reguła: czy taki wyraz jest jedną
 jednostką bez sylaby, i jak go traktuje kolorowanie (zob. Q-13).
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [specyfikacja §2.7](specs/mechanizm-sylabizacji.md#2-silnik-reguł):
+słowo bez samogłoski to jedna sylaba bez jądra, kolorowana jak słowo jednosylabowe.
 
 ### Q-08 · Tokenizacja: przypadki brzegowe
 
@@ -178,7 +179,9 @@ się przez cały tekst? Jak liczą się słowa jednosylabowe i bez jądra (Q-07)
 Potrzebne też dokładne wartości kolorów (kontrast na kremowym tle, czytelność
 przy zaburzeniach widzenia barw).
 
-Status: `otwarte`
+Status: częściowo rozstrzygnięte → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
+naprzemienność ciągła przez cały tekst, liczona od jego początku.
+Otwarte: dokładne wartości kolorów.
 
 ### Q-14 · Stronicowanie
 

@@ -1,7 +1,7 @@
 ---
 title: Mechanizm sylabizacji – specyfikacja
 status: draft
-version: 0.4
+version: 0.5
 updated: 2026-11-13
 parent: ../product/prd.md
 ---
@@ -65,6 +65,7 @@ Każde słowo przechodzi przez te same kroki:
     | liceum | li-ce-um | reguła „-eum” |
     | nauka | na-u-ka | wyjątek `na\|u*` |
     | zauważyć | za-u-wa-żyć | wyjątek `za\|u*` |
+7. **Słowa bez samogłoski** („w”, „z”, „pst”): całe słowo jest jedną sylabą bez jądra. Nie jest dzielone i jest wyświetlane jak słowo jednosylabowe (PRD §4).
 
 ## 3. Wyjątki jako drzewo prefiksów
 
@@ -115,7 +116,7 @@ Słowa poniżej progu pewności trafiają do kolejki razem ze zdaniem, w którym
 
 3. **Walidacja przy imporcie:**
     - Po usunięciu myślników musi zostać identyczne słowo, więc AI nie może zmienić żadnej litery.
-    - Każda sylaba musi mieć dokładnie jedno jądro. W przeciwnym razie program pokazuje ostrzeżenie.
+    - Każda sylaba musi mieć dokładnie jedno jądro. W przeciwnym razie program pokazuje ostrzeżenie. Wyjątek: słowo bez samogłoski (§2.7) jest jedną sylabą bez jądra.
     - Każda nowa reguła jest sprawdzana na całym zestawie wzorcowym (wszystkich zweryfikowanych słowach). Program pokazuje raport typu „zmienia 140 słów, psuje 0 zweryfikowanych” i dopiero wtedy decydujesz, czy ją przyjąć.
     - Jeśli propozycja AI kłóci się z Twoją poprawką, wygrywa Twoja, a program pokazuje różnicę.
 4. **Zapis zmian.** Każdy import to osobny, numerowany zestaw zmian, który można wycofać.
