@@ -206,7 +206,9 @@ Do ustalenia: czy słowo może zostać przeniesione do następnej linii w środk
 (propozycja: nigdy), co się dzieje z podziałem na strony po zmianie ustawień,
 czy obsługiwana jest zmiana orientacji ekranu.
 
-Status: `otwarte`
+Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
+słowa nie są dzielone między liniami (poza dłuższymi niż linia), po przeliczeniu
+stron pozycja zostaje zachowana, obie orientacje ekranu.
 
 ### Q-15 · Czcionka
 

@@ -1,7 +1,7 @@
 ---
 title: PRD – Aplikacja do nauki czytania sylabowego
 status: draft
-version: 0.5
+version: 0.6
 updated: 2026-11-13
 ---
 
@@ -57,6 +57,11 @@ Rodzice dzieci, które opanowały już podstawy i przeszły do etapu budowania z
         *   Interpunkcja i liczby nie są kolorowane i nie liczą się w naprzemienności.
 *   **Nawigacja i czytanie (Child-proof UX):**
     *   Brak ciągłego przewijania (continuous scroll). Zmiana treści odbywa się całymi stronami (model znany z czytników np. Kindle).
+    *   Stronicowanie:
+        *   Słowo nigdy nie jest dzielone między liniami ani stronami. Jedyny wyjątek: słowo dłuższe niż cała linia (duże litery na telefonie) jest przenoszone na granicy sylaby.
+        *   Akapity z wklejonego tekstu są zachowane.
+        *   Po zmianie ustawień albo obróceniu ekranu tekst dzieli się na strony od nowa i otwiera się strona, na której jest pierwsze słowo strony czytanej wcześniej. To pozycja tylko w trakcie czytania; po zamknięciu tekst i tak otwiera się od początku (§3).
+        *   Obsługiwana jest orientacja pionowa i pozioma.
     *   Nawigacja stronami za pomocą wyraźnych przycisków, aktywowanych przytrzymaniem przez chwilę (zabezpieczenie przed przypadkowym wciśnięciem przez dziecko).
     *   Możliwość swobodnego wodzenia palcem po ekranie i dotykania słów bez wywoływania jakichkolwiek akcji (brak podświetleń, słowników popup itp.).
     *   Wejście do menu ustawień wymaga przytrzymania przycisku przez chwilę.
