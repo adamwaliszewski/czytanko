@@ -26,6 +26,9 @@ Indeks: `docs/README.md`.
 
 ## Konwencje
 
-- Dokumentacja i komunikaty dla użytkownika: po polsku. Nazwy plików:
+- **PRD po angielsku:** `docs/product/prd.md` jest źródłem prawdy (EN),
+  `docs/product/prd-pl.md` to jego tłumaczenie. Zmiany najpierw w EN,
+  tłumaczenie PL aktualizuj w tym samym commicie.
+- Pozostała dokumentacja i komunikaty dla użytkownika: po polsku. Nazwy plików:
   małe litery, ASCII, z myślnikami.
 - Pliki tekstowe w UTF-8 z końcami linii LF.

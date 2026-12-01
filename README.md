@@ -43,7 +43,7 @@ z zestawem wzorcowym) i uruchamia aplikację w przeglądarce. APK buduje CI
 
 ## Dokumentacja
 
-- [PRD](docs/product/prd.md) — cel, grupa docelowa, funkcje, wykluczenia
+- [PRD](docs/product/prd.md) (EN) · [PL](docs/product/prd-pl.md) — problem, cel, grupa docelowa, funkcje, wykluczenia, miary sukcesu
 - [Mechanizm sylabizacji](docs/specs/mechanizm-sylabizacji.md) — silnik reguł,
   wyjątki jako drzewo prefiksów, runda uczenia z AI
 - [Otwarte pytania](docs/open-questions.md) — co trzeba rozstrzygnąć przed
