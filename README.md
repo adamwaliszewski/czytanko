@@ -32,7 +32,7 @@ A parent pastes any text the child wants to read. Seconds later the child gets a
 
 ## Decisions that shaped it
 
-- **Safe in a child's hands.** The app works fully offline, with no AI, no internet, no ads and no links. Nothing can launch, open or buy anything by accident, so a parent can hand the tablet over and walk away.
+- **Safe in a child's hands.** The app works fully offline, with no AI, no internet, no ads and no pop-ups. Nothing launches or opens by accident, so a parent can hand the tablet over and walk away.
 - **Hold, don't tap.** Page turns need a 0.5 s hold and settings a 2 s hold, shown by a ring at least 88 dp wide, so it stays visible around a child's finger. Small hands touch screens all the time.
 - **No scroll.** Pages work like an e-reader, so the text stays still while the child traces it with a finger. A text always opens at the start.
 - **Colours run across the text, not per word.** Syllables alternate from the first word to the last, so resizing the text never changes a syllable's colour.
