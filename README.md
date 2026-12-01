@@ -1,5 +1,7 @@
 # Czytanko
 
+### Your child's favourite stories, now ready to read: syllable by syllable, your way, at their pace. 📖
+
 **A calm, offline reading app that splits any text into syllables for children who struggle to blend letters into words.**
 
 <!-- TODO: screenshot or short GIF of the reading screen (docs/img/reading.png) -->
@@ -13,7 +15,7 @@ Letters read on their own sound different from the same letters inside a syllabl
 Two things get in the way:
 
 - **Syllable primers are often boring.** Their texts rarely match what a given child cares about.
-- **Engaging texts are not split into syllables.** A parent can do it by hand, at about **1 minute per sentence**, and then needs a colour printer. Paper can't change text size or spacing.
+- **Engaging texts are not split into syllables.** A parent can prepare them by hand: splitting, colouring and formatting take **up to 2 minutes per sentence**, and then you need a colour printer. Paper can't change text size or spacing.
 
 I found no app that does this and takes the manual work off parents.
 
@@ -25,11 +27,12 @@ A parent pastes any text the child wants to read. Seconds later the child gets a
 - whole pages instead of scrolling, turned with a short hold so a child can't skip by accident;
 - adjustable letter size, line, word and letter spacing, upper or lower case;
 - the child can trace words with a finger; nothing pops up, blinks or plays;
-- fully offline, no ads, no accounts, free;
+- free, no ads, no accounts;
 - built-in stories written for this app.
 
 ## Decisions that shaped it
 
+- **Safe in a child's hands.** The app works fully offline, with no AI, no internet, no ads and no links. Nothing can launch, open or buy anything by accident, so a parent can hand the tablet over and walk away.
 - **Hold, don't tap.** Page turns need a 0.5 s hold and settings a 2 s hold, shown by a ring at least 88 dp wide, so it stays visible around a child's finger. Small hands touch screens all the time.
 - **No scroll.** Pages work like an e-reader, so the text stays still while the child traces it with a finger. A text always opens at the start.
 - **Colours run across the text, not per word.** Syllables alternate from the first word to the last, so resizing the text never changes a syllable's colour.
@@ -102,4 +105,4 @@ Data derived from the [FrequencyWords](https://github.com/hermitdave/FrequencyWo
 
 ---
 
-Made by [Adam Waliszewski](https://adamwaliszewski.com), pharmacist turned data product leader.
+Made by [Adam Waliszewski](https://adamwaliszewski.com).

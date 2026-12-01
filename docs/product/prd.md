@@ -21,7 +21,7 @@ Two problems overlap here:
 1. **Syllable-reading primers are boring for many children.** Their texts and words often have nothing to do with what a given child cares about, so they don't pull the child in.
 2. **Engaging texts are not split into syllables.** A story the child would want to read is not available in a syllable layout.
 
-Parents can prepare such texts by hand, but it costs about **1 minute per sentence**. Printing them needs a printer, and a colour one, and paper does not let you change text size, line spacing or word spacing. We found no app that does all of this and takes the manual work off parents.
+Parents can prepare such texts by hand, but the manual work (splitting, colouring, formatting) takes **up to 2 minutes per sentence**. Printing them needs a printer, and a colour one, and paper does not let you change text size, line spacing or word spacing. We found no app that does all of this and takes the manual work off parents.
 
 ### Goal
 
@@ -30,7 +30,7 @@ Let a parent paste any text the child cares about and get it, within seconds, as
 - **motivation:** the child reads more because the content is interesting to them;
 - **skill:** the child reads more fluently because syllables help blend sounds into words.
 
-The app is a free, minimal Android app. The child can trace the text with a finger, there are no ads, nothing blinks or moves, and nothing overstimulates, so the child can focus on the text.
+The app is a free, minimal Android app that works fully offline, with no AI and no internet, and is safe to hand to a child: nothing launches or opens by accident. The child can trace the text with a finger, there are no ads, nothing blinks or moves, and nothing overstimulates, so the child can focus on the text.
 
 ## 2. Target users
 
@@ -138,7 +138,7 @@ Because v1 has no analytics (§7), the signal is collected from parents during t
 
 ### Supporting signals
 
-- **Parent effort:** preparing a text takes seconds of pasting instead of about 1 minute per sentence by hand.
+- **Parent effort:** preparing a text takes seconds of pasting instead of up to 2 minutes of manual work per sentence.
 - **Fluency:** parents' observation of whether the child blends syllables into words more easily. Qualitative in v1.
 
 ### Rollout

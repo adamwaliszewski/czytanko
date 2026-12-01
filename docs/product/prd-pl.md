@@ -21,7 +21,7 @@ Nakładają się tu dwa problemy:
 1. **Elementarze do czytania sylabowego są dla wielu dzieci nudne.** Teksty i słowa często nie dotyczą tego, co dane dziecko interesuje, więc go nie wciągają.
 2. **Wciągające teksty nie są podzielone na sylaby.** Historii, którą dziecko chciałoby przeczytać, nie ma w układzie sylabowym.
 
-Rodzice mogą przygotować takie teksty ręcznie, ale zajmuje to około **1 minuty na zdanie**. Wydruk wymaga drukarki, i to kolorowej, a papier nie pozwala zmienić wielkości tekstu, interlinii ani odstępów między słowami. Nie znaleźliśmy aplikacji, która dawałaby to wszystko i odciążała rodziców z ręcznej pracy.
+Rodzice mogą przygotować takie teksty ręcznie, ale ręczna praca (dzielenie, kolorowanie, formatowanie) zajmuje **do 2 minut na zdanie**. Wydruk wymaga drukarki, i to kolorowej, a papier nie pozwala zmienić wielkości tekstu, interlinii ani odstępów między słowami. Nie znaleźliśmy aplikacji, która dawałaby to wszystko i odciążała rodziców z ręcznej pracy.
 
 ### Cel
 
@@ -30,7 +30,7 @@ Pozwolić rodzicowi wkleić dowolny tekst, który interesuje dziecko, i w kilka 
 - **motywacja:** dziecko czyta więcej, bo treść go interesuje;
 - **umiejętność:** dziecko czyta płynniej, bo sylaby pomagają łączyć głoski w słowa.
 
-Aplikacja jest darmowa, minimalistyczna, na Androida. Dziecko może wodzić palcem po tekście, nie ma reklam, nic nie mruga ani się nie rusza, nic nie przebodźcowuje, więc dziecko może skupić się na tekście.
+Aplikacja jest darmowa, minimalistyczna, na Androida. Działa w pełni offline, bez AI i bez internetu, i jest bezpieczna w rękach dziecka: nic nie uruchamia się ani nie otwiera przypadkiem. Dziecko może wodzić palcem po tekście, nie ma reklam, nic nie mruga ani się nie rusza, nic nie przebodźcowuje, więc dziecko może skupić się na tekście.
 
 ## 2. Grupa docelowa
 
@@ -138,7 +138,7 @@ Ponieważ v1 nie ma analityki (§7), sygnał zbieramy od rodziców w trakcie tes
 
 ### Sygnały pomocnicze
 
-- **Wysiłek rodzica:** przygotowanie tekstu to kilka sekund wklejania zamiast około 1 minuty na zdanie ręcznie.
+- **Wysiłek rodzica:** przygotowanie tekstu to kilka sekund wklejania zamiast do 2 minut ręcznej pracy na zdanie.
 - **Płynność:** obserwacja rodziców, czy dziecku łatwiej łączyć sylaby w słowa. W v1 jakościowo.
 
 ### Wdrożenie
