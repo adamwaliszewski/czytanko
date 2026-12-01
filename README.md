@@ -4,7 +4,7 @@
 
 **A calm, offline reading app that splits any text into syllables for children who struggle to blend letters into words.**
 
-<!-- TODO: screenshot or short GIF of the reading screen (docs/img/reading.png) -->
+<p align="center"><img src="docs/img/reading-tablet.png" alt="Czytanko reading screen on a tablet: a story with syllables coloured red and blue in turn" width="720"></p>
 
 *Polish version: [README.pl.md](README.pl.md)*
 
@@ -29,6 +29,11 @@ A parent pastes any text the child wants to read. Seconds later the child gets a
 - the child can trace words with a finger; nothing pops up, blinks or plays;
 - free, no ads, no accounts;
 - built-in stories written for this app.
+
+<p align="center">
+  <img src="docs/img/start-phone.png" alt="Start screen on a phone: built-in stories and the parent's own texts" width="240">
+  <img src="docs/img/reading-phone.png" alt="Reading screen on a phone: large letters, whole pages, hold-to-turn arrow" width="240">
+</p>
 
 ## Decisions that shaped it
 
@@ -99,9 +104,12 @@ data/             onset table, exceptions, reference set, stories
 docs/             PRD, spec, ADRs, design, plan
 ```
 
-## Data and licences
+## Licences
 
-Data derived from the [FrequencyWords](https://github.com/hermitdave/FrequencyWords) list (OpenSubtitles 2018) is shared under **CC BY-SA 4.0**. LibreOffice hyphenation patterns (LGPL) are used only as a warning signal and are not shipped. Full list: [data/ZRODLA.md](data/ZRODLA.md).
+- **Code:** MIT, see [LICENSE](LICENSE).
+- **Data** in `data/`: CC BY-SA 4.0, as it is partly derived from [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (OpenSubtitles 2018). See [data/LICENSE.md](data/LICENSE.md) and [data/ZRODLA.md](data/ZRODLA.md).
+- **Stories** in `data/czytanki/`: © Adam Waliszewski, all rights reserved.
+- LibreOffice hyphenation patterns (LGPL) are used only as a warning signal during development and are not shipped.
 
 ---
 
