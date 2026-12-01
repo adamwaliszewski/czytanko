@@ -62,7 +62,7 @@ opisuje inny model: wzorce prefiksowe (`po|dziel*`) plus pełne słowa.
 Propozycja: w sprawach mechanizmu specyfikacja jest nadrzędna; PRD §5
 należy zaktualizować, żeby się do niej odwoływał.
 
-Status: `rozstrzygnięte` → [PRD §5](product/prd.md#5-architektura-i-silnik-działanie-offline):
+Status: `rozstrzygnięte` → [PRD §5](product/prd.md#5-architecture-and-engine-offline):
 PRD opisuje teraz bazę wyjątków (pełne słowa + wzorce prefiksowe) i odsyła do specyfikacji.
 
 ### Q-04 · Format bazy w APK i wersjonowanie
@@ -174,7 +174,7 @@ rozbieżności rozstrzyga autor bazy, tabela wersjonowana w `data/`.
 nawigacji i dla ustawień?) oraz informacja, czy postęp przytrzymania jest
 pokazywany (np. wypełniający się pierścień).
 
-Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
+Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalisation-and-look-uiux):
 strony 0,5 s, ustawienia 2 s; pierścień postępu o średnicy ≥ 88 dp, widoczny spod palca.
 
 ### Q-12 · Zakresy i trwałość ustawień typografii
@@ -184,7 +184,7 @@ czcionki i odstępów. Nie powiedziano też, czy ustawienia są zapamiętywane
 między uruchomieniami (zakładam, że tak — PRD §7 mówi o „globalnych
 ustawieniach”).
 
-Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
+Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalisation-and-look-uiux):
 tabela zakresów i wartości domyślnych, ustawienia zapisywane lokalnie.
 Przy okazji zmieniony tryb bez kolorowania: to zwykły tekst bez podziału
 na sylaby, a nie podział odstępem.
@@ -206,7 +206,7 @@ Do ustalenia: czy słowo może zostać przeniesione do następnej linii w środk
 (propozycja: nigdy), co się dzieje z podziałem na strony po zmianie ustawień,
 czy obsługiwana jest zmiana orientacji ekranu.
 
-Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
+Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalisation-and-look-uiux):
 słowa nie są dzielone między liniami (poza dłuższymi niż linia), po przeliczeniu
 stron pozycja zostaje zachowana, obie orientacje ekranu.
 
@@ -217,7 +217,7 @@ się czytać zwykle wybiera się kroje z jednopiętrowymi „a” i „g” (np.
 licencja SIL OFL). Do wyboru konkretny krój z licencją pozwalającą dołączyć go
 do APK.
 
-Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalizacja-i-wygląd-uiux):
+Status: `rozstrzygnięte` → [PRD §4](product/prd.md#4-personalisation-and-look-uiux):
 Lexend (SIL OFL). Świadomie wybrany mimo dwupiętrowego „a”.
 
 ### Q-16 · Zarządzanie zapisanymi tekstami
@@ -226,7 +226,7 @@ PRD §3 mówi o zapisywaniu wklejonych tekstów. Nie określono: tytułu
 (wpisywany czy z pierwszych słów), usuwania, limitu, kolejności na liście,
 odróżnienia od 10 wbudowanych czytanek.
 
-Status: `rozstrzygnięte` → [PRD §3](product/prd.md#3-główne-funkcjonalności):
+Status: `rozstrzygnięte` → [PRD §3](product/prd.md#3-core-features):
 tytuł z pierwszych słów (do zmiany), wklejanie i usuwanie w ustawieniach,
 bez limitu, ekran startowy z dwiema sekcjami.
 

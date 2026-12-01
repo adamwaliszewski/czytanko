@@ -2,7 +2,7 @@
 
 | Dokument | Co opisuje | Status |
 |---|---|---|
-| [PRD](product/prd.md) | Co budujemy, dla kogo i czego świadomie nie robimy | szkic |
+| [PRD](product/prd.md) (EN, źródło prawdy) · [tłumaczenie PL](product/prd-pl.md) | Problem, cel, dla kogo, co budujemy, czego świadomie nie robimy, miary sukcesu | szkic |
 | [Mechanizm sylabizacji](specs/mechanizm-sylabizacji.md) | Jak tekst jest dzielony na sylaby i jak rozwija się baza wyjątków | szkic |
 | [Handoff dla Claude Design](design/handoff-claude-design.md) | Brief do projektu interfejsu: ekrany, reguły tekstu, kryteria palety | gotowy |
 | [Otwarte pytania](open-questions.md) | Niespójności i luki znalezione w przeglądzie | żywy dokument |
