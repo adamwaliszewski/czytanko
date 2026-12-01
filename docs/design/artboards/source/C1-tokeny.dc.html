@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>C1 – tokeny</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#6E6556}a:hover{color:#2A2723}
+</style>
+</helmet>
+<div style="position: relative; width: 760px; height: 1220px; overflow: hidden; background: #EAE1CF; font-family: Lexend, sans-serif; user-select: none">
+<div style="position: absolute; inset: 0; padding: 40px; box-sizing: border-box"><div style="font-size: 26px; font-weight: 500; color: #2A2723; margin-bottom: 20px">Tokeny C1</div><div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px"><div style="display: flex; flex-direction: column; gap: 6px; width: 76px"><div style="height: 56px; border-radius: 14px; background: #EAE1CF; box-shadow: 0 0 0 1px rgba(90,66,30,0.12)"></div><div style="font-size: 13px; color: #2A2723">Tło</div><div style="font-size: 12px; color: #6B5F4E">#EAE1CF</div></div><div style="display: flex; flex-direction: column; gap: 6px; width: 76px"><div style="height: 56px; border-radius: 14px; background: #FCF9F2; box-shadow: 0 0 0 1px rgba(90,66,30,0.12)"></div><div style="font-size: 13px; color: #2A2723">Kartka</div><div style="font-size: 12px; color: #6B5F4E">#FCF9F2</div></div><div style="display: flex; flex-direction: column; gap: 6px; width: 76px"><div style="height: 56px; border-radius: 14px; background: #2A2723; box-shadow: 0 0 0 1px rgba(90,66,30,0.12)"></div><div style="font-size: 13px; color: #2A2723">Tekst</div><div style="font-size: 12px; color: #6B5F4E">#2A2723</div></div><div style="display: flex; flex-direction: column; gap: 6px; width: 76px"><div style="height: 56px; border-radius: 14px; background: #B83A1E; box-shadow: 0 0 0 1px rgba(90,66,30,0.12)"></div><div style="font-size: 13px; color: #2A2723">Sylaba</div><div style="font-size: 12px; color: #6B5F4E">#B83A1E</div></div><div style="display: flex; flex-direction: column; gap: 6px; width: 76px"><div style="height: 56px; border-radius: 14px; background: #1F62B8; box-shadow: 0 0 0 1px rgba(90,66,30,0.12)"></div><div style="font-size: 13px; color: #2A2723">Sylaba</div><div style="font-size: 12px; color: #6B5F4E">#1F62B8</div></div><div style="display: flex; flex-direction: column; gap: 6px; width: 76px"><div style="height: 56px; border-radius: 14px; background: #5A4F3F; box-shadow: 0 0 0 1px rgba(90,66,30,0.12)"></div><div style="font-size: 13px; color: #2A2723">UI</div><div style="font-size: 12px; color: #6B5F4E">#5A4F3F</div></div><div style="display: flex; flex-direction: column; gap: 6px; width: 76px"><div style="height: 56px; border-radius: 14px; background: #6B5F4E; box-shadow: 0 0 0 1px rgba(90,66,30,0.12)"></div><div style="font-size: 13px; color: #2A2723">Podpisy</div><div style="font-size: 12px; color: #6B5F4E">#6B5F4E</div></div><div style="display: flex; flex-direction: column; gap: 6px; width: 76px"><div style="height: 56px; border-radius: 14px; background: #8A3420; box-shadow: 0 0 0 1px rgba(90,66,30,0.12)"></div><div style="font-size: 13px; color: #2A2723">Usuń</div><div style="font-size: 12px; color: #6B5F4E">#8A3420</div></div></div><pre style="margin: 0; background: #FCF9F2; border-radius: 18px; padding: 22px 24px; font-family: ui-monospace, Menlo, monospace; font-size: 14px; line-height: 1.55; color: #2A2723; white-space: pre-wrap">:root {
+  /* kolory */
+  --cz-bg: #EAE1CF;          /* tło za kartką, matowy len */
+  --cz-sheet: #FCF9F2;       /* kartka */
+  --cz-sheet-edge: #F3EDE1;  /* krawędzie kolejnych stron */
+  --cz-line: rgba(90,66,30,.12);
+  --cz-ink: #2A2723;         /* tekst, interpunkcja, liczby · 14,1:1 */
+  --cz-muted: #6B5F4E;       /* podpisy UI · 5,9:1 */
+  --cz-syl-red: #B83A1E;     /* 5,45:1 */
+  --cz-syl-blue: #1F62B8;    /* 5,71:1 */
+  --cz-icon: #5A4F3F;        /* wstecz / dalej */
+  --cz-icon-parent: #8E8170; /* dom / ustawienia */
+  --cz-ring: #7A6A52;
+  --cz-primary: #5A4F3F;
+  --cz-danger: #8A3420;
+  --cz-dot: #CDBFA6;
+  /* przyciski z przytrzymaniem */
+  --cz-hold-ring: 92px;      /* średnica zewn., min. 88 dp */
+  --cz-hold-disc: 68px;
+  --cz-hold-stroke: 5px;
+  --cz-hold-inset: 14px;     /* od krawędzi ekranu do pierścienia */
+  --cz-hold-page: 500ms;
+  --cz-hold-parent: 2000ms;
+  /* kartka */
+  --cz-sheet-radius: 26px;
+  --cz-sheet-gap: 14px;
+  --cz-page-pad-x: clamp(14px, calc(var(--fs) * .45 + 6px), 36px);
+  --cz-page-pad-y: max(18px, calc(var(--fs) * .6));
+  /* typografia (ustawienia) */
+  --fs: 36px; --lh: 1.8; --ws: .5em; --ls: .05em;
+  --cz-ui-font: "Lexend", sans-serif;
+  /* promienie i cienie UI */
+  --cz-radius-card: 18px; --cz-radius-pill: 28px;
+  --cz-shadow-card: 0 1px 2px rgba(90,66,30,.06),
+                    0 8px 20px rgba(90,66,30,.08);
+}</pre></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":760,"height":1220}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

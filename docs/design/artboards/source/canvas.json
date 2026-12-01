@@ -1,0 +1,445 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-13T14:25:20Z"
+ },
+ "title": "Czytanko – ekran czytania, 3 warianty",
+ "launch": {
+  "view": "canvas",
+  "page": "c1"
+ },
+ "pages": [
+  {
+   "id": "warianty",
+   "name": "Warianty A–C"
+  },
+  {
+   "id": "kierunekC",
+   "name": "Kierunek C"
+  },
+  {
+   "id": "c1",
+   "name": "C1 – wszystkie ekrany"
+  }
+ ],
+ "boards": {
+  "A-telefon.dc.html": {
+   "x": 0,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "A · Telefon pionowo",
+   "page": "warianty"
+  },
+  "A-tablet.dc.html": {
+   "x": 470,
+   "y": 300,
+   "w": 1280,
+   "h": 800,
+   "title": "A · Tablet poziomo",
+   "page": "warianty"
+  },
+  "B-telefon.dc.html": {
+   "x": 0,
+   "y": 1700,
+   "w": 390,
+   "h": 844,
+   "title": "B · Telefon pionowo",
+   "page": "warianty"
+  },
+  "B-tablet.dc.html": {
+   "x": 470,
+   "y": 1700,
+   "w": 1280,
+   "h": 800,
+   "title": "B · Tablet poziomo",
+   "page": "warianty"
+  },
+  "C-telefon.dc.html": {
+   "x": 0,
+   "y": 3100,
+   "w": 390,
+   "h": 844,
+   "title": "C · Telefon pionowo",
+   "page": "warianty"
+  },
+  "C-tablet.dc.html": {
+   "x": 470,
+   "y": 3100,
+   "w": 1280,
+   "h": 800,
+   "title": "C · Tablet poziomo",
+   "page": "warianty"
+  },
+  "C1-telefon.dc.html": {
+   "x": 0,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Telefon pionowo · 1. strona",
+   "page": "kierunekC"
+  },
+  "C1-telefon-poziomo.dc.html": {
+   "x": 470,
+   "y": 300,
+   "w": 844,
+   "h": 390,
+   "title": "C1 · Telefon poziomo · środek tekstu",
+   "page": "kierunekC"
+  },
+  "C1-tablet.dc.html": {
+   "x": 1394,
+   "y": 300,
+   "w": 1280,
+   "h": 800,
+   "title": "C1 · Tablet poziomo · ostatnia strona",
+   "page": "kierunekC"
+  },
+  "C1-start-telefon.dc.html": {
+   "x": 0,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Ekran startowy · Telefon · lista",
+   "page": "c1"
+  },
+  "C1-start-telefon-pusto.dc.html": {
+   "x": 470,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Ekran startowy · Telefon · pusto w „Moich tekstach”",
+   "page": "c1"
+  },
+  "C1-start-tablet.dc.html": {
+   "x": 940,
+   "y": 300,
+   "w": 1280,
+   "h": 800,
+   "title": "C1 · Ekran startowy · Tablet · przytrzymanie ustawień 40%",
+   "page": "c1"
+  },
+  "C1-tokeny.dc.html": {
+   "x": 2820,
+   "y": 300,
+   "w": 760,
+   "h": 1220,
+   "title": "C1 · Tokeny (CSS)",
+   "page": "c1"
+  },
+  "C1-czytanie-domyslne.dc.html": {
+   "x": 0,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Ekran czytania – stany (telefon) · Kolory · 36 sp (domyślne)",
+   "page": "c1"
+  },
+  "C1-czytanie-zwykly.dc.html": {
+   "x": 470,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Ekran czytania – stany (telefon) · Zwykły tekst · 36 sp",
+   "page": "c1"
+  },
+  "C1-czytanie-wielkie.dc.html": {
+   "x": 940,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Ekran czytania – stany (telefon) · WIELKIE · 36 sp",
+   "page": "c1"
+  },
+  "C1-czytanie-20.dc.html": {
+   "x": 1410,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Ekran czytania – stany (telefon) · Kolory · 20 sp (min.)",
+   "page": "c1"
+  },
+  "C1-czytanie-64.dc.html": {
+   "x": 1880,
+   "y": 1940,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Ekran czytania – stany (telefon) · Kolory · 64 sp (maks.) · długie słowo",
+   "page": "c1"
+  },
+  "C1-ustawienia-telefon.dc.html": {
+   "x": 0,
+   "y": 3204,
+   "w": 390,
+   "h": 1660,
+   "title": "C1 · Ustawienia (rodzic) · Telefon · cała przewijana strona",
+   "page": "c1"
+  },
+  "C1-usuwanie-telefon.dc.html": {
+   "x": 470,
+   "y": 3204,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Ustawienia (rodzic) · Telefon · potwierdzenie usunięcia",
+   "page": "c1"
+  },
+  "C1-ustawienia-tablet.dc.html": {
+   "x": 940,
+   "y": 3204,
+   "w": 1280,
+   "h": 800,
+   "title": "C1 · Ustawienia (rodzic) · Tablet",
+   "page": "c1"
+  },
+  "C1-wklej-telefon.dc.html": {
+   "x": 0,
+   "y": 5284,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Wklejanie tekstu · Telefon",
+   "page": "c1"
+  },
+  "C1-wklej-tablet.dc.html": {
+   "x": 470,
+   "y": 5284,
+   "w": 1280,
+   "h": 800,
+   "title": "C1 · Wklejanie tekstu · Tablet",
+   "page": "c1"
+  },
+  "C1-czytanki-siatka.dc.html": {
+   "x": 0,
+   "y": 6548,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Tytuły Czytanek · Telefon · siatka 2 kolumny",
+   "page": "c1"
+  },
+  "C1-czytanki-siatka-sylaby.dc.html": {
+   "x": 470,
+   "y": 6548,
+   "w": 390,
+   "h": 844,
+   "title": "C1 · Tytuły Czytanek · Telefon · siatka, tytuły w sylabach",
+   "page": "c1"
+  },
+  "C1-czytanki-tablet-sylaby.dc.html": {
+   "x": 940,
+   "y": 6548,
+   "w": 1280,
+   "h": 800,
+   "title": "C1 · Tytuły Czytanek · Tablet · tytuły w sylabach",
+   "page": "c1"
+  }
+ },
+ "order": [
+  "A-telefon.dc.html",
+  "A-tablet.dc.html",
+  "B-telefon.dc.html",
+  "B-tablet.dc.html",
+  "C-telefon.dc.html",
+  "C-tablet.dc.html",
+  "C1-telefon.dc.html",
+  "C1-telefon-poziomo.dc.html",
+  "C1-tablet.dc.html",
+  "C1-start-telefon.dc.html",
+  "C1-start-telefon-pusto.dc.html",
+  "C1-start-tablet.dc.html",
+  "C1-tokeny.dc.html",
+  "C1-czytanie-domyslne.dc.html",
+  "C1-czytanie-zwykly.dc.html",
+  "C1-czytanie-wielkie.dc.html",
+  "C1-czytanie-20.dc.html",
+  "C1-czytanie-64.dc.html",
+  "C1-ustawienia-telefon.dc.html",
+  "C1-usuwanie-telefon.dc.html",
+  "C1-ustawienia-tablet.dc.html",
+  "C1-wklej-telefon.dc.html",
+  "C1-wklej-tablet.dc.html",
+  "C1-czytanki-siatka.dc.html",
+  "C1-czytanki-siatka-sylaby.dc.html",
+  "C1-czytanki-tablet-sylaby.dc.html"
+ ],
+ "notes": {
+  "tA": {
+   "x": 0,
+   "y": 40,
+   "text": "A · Cztery rogi",
+   "kind": "title1",
+   "maxW": 1750,
+   "page": "warianty",
+   "w": 240
+  },
+  "nA": {
+   "x": 1830,
+   "y": 300,
+   "text": "Cztery przyciski w rogach, wszystkie jednakowe (obrys, pierścień 88 dp, 16–24 dp od krawędzi). Przewidywalne: dziecko zawsze wie, gdzie jest „dalej”.\n\nPierwsza strona: „wstecz” znika, miejsce zostaje puste (nic się nie przesuwa). Ostatnia: znika „dalej”.\n\nTło #F6F0E4 · tekst #2A2723 (13,1:1) · czerwony #B83A1E (5,05:1) · niebieski #1F62B8 (5,29:1).",
+   "w": 440,
+   "size": 24,
+   "fill": "gray",
+   "page": "warianty"
+  },
+  "tB": {
+   "x": 0,
+   "y": 1440,
+   "text": "B · Rodzic u góry, dziecko na dole",
+   "kind": "title1",
+   "maxW": 1750,
+   "page": "warianty",
+   "w": 240
+  },
+  "nB": {
+   "x": 1830,
+   "y": 1700,
+   "text": "Podział ról: duże, wypełnione przyciski dziecka na dole (104 dp, pod kciuki), a dom i ustawienia zgrupowane w prawym górnym rogu, jaśniejsze i mniejsze wizualnie (pierścień nadal 88 dp).\n\nPierwsza/ostatnia strona: przycisk zostaje, ale jest wyszarzony (30%) i nieaktywny — dziecko widzi, że „dalej już nie ma”.\n\nTło #F4F2EC · czerwony 5,12:1 · niebieski 5,36:1.",
+   "w": 440,
+   "size": 24,
+   "fill": "gray",
+   "page": "warianty"
+  },
+  "tC": {
+   "x": 0,
+   "y": 2840,
+   "text": "C · Kartka i boczne kciuki",
+   "kind": "title1",
+   "maxW": 1750,
+   "page": "warianty",
+   "w": 240
+  },
+  "nC": {
+   "x": 1830,
+   "y": 3100,
+   "text": "Tekst na jaśniejszej „kartce” na matowym tle. Na tablecie „wstecz/dalej” po bokach, na wysokości kciuków przy trzymaniu oburącz; na telefonie pionowo u dołu, bo boczne kolumny zjadłyby szerokość.\n\nPierwsza strona: zamiast „wstecz” mała kropka — ślad, że przycisk tu będzie.\n\nKartka #FBF7EE · czerwony 5,36:1 · niebieski 5,62:1.",
+   "w": 440,
+   "size": 24,
+   "fill": "gray",
+   "page": "warianty"
+  },
+  "tcC1": {
+   "x": 0,
+   "y": 40,
+   "text": "C1 · Papier",
+   "kind": "title1",
+   "maxW": 2674,
+   "page": "kierunekC",
+   "w": 240
+  },
+  "ncC1": {
+   "x": 2754,
+   "y": 300,
+   "text": "Kartka jak z książki. Spod kartki wystają cienkie krawędzie kolejnych stron: z prawej to, co jeszcze zostało, z lewej to, co już przeczytane. Dziecko widzi postęp bez liczb i bez paska.\n\nPrzyciski to papierowe krążki z miękkim cieniem. Pierścień pojawia się dopiero przy przytrzymaniu (ciepły brąz, nie konkuruje z sylabami).\n\nPierwsza/ostatnia strona: w miejscu przycisku zostaje mała kropka.\n\nKartka #FCF9F2 · czerwony 5,45:1 · niebieski 5,71:1.",
+   "w": 440,
+   "size": 24,
+   "fill": "gray",
+   "page": "kierunekC"
+  },
+  "c1t0": {
+   "x": 0,
+   "y": 40,
+   "text": "Ekran startowy",
+   "kind": "title1",
+   "maxW": 2220,
+   "page": "c1"
+  },
+  "c1n0": {
+   "x": 2300,
+   "y": 300,
+   "text": "Wybór tekstu zwykłym dotknięciem. Czytanki to „książeczki” z krawędziami stron — przewijane w poziomie na telefonie, siatka 4×3 na tablecie. „Moje teksty” od najnowszego, tytuł = pierwsze słowa.\n\nUstawienia: ten sam krążek z pierścieniem co na ekranie czytania (2 s). Brak dodawania tekstów tutaj — stan pusty mówi rodzicowi, gdzie to zrobić.",
+   "w": 440,
+   "size": 24,
+   "fill": "gray",
+   "page": "c1"
+  },
+  "c1t1": {
+   "x": 0,
+   "y": 1680,
+   "text": "Ekran czytania – stany (telefon)",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "c1"
+  },
+  "c1n1": {
+   "x": 2350,
+   "y": 1940,
+   "text": "Marginesy kartki rosną z rozmiarem liter: poziomo 0,45×rozmiar + 6 dp (14–36 dp), pionowo 0,6×rozmiar (min. 18 dp). Przy 20 sp: 15 dp, przy 36: 22 dp, przy 64: 35 dp.\n\n64 sp: „zasypia.” jest dłuższe niż linia, więc przechodzi na granicy sylaby (za-sy | pia) — bez łącznika, tylko zmianą linii. Kolory dalej ciągłe.",
+   "w": 440,
+   "size": 24,
+   "fill": "gray",
+   "page": "c1"
+  },
+  "c1t2": {
+   "x": 0,
+   "y": 2944,
+   "text": "Ustawienia (rodzic)",
+   "kind": "title1",
+   "maxW": 2220,
+   "page": "c1"
+  },
+  "c1n2": {
+   "x": 2300,
+   "y": 3204,
+   "text": "Po wejściu (2 s) wszystko działa zwykłym dotknięciem — to strefa rodzica. Podgląd na żywo na górze (telefon: przyklejony przy przewijaniu), pod nim liczniki −/+ (krok z tabeli, łatwiej trafić niż suwakiem) i dwa przełączniki.\n\nUsuwanie zawsze z potwierdzeniem; „Usuń” w stonowanej cegle, nie w kolorze sylaby.",
+   "w": 440,
+   "size": 24,
+   "fill": "gray",
+   "page": "c1"
+  },
+  "c1t3": {
+   "x": 0,
+   "y": 5024,
+   "text": "Wklejanie tekstu",
+   "kind": "title1",
+   "maxW": 1750,
+   "page": "c1"
+  },
+  "c1n3": {
+   "x": 1830,
+   "y": 5284,
+   "text": "Po „Wklej tekst ze schowka” od razu widać tekst podzielony na sylaby, więc rodzic może sprawdzić, czy wkleiło się to, co trzeba. Tytuł wypełniony pierwszymi słowami. Zapisz / Anuluj zawsze na dole, pod kciukiem.",
+   "w": 440,
+   "size": 24,
+   "fill": "gray",
+   "page": "c1"
+  },
+  "c1t4": {
+   "x": 0,
+   "y": 6288,
+   "text": "Tytuły Czytanek 1–10 – czytelność",
+   "kind": "title1",
+   "maxW": 2220,
+   "page": "c1"
+  },
+  "c1n4": {
+   "x": 2300,
+   "y": 6548,
+   "text": "Przykładowe tytuły (do podmiany na prawdziwe): od „Ala i kot” po „Wielka wyprawa na strych”. Są też na ekranach startowych wyżej (karuzela na telefonie, siatka na tablecie).\n\nTytuł 20–22 sp, Lexend 500, do 3 linii na karcie — mieszczą się bez ucinania.\n\nWersja w sylabach: dziecko może samo przeczytać tytuł tak jak tekst i od razu ćwiczy. Do rozważenia: tylko dla Czytanek, bo ich tytuły znamy i podział można sprawdzić ręcznie.",
+   "w": 440,
+   "size": 24,
+   "fill": "gray",
+   "page": "c1"
+  }
+ },
+ "designSystems": [],
+ "attachments": {},
+ "noteOrder": [
+  "tA",
+  "nA",
+  "tB",
+  "nB",
+  "tC",
+  "nC",
+  "tcC1",
+  "ncC1",
+  "c1t0",
+  "c1n0",
+  "c1t1",
+  "c1n1",
+  "c1t2",
+  "c1n2",
+  "c1t3",
+  "c1n3",
+  "c1t4",
+  "c1n4"
+ ]
+}

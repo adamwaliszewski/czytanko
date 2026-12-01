@@ -2,7 +2,7 @@
 title: Projekt graficzny – kierunek C1 „Papier”
 status: accepted
 updated: 2026-11-13
-source: https://claude.ai/artifact/13LfzXm3HtzJ45ujSRYsGg (strona „C1 – wszystkie ekrany”)
+source: artboards/ (eksport z kanwy Claude Design, strona „C1 – wszystkie ekrany”)
 ---
 
 # Projekt graficzny: kierunek C1 „Papier”
@@ -10,8 +10,8 @@ source: https://claude.ai/artifact/13LfzXm3HtzJ45ujSRYsGg (strona „C1 – wszy
 Projekt powstał w Claude Design na podstawie
 [handoffu](handoff-claude-design.md). Z trzech wariantów (A, B, C) wybrany
 został kierunek C, dopracowany jako **C1 „Papier”**. Ten dokument zbiera
-decyzje, które implementacja musi odwzorować; makiety są pod linkiem
-w nagłówku.
+decyzje, które implementacja musi odwzorować; makiety są w folderze
+[artboards/](artboards/).
 
 ## Tokeny
 

@@ -74,7 +74,7 @@ PRD (what and why)
 
 - [PRD](docs/product/prd.md): problem, users, features, deliberate exclusions, success measures.
 - [Open questions](docs/open-questions.md): every ambiguity is logged and resolved in a document, not in code.
-- [Decisions (ADR)](docs/decisions/) · [Implementation plan](docs/plan/plan-implementacji.md) · [Visual design](docs/design/projekt-c1.md).
+- [Decisions (ADR)](docs/decisions/) · [Implementation plan](docs/plan/plan-implementacji.md) · [Visual design](docs/design/projekt-c1.md) · [Design artboards](docs/design/artboards/).
 
 I wrote the PRD, the specs, the stories, and made the product decisions. The code is written with Claude Code as an engineering partner, held to those specs and tests.
 
