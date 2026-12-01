@@ -134,7 +134,7 @@ Aplikacja jest darmowa, minimalistyczna, na Androida. Działa w pełni offline, 
 
 Ponieważ v1 nie ma analityki (§7), sygnał zbieramy od rodziców w trakcie testów opisanych niżej, np. w ile dni tygodnia dziecko czytało w aplikacji i czy samo o nią prosiło.
 
-- Wartość docelowa: do ustalenia przed testem zamkniętym.
+- **Cel:** w 2. tygodniu testu zamkniętego dziecko czyta w aplikacji **co najmniej 4 dni z 7** w **co najmniej 8 z 12 rodzin**. Drugi tydzień, bo pierwszy zawyża efekt nowości. Rodzice zaznaczają codziennie w prostej kratce „czytało / nie czytało”.
 
 ### Sygnały pomocnicze
 

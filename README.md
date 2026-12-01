@@ -84,7 +84,7 @@ I wrote the PRD, the specs, the stories, and made the product decisions. The cod
 - 🟡 Quality round: verifying the 3,000 most common words; control sample from ~94% to ≥ 97%.
 - ⏭️ Next: tests at home, then a closed test with 12 families, then a free release on Google Play.
 
-**Success signal:** children come back to the app day after day.
+**Success signal:** children come back to the app day after day. Target for the closed test: reading on at least 4 of 7 days in week 2, in at least 8 of 12 families.
 
 ## Run it
 

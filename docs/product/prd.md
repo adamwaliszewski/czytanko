@@ -134,7 +134,7 @@ The app is a free, minimal Android app that works fully offline, with no AI and 
 
 Because v1 has no analytics (§7), the signal is collected from parents during the tests below, e.g. on how many days of the week the child read in the app and whether the child asked for it themselves.
 
-- Target value: TBD before the closed test.
+- **Target:** in week 2 of the closed test, the child reads in the app on **at least 4 of 7 days** in **at least 8 of 12 families**. Week 2, because week 1 is inflated by novelty. Parents tick a simple daily "read / didn't read" grid.
 
 ### Supporting signals
 
